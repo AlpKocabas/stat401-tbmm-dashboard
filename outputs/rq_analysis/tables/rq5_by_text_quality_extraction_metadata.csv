@@ -1,0 +1,2 @@
+﻿text_quality_flag,extraction_method,extraction_confidence,n_questions,n_motions,n_mps,n_answered,n_answered_late,n_not_answered_final,n_finalized,n_known_delay,avg_known_response_delay_days,median_known_response_delay_days,answer_rate_among_finalized,late_rate_among_answered,unanswered_rate_among_finalized
+usable,numbered_item,high,249014,43629,311,164755,130859,77763,242518,130859,119.66806257116438,89.0,0.6793516357548718,0.7942642104943705,0.3206483642451282

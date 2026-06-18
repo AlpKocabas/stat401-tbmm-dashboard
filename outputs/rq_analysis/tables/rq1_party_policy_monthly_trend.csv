@@ -1,0 +1,3397 @@
+﻿month_start,month,party_dashboard,policy_category_clean,n_questions,n_motions
+2023-06-01,2023-06,AK Parti,Agriculture and Forestry,22,4
+2023-06-01,2023-06,AK Parti,Defense and Security,4,1
+2023-06-01,2023-06,AK Parti,Economy and Finance,3,1
+2023-06-01,2023-06,AK Parti,Education,11,3
+2023-06-01,2023-06,AK Parti,Environment and Urbanization,24,4
+2023-06-01,2023-06,AK Parti,Family and Social Services,2,1
+2023-06-01,2023-06,AK Parti,Foreign Affairs,9,1
+2023-06-01,2023-06,AK Parti,Health,13,3
+2023-06-01,2023-06,AK Parti,Internal Affairs and Security,34,6
+2023-06-01,2023-06,AK Parti,Labor and Social Security,5,2
+2023-06-01,2023-06,AK Parti,Presidency / Executive,5,1
+2023-06-01,2023-06,AK Parti,Transportation and Infrastructure,15,3
+2023-06-01,2023-06,CHP,Agriculture and Forestry,192,34
+2023-06-01,2023-06,CHP,Culture and Tourism,51,12
+2023-06-01,2023-06,CHP,Defense and Security,20,4
+2023-06-01,2023-06,CHP,Economy and Finance,30,8
+2023-06-01,2023-06,CHP,Education,182,36
+2023-06-01,2023-06,CHP,Energy and Natural Resources,16,3
+2023-06-01,2023-06,CHP,Environment and Urbanization,233,51
+2023-06-01,2023-06,CHP,Family and Social Services,58,14
+2023-06-01,2023-06,CHP,Foreign Affairs,20,4
+2023-06-01,2023-06,CHP,Health,132,31
+2023-06-01,2023-06,CHP,Industry and Technology,14,4
+2023-06-01,2023-06,CHP,Internal Affairs and Security,274,66
+2023-06-01,2023-06,CHP,Labor and Social Security,108,22
+2023-06-01,2023-06,CHP,Law and Justice,134,31
+2023-06-01,2023-06,CHP,Parliamentary Administration,24,5
+2023-06-01,2023-06,CHP,Presidency / Executive,135,25
+2023-06-01,2023-06,CHP,Trade and Economy,22,5
+2023-06-01,2023-06,CHP,Transportation and Infrastructure,163,36
+2023-06-01,2023-06,CHP,Youth and Sports,47,11
+2023-06-01,2023-06,DEM PARTİ,Agriculture and Forestry,56,10
+2023-06-01,2023-06,DEM PARTİ,Culture and Tourism,8,2
+2023-06-01,2023-06,DEM PARTİ,Defense and Security,9,1
+2023-06-01,2023-06,DEM PARTİ,Economy and Finance,45,9
+2023-06-01,2023-06,DEM PARTİ,Education,155,40
+2023-06-01,2023-06,DEM PARTİ,Energy and Natural Resources,46,7
+2023-06-01,2023-06,DEM PARTİ,Environment and Urbanization,124,24
+2023-06-01,2023-06,DEM PARTİ,Family and Social Services,157,37
+2023-06-01,2023-06,DEM PARTİ,Foreign Affairs,22,5
+2023-06-01,2023-06,DEM PARTİ,Health,232,41
+2023-06-01,2023-06,DEM PARTİ,Industry and Technology,5,1
+2023-06-01,2023-06,DEM PARTİ,Internal Affairs and Security,504,106
+2023-06-01,2023-06,DEM PARTİ,Labor and Social Security,477,80
+2023-06-01,2023-06,DEM PARTİ,Law and Justice,1613,273
+2023-06-01,2023-06,DEM PARTİ,Parliamentary Administration,5,1
+2023-06-01,2023-06,DEM PARTİ,Presidency / Executive,76,16
+2023-06-01,2023-06,DEM PARTİ,Trade and Economy,34,7
+2023-06-01,2023-06,DEM PARTİ,Transportation and Infrastructure,55,9
+2023-06-01,2023-06,DEM PARTİ,Youth and Sports,17,4
+2023-06-01,2023-06,EMEP,Economy and Finance,4,1
+2023-06-01,2023-06,EMEP,Energy and Natural Resources,4,1
+2023-06-01,2023-06,EMEP,Law and Justice,5,1
+2023-06-01,2023-06,Other small parties,Agriculture and Forestry,18,5
+2023-06-01,2023-06,Other small parties,Culture and Tourism,3,1
+2023-06-01,2023-06,Other small parties,Defense and Security,2,1
+2023-06-01,2023-06,Other small parties,Economy and Finance,3,1
+2023-06-01,2023-06,Other small parties,Education,20,4
+2023-06-01,2023-06,Other small parties,Energy and Natural Resources,5,3
+2023-06-01,2023-06,Other small parties,Environment and Urbanization,9,3
+2023-06-01,2023-06,Other small parties,Family and Social Services,12,3
+2023-06-01,2023-06,Other small parties,Health,2,1
+2023-06-01,2023-06,Other small parties,Internal Affairs and Security,21,4
+2023-06-01,2023-06,Other small parties,Labor and Social Security,9,3
+2023-06-01,2023-06,Other small parties,Law and Justice,15,4
+2023-06-01,2023-06,Other small parties,Trade and Economy,1,1
+2023-06-01,2023-06,Other small parties,Transportation and Infrastructure,15,7
+2023-06-01,2023-06,YENİ YOL,Agriculture and Forestry,21,3
+2023-06-01,2023-06,YENİ YOL,Defense and Security,17,2
+2023-06-01,2023-06,YENİ YOL,Economy and Finance,21,3
+2023-06-01,2023-06,YENİ YOL,Education,6,1
+2023-06-01,2023-06,YENİ YOL,Environment and Urbanization,15,2
+2023-06-01,2023-06,YENİ YOL,Family and Social Services,6,1
+2023-06-01,2023-06,YENİ YOL,Health,18,1
+2023-06-01,2023-06,YENİ YOL,Internal Affairs and Security,15,2
+2023-06-01,2023-06,YENİ YOL,Labor and Social Security,1,1
+2023-06-01,2023-06,YENİ YOL,Law and Justice,5,1
+2023-06-01,2023-06,YENİ YOL,Presidency / Executive,10,1
+2023-06-01,2023-06,YENİ YOL,Transportation and Infrastructure,17,4
+2023-06-01,2023-06,İYİ Parti,Agriculture and Forestry,48,12
+2023-06-01,2023-06,İYİ Parti,Culture and Tourism,2,1
+2023-06-01,2023-06,İYİ Parti,Defense and Security,11,2
+2023-06-01,2023-06,İYİ Parti,Economy and Finance,13,4
+2023-06-01,2023-06,İYİ Parti,Education,12,4
+2023-06-01,2023-06,İYİ Parti,Energy and Natural Resources,4,2
+2023-06-01,2023-06,İYİ Parti,Environment and Urbanization,83,14
+2023-06-01,2023-06,İYİ Parti,Family and Social Services,2,1
+2023-06-01,2023-06,İYİ Parti,Foreign Affairs,17,4
+2023-06-01,2023-06,İYİ Parti,Health,58,14
+2023-06-01,2023-06,İYİ Parti,Industry and Technology,4,1
+2023-06-01,2023-06,İYİ Parti,Internal Affairs and Security,26,7
+2023-06-01,2023-06,İYİ Parti,Labor and Social Security,17,7
+2023-06-01,2023-06,İYİ Parti,Law and Justice,11,2
+2023-06-01,2023-06,İYİ Parti,Presidency / Executive,37,12
+2023-06-01,2023-06,İYİ Parti,Trade and Economy,3,1
+2023-06-01,2023-06,İYİ Parti,Transportation and Infrastructure,44,11
+2023-06-01,2023-06,İYİ Parti,Youth and Sports,9,2
+2023-07-01,2023-07,AK Parti,Agriculture and Forestry,9,2
+2023-07-01,2023-07,AK Parti,Economy and Finance,10,2
+2023-07-01,2023-07,AK Parti,Education,3,1
+2023-07-01,2023-07,AK Parti,Environment and Urbanization,18,3
+2023-07-01,2023-07,AK Parti,Family and Social Services,3,1
+2023-07-01,2023-07,AK Parti,Health,10,3
+2023-07-01,2023-07,AK Parti,Industry and Technology,3,1
+2023-07-01,2023-07,AK Parti,Internal Affairs and Security,23,6
+2023-07-01,2023-07,AK Parti,Law and Justice,10,2
+2023-07-01,2023-07,AK Parti,Presidency / Executive,4,1
+2023-07-01,2023-07,AK Parti,Trade and Economy,4,1
+2023-07-01,2023-07,AK Parti,Transportation and Infrastructure,8,2
+2023-07-01,2023-07,AK Parti,Youth and Sports,8,1
+2023-07-01,2023-07,CHP,Agriculture and Forestry,550,126
+2023-07-01,2023-07,CHP,Culture and Tourism,75,16
+2023-07-01,2023-07,CHP,Defense and Security,29,8
+2023-07-01,2023-07,CHP,Economy and Finance,122,32
+2023-07-01,2023-07,CHP,Education,130,33
+2023-07-01,2023-07,CHP,Energy and Natural Resources,80,17
+2023-07-01,2023-07,CHP,Environment and Urbanization,375,73
+2023-07-01,2023-07,CHP,Family and Social Services,100,21
+2023-07-01,2023-07,CHP,Foreign Affairs,35,10
+2023-07-01,2023-07,CHP,Health,251,50
+2023-07-01,2023-07,CHP,Industry and Technology,40,10
+2023-07-01,2023-07,CHP,Internal Affairs and Security,242,57
+2023-07-01,2023-07,CHP,Labor and Social Security,123,26
+2023-07-01,2023-07,CHP,Law and Justice,138,34
+2023-07-01,2023-07,CHP,Presidency / Executive,125,27
+2023-07-01,2023-07,CHP,Trade and Economy,32,8
+2023-07-01,2023-07,CHP,Transportation and Infrastructure,218,49
+2023-07-01,2023-07,CHP,Youth and Sports,39,12
+2023-07-01,2023-07,DEM PARTİ,Agriculture and Forestry,186,30
+2023-07-01,2023-07,DEM PARTİ,Culture and Tourism,17,3
+2023-07-01,2023-07,DEM PARTİ,Defense and Security,26,5
+2023-07-01,2023-07,DEM PARTİ,Economy and Finance,28,6
+2023-07-01,2023-07,DEM PARTİ,Education,44,9
+2023-07-01,2023-07,DEM PARTİ,Energy and Natural Resources,73,10
+2023-07-01,2023-07,DEM PARTİ,Environment and Urbanization,222,35
+2023-07-01,2023-07,DEM PARTİ,Family and Social Services,159,20
+2023-07-01,2023-07,DEM PARTİ,Foreign Affairs,16,5
+2023-07-01,2023-07,DEM PARTİ,Health,133,30
+2023-07-01,2023-07,DEM PARTİ,Internal Affairs and Security,429,85
+2023-07-01,2023-07,DEM PARTİ,Labor and Social Security,95,26
+2023-07-01,2023-07,DEM PARTİ,Law and Justice,1076,171
+2023-07-01,2023-07,DEM PARTİ,Parliamentary Administration,47,6
+2023-07-01,2023-07,DEM PARTİ,Presidency / Executive,24,4
+2023-07-01,2023-07,DEM PARTİ,Trade and Economy,21,5
+2023-07-01,2023-07,DEM PARTİ,Transportation and Infrastructure,84,13
+2023-07-01,2023-07,DEM PARTİ,Youth and Sports,12,2
+2023-07-01,2023-07,EMEP,Agriculture and Forestry,10,1
+2023-07-01,2023-07,EMEP,Economy and Finance,8,1
+2023-07-01,2023-07,EMEP,Health,5,1
+2023-07-01,2023-07,EMEP,Internal Affairs and Security,15,2
+2023-07-01,2023-07,EMEP,Labor and Social Security,11,2
+2023-07-01,2023-07,EMEP,Law and Justice,7,1
+2023-07-01,2023-07,Other small parties,Agriculture and Forestry,25,7
+2023-07-01,2023-07,Other small parties,Culture and Tourism,10,3
+2023-07-01,2023-07,Other small parties,Defense and Security,7,1
+2023-07-01,2023-07,Other small parties,Economy and Finance,12,4
+2023-07-01,2023-07,Other small parties,Education,9,4
+2023-07-01,2023-07,Other small parties,Energy and Natural Resources,4,2
+2023-07-01,2023-07,Other small parties,Environment and Urbanization,31,8
+2023-07-01,2023-07,Other small parties,Family and Social Services,14,4
+2023-07-01,2023-07,Other small parties,Health,36,7
+2023-07-01,2023-07,Other small parties,Industry and Technology,12,4
+2023-07-01,2023-07,Other small parties,Internal Affairs and Security,20,5
+2023-07-01,2023-07,Other small parties,Labor and Social Security,12,5
+2023-07-01,2023-07,Other small parties,Law and Justice,21,6
+2023-07-01,2023-07,Other small parties,Presidency / Executive,4,1
+2023-07-01,2023-07,Other small parties,Trade and Economy,4,2
+2023-07-01,2023-07,Other small parties,Transportation and Infrastructure,7,3
+2023-07-01,2023-07,Other small parties,Youth and Sports,5,2
+2023-07-01,2023-07,YENİ YOL,Agriculture and Forestry,40,8
+2023-07-01,2023-07,YENİ YOL,Defense and Security,2,1
+2023-07-01,2023-07,YENİ YOL,Education,7,1
+2023-07-01,2023-07,YENİ YOL,Family and Social Services,6,1
+2023-07-01,2023-07,YENİ YOL,Industry and Technology,15,1
+2023-07-01,2023-07,YENİ YOL,Internal Affairs and Security,16,3
+2023-07-01,2023-07,YENİ YOL,Labor and Social Security,4,1
+2023-07-01,2023-07,YENİ YOL,Law and Justice,5,1
+2023-07-01,2023-07,YENİ YOL,Trade and Economy,3,1
+2023-07-01,2023-07,YENİ YOL,Transportation and Infrastructure,6,2
+2023-07-01,2023-07,İYİ Parti,Agriculture and Forestry,34,8
+2023-07-01,2023-07,İYİ Parti,Culture and Tourism,5,2
+2023-07-01,2023-07,İYİ Parti,Defense and Security,4,1
+2023-07-01,2023-07,İYİ Parti,Economy and Finance,31,10
+2023-07-01,2023-07,İYİ Parti,Education,20,6
+2023-07-01,2023-07,İYİ Parti,Energy and Natural Resources,13,4
+2023-07-01,2023-07,İYİ Parti,Environment and Urbanization,57,12
+2023-07-01,2023-07,İYİ Parti,Family and Social Services,29,5
+2023-07-01,2023-07,İYİ Parti,Foreign Affairs,4,1
+2023-07-01,2023-07,İYİ Parti,Health,23,7
+2023-07-01,2023-07,İYİ Parti,Industry and Technology,5,2
+2023-07-01,2023-07,İYİ Parti,Internal Affairs and Security,22,5
+2023-07-01,2023-07,İYİ Parti,Labor and Social Security,49,8
+2023-07-01,2023-07,İYİ Parti,Law and Justice,50,16
+2023-07-01,2023-07,İYİ Parti,Presidency / Executive,45,14
+2023-07-01,2023-07,İYİ Parti,Trade and Economy,11,2
+2023-07-01,2023-07,İYİ Parti,Transportation and Infrastructure,63,15
+2023-07-01,2023-07,İYİ Parti,Youth and Sports,13,4
+2023-08-01,2023-08,AK Parti,Culture and Tourism,4,1
+2023-08-01,2023-08,AK Parti,Economy and Finance,15,4
+2023-08-01,2023-08,AK Parti,Environment and Urbanization,19,3
+2023-08-01,2023-08,AK Parti,Foreign Affairs,5,1
+2023-08-01,2023-08,AK Parti,Internal Affairs and Security,5,1
+2023-08-01,2023-08,AK Parti,Transportation and Infrastructure,4,1
+2023-08-01,2023-08,AK Parti,Youth and Sports,11,2
+2023-08-01,2023-08,CHP,Agriculture and Forestry,304,64
+2023-08-01,2023-08,CHP,Culture and Tourism,94,20
+2023-08-01,2023-08,CHP,Defense and Security,8,2
+2023-08-01,2023-08,CHP,Economy and Finance,99,24
+2023-08-01,2023-08,CHP,Education,277,60
+2023-08-01,2023-08,CHP,Energy and Natural Resources,88,24
+2023-08-01,2023-08,CHP,Environment and Urbanization,228,50
+2023-08-01,2023-08,CHP,Family and Social Services,70,12
+2023-08-01,2023-08,CHP,Foreign Affairs,19,5
+2023-08-01,2023-08,CHP,Health,155,33
+2023-08-01,2023-08,CHP,Industry and Technology,10,3
+2023-08-01,2023-08,CHP,Internal Affairs and Security,258,54
+2023-08-01,2023-08,CHP,Labor and Social Security,74,17
+2023-08-01,2023-08,CHP,Law and Justice,91,20
+2023-08-01,2023-08,CHP,Parliamentary Administration,10,2
+2023-08-01,2023-08,CHP,Presidency / Executive,114,26
+2023-08-01,2023-08,CHP,Trade and Economy,55,14
+2023-08-01,2023-08,CHP,Transportation and Infrastructure,125,26
+2023-08-01,2023-08,CHP,Youth and Sports,55,13
+2023-08-01,2023-08,DEM PARTİ,Agriculture and Forestry,128,17
+2023-08-01,2023-08,DEM PARTİ,Culture and Tourism,29,6
+2023-08-01,2023-08,DEM PARTİ,Defense and Security,2,1
+2023-08-01,2023-08,DEM PARTİ,Economy and Finance,7,2
+2023-08-01,2023-08,DEM PARTİ,Education,180,27
+2023-08-01,2023-08,DEM PARTİ,Energy and Natural Resources,80,16
+2023-08-01,2023-08,DEM PARTİ,Environment and Urbanization,170,28
+2023-08-01,2023-08,DEM PARTİ,Family and Social Services,96,13
+2023-08-01,2023-08,DEM PARTİ,Foreign Affairs,4,1
+2023-08-01,2023-08,DEM PARTİ,Health,484,81
+2023-08-01,2023-08,DEM PARTİ,Industry and Technology,18,1
+2023-08-01,2023-08,DEM PARTİ,Internal Affairs and Security,428,80
+2023-08-01,2023-08,DEM PARTİ,Labor and Social Security,176,29
+2023-08-01,2023-08,DEM PARTİ,Law and Justice,907,131
+2023-08-01,2023-08,DEM PARTİ,Parliamentary Administration,4,2
+2023-08-01,2023-08,DEM PARTİ,Presidency / Executive,115,12
+2023-08-01,2023-08,DEM PARTİ,Trade and Economy,23,4
+2023-08-01,2023-08,DEM PARTİ,Transportation and Infrastructure,102,24
+2023-08-01,2023-08,DEM PARTİ,Youth and Sports,29,4
+2023-08-01,2023-08,EMEP,Agriculture and Forestry,4,1
+2023-08-01,2023-08,EMEP,Culture and Tourism,4,1
+2023-08-01,2023-08,EMEP,Environment and Urbanization,5,1
+2023-08-01,2023-08,EMEP,Health,16,2
+2023-08-01,2023-08,EMEP,Labor and Social Security,53,6
+2023-08-01,2023-08,EMEP,Law and Justice,16,2
+2023-08-01,2023-08,EMEP,Youth and Sports,3,1
+2023-08-01,2023-08,Other small parties,Agriculture and Forestry,19,3
+2023-08-01,2023-08,Other small parties,Culture and Tourism,3,1
+2023-08-01,2023-08,Other small parties,Economy and Finance,2,1
+2023-08-01,2023-08,Other small parties,Education,3,1
+2023-08-01,2023-08,Other small parties,Environment and Urbanization,5,2
+2023-08-01,2023-08,Other small parties,Family and Social Services,35,5
+2023-08-01,2023-08,Other small parties,Health,7,2
+2023-08-01,2023-08,Other small parties,Internal Affairs and Security,20,4
+2023-08-01,2023-08,Other small parties,Labor and Social Security,3,1
+2023-08-01,2023-08,Other small parties,Law and Justice,18,5
+2023-08-01,2023-08,Other small parties,Presidency / Executive,7,1
+2023-08-01,2023-08,Other small parties,Transportation and Infrastructure,2,1
+2023-08-01,2023-08,Other small parties,Youth and Sports,6,1
+2023-08-01,2023-08,YENİ YOL,Agriculture and Forestry,25,3
+2023-08-01,2023-08,YENİ YOL,Education,14,2
+2023-08-01,2023-08,YENİ YOL,Energy and Natural Resources,7,1
+2023-08-01,2023-08,YENİ YOL,Environment and Urbanization,27,5
+2023-08-01,2023-08,YENİ YOL,Family and Social Services,10,2
+2023-08-01,2023-08,YENİ YOL,Health,24,2
+2023-08-01,2023-08,YENİ YOL,Industry and Technology,5,1
+2023-08-01,2023-08,YENİ YOL,Internal Affairs and Security,27,3
+2023-08-01,2023-08,YENİ YOL,Law and Justice,10,2
+2023-08-01,2023-08,YENİ YOL,Transportation and Infrastructure,23,3
+2023-08-01,2023-08,YENİ YOL,Youth and Sports,6,1
+2023-08-01,2023-08,İYİ Parti,Agriculture and Forestry,142,31
+2023-08-01,2023-08,İYİ Parti,Culture and Tourism,17,2
+2023-08-01,2023-08,İYİ Parti,Defense and Security,6,1
+2023-08-01,2023-08,İYİ Parti,Economy and Finance,17,5
+2023-08-01,2023-08,İYİ Parti,Education,16,5
+2023-08-01,2023-08,İYİ Parti,Energy and Natural Resources,24,8
+2023-08-01,2023-08,İYİ Parti,Environment and Urbanization,43,14
+2023-08-01,2023-08,İYİ Parti,Family and Social Services,10,2
+2023-08-01,2023-08,İYİ Parti,Foreign Affairs,23,4
+2023-08-01,2023-08,İYİ Parti,Health,37,7
+2023-08-01,2023-08,İYİ Parti,Industry and Technology,20,4
+2023-08-01,2023-08,İYİ Parti,Internal Affairs and Security,53,5
+2023-08-01,2023-08,İYİ Parti,Labor and Social Security,16,3
+2023-08-01,2023-08,İYİ Parti,Law and Justice,14,4
+2023-08-01,2023-08,İYİ Parti,Presidency / Executive,38,16
+2023-08-01,2023-08,İYİ Parti,Trade and Economy,40,9
+2023-08-01,2023-08,İYİ Parti,Transportation and Infrastructure,31,7
+2023-08-01,2023-08,İYİ Parti,Youth and Sports,19,4
+2023-09-01,2023-09,AK Parti,Agriculture and Forestry,2,1
+2023-09-01,2023-09,AK Parti,Economy and Finance,10,2
+2023-09-01,2023-09,AK Parti,Education,23,4
+2023-09-01,2023-09,AK Parti,Energy and Natural Resources,8,3
+2023-09-01,2023-09,AK Parti,Health,3,1
+2023-09-01,2023-09,AK Parti,Industry and Technology,3,1
+2023-09-01,2023-09,AK Parti,Law and Justice,4,1
+2023-09-01,2023-09,CHP,Agriculture and Forestry,162,39
+2023-09-01,2023-09,CHP,Culture and Tourism,36,9
+2023-09-01,2023-09,CHP,Defense and Security,5,2
+2023-09-01,2023-09,CHP,Economy and Finance,93,18
+2023-09-01,2023-09,CHP,Education,260,51
+2023-09-01,2023-09,CHP,Energy and Natural Resources,49,12
+2023-09-01,2023-09,CHP,Environment and Urbanization,185,38
+2023-09-01,2023-09,CHP,Family and Social Services,72,13
+2023-09-01,2023-09,CHP,Foreign Affairs,20,4
+2023-09-01,2023-09,CHP,Health,194,45
+2023-09-01,2023-09,CHP,Industry and Technology,38,8
+2023-09-01,2023-09,CHP,Internal Affairs and Security,178,32
+2023-09-01,2023-09,CHP,Labor and Social Security,119,26
+2023-09-01,2023-09,CHP,Law and Justice,42,8
+2023-09-01,2023-09,CHP,Parliamentary Administration,2,2
+2023-09-01,2023-09,CHP,Presidency / Executive,72,16
+2023-09-01,2023-09,CHP,Trade and Economy,38,11
+2023-09-01,2023-09,CHP,Transportation and Infrastructure,102,24
+2023-09-01,2023-09,CHP,Youth and Sports,46,10
+2023-09-01,2023-09,DEM PARTİ,Agriculture and Forestry,80,12
+2023-09-01,2023-09,DEM PARTİ,Culture and Tourism,14,3
+2023-09-01,2023-09,DEM PARTİ,Defense and Security,10,4
+2023-09-01,2023-09,DEM PARTİ,Economy and Finance,2,1
+2023-09-01,2023-09,DEM PARTİ,Education,185,31
+2023-09-01,2023-09,DEM PARTİ,Energy and Natural Resources,38,6
+2023-09-01,2023-09,DEM PARTİ,Environment and Urbanization,125,21
+2023-09-01,2023-09,DEM PARTİ,Family and Social Services,17,3
+2023-09-01,2023-09,DEM PARTİ,Foreign Affairs,7,2
+2023-09-01,2023-09,DEM PARTİ,Health,135,24
+2023-09-01,2023-09,DEM PARTİ,Internal Affairs and Security,288,53
+2023-09-01,2023-09,DEM PARTİ,Labor and Social Security,126,21
+2023-09-01,2023-09,DEM PARTİ,Law and Justice,1050,119
+2023-09-01,2023-09,DEM PARTİ,Parliamentary Administration,60,7
+2023-09-01,2023-09,DEM PARTİ,Presidency / Executive,81,13
+2023-09-01,2023-09,DEM PARTİ,Trade and Economy,18,6
+2023-09-01,2023-09,DEM PARTİ,Transportation and Infrastructure,74,14
+2023-09-01,2023-09,DEM PARTİ,Youth and Sports,41,7
+2023-09-01,2023-09,EMEP,Agriculture and Forestry,12,2
+2023-09-01,2023-09,EMEP,Education,5,1
+2023-09-01,2023-09,EMEP,Health,23,3
+2023-09-01,2023-09,EMEP,Labor and Social Security,12,2
+2023-09-01,2023-09,EMEP,Law and Justice,6,2
+2023-09-01,2023-09,EMEP,Presidency / Executive,7,1
+2023-09-01,2023-09,Other small parties,Agriculture and Forestry,21,5
+2023-09-01,2023-09,Other small parties,Culture and Tourism,9,2
+2023-09-01,2023-09,Other small parties,Economy and Finance,5,1
+2023-09-01,2023-09,Other small parties,Education,24,5
+2023-09-01,2023-09,Other small parties,Energy and Natural Resources,7,2
+2023-09-01,2023-09,Other small parties,Environment and Urbanization,8,3
+2023-09-01,2023-09,Other small parties,Family and Social Services,54,13
+2023-09-01,2023-09,Other small parties,Health,13,5
+2023-09-01,2023-09,Other small parties,Industry and Technology,6,2
+2023-09-01,2023-09,Other small parties,Internal Affairs and Security,23,6
+2023-09-01,2023-09,Other small parties,Labor and Social Security,10,2
+2023-09-01,2023-09,Other small parties,Law and Justice,18,3
+2023-09-01,2023-09,Other small parties,Presidency / Executive,6,1
+2023-09-01,2023-09,Other small parties,Transportation and Infrastructure,12,3
+2023-09-01,2023-09,Other small parties,Youth and Sports,10,2
+2023-09-01,2023-09,YENİ YOL,Agriculture and Forestry,11,1
+2023-09-01,2023-09,YENİ YOL,Culture and Tourism,2,1
+2023-09-01,2023-09,YENİ YOL,Education,14,2
+2023-09-01,2023-09,YENİ YOL,Labor and Social Security,12,2
+2023-09-01,2023-09,YENİ YOL,Presidency / Executive,9,1
+2023-09-01,2023-09,İYİ Parti,Agriculture and Forestry,56,14
+2023-09-01,2023-09,İYİ Parti,Culture and Tourism,28,7
+2023-09-01,2023-09,İYİ Parti,Defense and Security,9,2
+2023-09-01,2023-09,İYİ Parti,Economy and Finance,17,5
+2023-09-01,2023-09,İYİ Parti,Education,172,36
+2023-09-01,2023-09,İYİ Parti,Energy and Natural Resources,6,2
+2023-09-01,2023-09,İYİ Parti,Environment and Urbanization,76,18
+2023-09-01,2023-09,İYİ Parti,Family and Social Services,24,8
+2023-09-01,2023-09,İYİ Parti,Foreign Affairs,26,6
+2023-09-01,2023-09,İYİ Parti,Health,107,24
+2023-09-01,2023-09,İYİ Parti,Industry and Technology,6,1
+2023-09-01,2023-09,İYİ Parti,Internal Affairs and Security,114,24
+2023-09-01,2023-09,İYİ Parti,Labor and Social Security,18,5
+2023-09-01,2023-09,İYİ Parti,Law and Justice,21,4
+2023-09-01,2023-09,İYİ Parti,Presidency / Executive,105,29
+2023-09-01,2023-09,İYİ Parti,Transportation and Infrastructure,35,8
+2023-09-01,2023-09,İYİ Parti,Youth and Sports,49,8
+2023-10-01,2023-10,AK Parti,Agriculture and Forestry,44,8
+2023-10-01,2023-10,AK Parti,Culture and Tourism,4,1
+2023-10-01,2023-10,AK Parti,Education,31,6
+2023-10-01,2023-10,AK Parti,Energy and Natural Resources,7,1
+2023-10-01,2023-10,AK Parti,Environment and Urbanization,64,9
+2023-10-01,2023-10,AK Parti,Health,24,5
+2023-10-01,2023-10,AK Parti,Internal Affairs and Security,2,1
+2023-10-01,2023-10,AK Parti,Labor and Social Security,11,4
+2023-10-01,2023-10,AK Parti,Law and Justice,6,1
+2023-10-01,2023-10,AK Parti,Presidency / Executive,11,1
+2023-10-01,2023-10,AK Parti,Trade and Economy,8,1
+2023-10-01,2023-10,AK Parti,Transportation and Infrastructure,4,1
+2023-10-01,2023-10,AK Parti,Youth and Sports,11,2
+2023-10-01,2023-10,CHP,Agriculture and Forestry,265,56
+2023-10-01,2023-10,CHP,Culture and Tourism,118,29
+2023-10-01,2023-10,CHP,Defense and Security,16,5
+2023-10-01,2023-10,CHP,Economy and Finance,64,17
+2023-10-01,2023-10,CHP,Education,212,53
+2023-10-01,2023-10,CHP,Energy and Natural Resources,109,26
+2023-10-01,2023-10,CHP,Environment and Urbanization,236,51
+2023-10-01,2023-10,CHP,Family and Social Services,58,11
+2023-10-01,2023-10,CHP,Foreign Affairs,27,7
+2023-10-01,2023-10,CHP,Health,254,49
+2023-10-01,2023-10,CHP,Industry and Technology,23,4
+2023-10-01,2023-10,CHP,Internal Affairs and Security,224,49
+2023-10-01,2023-10,CHP,Labor and Social Security,124,24
+2023-10-01,2023-10,CHP,Law and Justice,114,21
+2023-10-01,2023-10,CHP,Parliamentary Administration,6,2
+2023-10-01,2023-10,CHP,Presidency / Executive,102,19
+2023-10-01,2023-10,CHP,Trade and Economy,42,10
+2023-10-01,2023-10,CHP,Transportation and Infrastructure,181,37
+2023-10-01,2023-10,CHP,Youth and Sports,114,19
+2023-10-01,2023-10,DEM PARTİ,Agriculture and Forestry,66,11
+2023-10-01,2023-10,DEM PARTİ,Culture and Tourism,26,5
+2023-10-01,2023-10,DEM PARTİ,Defense and Security,9,3
+2023-10-01,2023-10,DEM PARTİ,Economy and Finance,4,2
+2023-10-01,2023-10,DEM PARTİ,Education,92,24
+2023-10-01,2023-10,DEM PARTİ,Energy and Natural Resources,17,5
+2023-10-01,2023-10,DEM PARTİ,Environment and Urbanization,123,28
+2023-10-01,2023-10,DEM PARTİ,Family and Social Services,93,13
+2023-10-01,2023-10,DEM PARTİ,Health,101,17
+2023-10-01,2023-10,DEM PARTİ,Internal Affairs and Security,390,70
+2023-10-01,2023-10,DEM PARTİ,Labor and Social Security,63,15
+2023-10-01,2023-10,DEM PARTİ,Law and Justice,486,84
+2023-10-01,2023-10,DEM PARTİ,Parliamentary Administration,12,2
+2023-10-01,2023-10,DEM PARTİ,Presidency / Executive,69,11
+2023-10-01,2023-10,DEM PARTİ,Trade and Economy,9,3
+2023-10-01,2023-10,DEM PARTİ,Transportation and Infrastructure,57,11
+2023-10-01,2023-10,DEM PARTİ,Youth and Sports,50,8
+2023-10-01,2023-10,EMEP,Education,22,4
+2023-10-01,2023-10,EMEP,Energy and Natural Resources,4,1
+2023-10-01,2023-10,EMEP,Environment and Urbanization,1,1
+2023-10-01,2023-10,EMEP,Family and Social Services,6,1
+2023-10-01,2023-10,EMEP,Health,11,2
+2023-10-01,2023-10,EMEP,Labor and Social Security,12,2
+2023-10-01,2023-10,EMEP,Youth and Sports,10,1
+2023-10-01,2023-10,Other small parties,Agriculture and Forestry,38,5
+2023-10-01,2023-10,Other small parties,Defense and Security,3,1
+2023-10-01,2023-10,Other small parties,Economy and Finance,5,1
+2023-10-01,2023-10,Other small parties,Energy and Natural Resources,2,1
+2023-10-01,2023-10,Other small parties,Environment and Urbanization,15,3
+2023-10-01,2023-10,Other small parties,Family and Social Services,8,2
+2023-10-01,2023-10,Other small parties,Health,15,3
+2023-10-01,2023-10,Other small parties,Internal Affairs and Security,13,1
+2023-10-01,2023-10,Other small parties,Labor and Social Security,15,5
+2023-10-01,2023-10,Other small parties,Law and Justice,16,4
+2023-10-01,2023-10,Other small parties,Presidency / Executive,3,1
+2023-10-01,2023-10,Other small parties,Transportation and Infrastructure,3,1
+2023-10-01,2023-10,Other small parties,Youth and Sports,11,2
+2023-10-01,2023-10,YENİ YOL,Agriculture and Forestry,40,6
+2023-10-01,2023-10,YENİ YOL,Defense and Security,4,1
+2023-10-01,2023-10,YENİ YOL,Education,16,3
+2023-10-01,2023-10,YENİ YOL,Energy and Natural Resources,11,3
+2023-10-01,2023-10,YENİ YOL,Environment and Urbanization,10,2
+2023-10-01,2023-10,YENİ YOL,Family and Social Services,5,1
+2023-10-01,2023-10,YENİ YOL,Health,16,3
+2023-10-01,2023-10,YENİ YOL,Internal Affairs and Security,13,1
+2023-10-01,2023-10,YENİ YOL,Labor and Social Security,3,1
+2023-10-01,2023-10,YENİ YOL,Law and Justice,20,2
+2023-10-01,2023-10,YENİ YOL,Presidency / Executive,27,5
+2023-10-01,2023-10,YENİ YOL,Trade and Economy,14,1
+2023-10-01,2023-10,YENİ YOL,Transportation and Infrastructure,14,2
+2023-10-01,2023-10,YENİ YOL,Youth and Sports,25,3
+2023-10-01,2023-10,İYİ Parti,Agriculture and Forestry,39,8
+2023-10-01,2023-10,İYİ Parti,Culture and Tourism,13,2
+2023-10-01,2023-10,İYİ Parti,Defense and Security,13,2
+2023-10-01,2023-10,İYİ Parti,Economy and Finance,67,14
+2023-10-01,2023-10,İYİ Parti,Education,48,10
+2023-10-01,2023-10,İYİ Parti,Energy and Natural Resources,21,4
+2023-10-01,2023-10,İYİ Parti,Environment and Urbanization,104,25
+2023-10-01,2023-10,İYİ Parti,Family and Social Services,22,3
+2023-10-01,2023-10,İYİ Parti,Foreign Affairs,10,1
+2023-10-01,2023-10,İYİ Parti,Health,40,7
+2023-10-01,2023-10,İYİ Parti,Industry and Technology,16,2
+2023-10-01,2023-10,İYİ Parti,Internal Affairs and Security,126,22
+2023-10-01,2023-10,İYİ Parti,Labor and Social Security,80,20
+2023-10-01,2023-10,İYİ Parti,Law and Justice,25,4
+2023-10-01,2023-10,İYİ Parti,Presidency / Executive,123,25
+2023-10-01,2023-10,İYİ Parti,Trade and Economy,22,5
+2023-10-01,2023-10,İYİ Parti,Transportation and Infrastructure,39,9
+2023-10-01,2023-10,İYİ Parti,Youth and Sports,39,9
+2023-11-01,2023-11,AK Parti,Agriculture and Forestry,7,1
+2023-11-01,2023-11,AK Parti,Economy and Finance,2,1
+2023-11-01,2023-11,AK Parti,Education,10,3
+2023-11-01,2023-11,AK Parti,Environment and Urbanization,4,1
+2023-11-01,2023-11,AK Parti,Foreign Affairs,4,1
+2023-11-01,2023-11,AK Parti,Health,19,3
+2023-11-01,2023-11,AK Parti,Internal Affairs and Security,13,2
+2023-11-01,2023-11,AK Parti,Law and Justice,22,4
+2023-11-01,2023-11,AK Parti,Trade and Economy,5,1
+2023-11-01,2023-11,AK Parti,Transportation and Infrastructure,13,2
+2023-11-01,2023-11,CHP,Agriculture and Forestry,185,41
+2023-11-01,2023-11,CHP,Culture and Tourism,67,14
+2023-11-01,2023-11,CHP,Defense and Security,31,5
+2023-11-01,2023-11,CHP,Economy and Finance,33,8
+2023-11-01,2023-11,CHP,Education,53,13
+2023-11-01,2023-11,CHP,Energy and Natural Resources,36,9
+2023-11-01,2023-11,CHP,Environment and Urbanization,204,45
+2023-11-01,2023-11,CHP,Family and Social Services,48,8
+2023-11-01,2023-11,CHP,Health,118,25
+2023-11-01,2023-11,CHP,Industry and Technology,6,2
+2023-11-01,2023-11,CHP,Internal Affairs and Security,133,29
+2023-11-01,2023-11,CHP,Labor and Social Security,44,15
+2023-11-01,2023-11,CHP,Law and Justice,86,21
+2023-11-01,2023-11,CHP,Parliamentary Administration,1,1
+2023-11-01,2023-11,CHP,Presidency / Executive,55,14
+2023-11-01,2023-11,CHP,Trade and Economy,26,6
+2023-11-01,2023-11,CHP,Transportation and Infrastructure,74,16
+2023-11-01,2023-11,CHP,Youth and Sports,52,11
+2023-11-01,2023-11,DEM PARTİ,Agriculture and Forestry,59,13
+2023-11-01,2023-11,DEM PARTİ,Culture and Tourism,10,2
+2023-11-01,2023-11,DEM PARTİ,Economy and Finance,2,1
+2023-11-01,2023-11,DEM PARTİ,Education,76,19
+2023-11-01,2023-11,DEM PARTİ,Energy and Natural Resources,70,8
+2023-11-01,2023-11,DEM PARTİ,Environment and Urbanization,345,60
+2023-11-01,2023-11,DEM PARTİ,Family and Social Services,106,18
+2023-11-01,2023-11,DEM PARTİ,Foreign Affairs,32,4
+2023-11-01,2023-11,DEM PARTİ,Health,96,24
+2023-11-01,2023-11,DEM PARTİ,Industry and Technology,4,1
+2023-11-01,2023-11,DEM PARTİ,Internal Affairs and Security,411,73
+2023-11-01,2023-11,DEM PARTİ,Labor and Social Security,87,18
+2023-11-01,2023-11,DEM PARTİ,Law and Justice,641,100
+2023-11-01,2023-11,DEM PARTİ,Presidency / Executive,99,11
+2023-11-01,2023-11,DEM PARTİ,Trade and Economy,17,3
+2023-11-01,2023-11,DEM PARTİ,Transportation and Infrastructure,52,11
+2023-11-01,2023-11,DEM PARTİ,Youth and Sports,49,7
+2023-11-01,2023-11,EMEP,Environment and Urbanization,5,1
+2023-11-01,2023-11,EMEP,Health,4,1
+2023-11-01,2023-11,EMEP,Internal Affairs and Security,21,4
+2023-11-01,2023-11,EMEP,Labor and Social Security,7,1
+2023-11-01,2023-11,EMEP,Presidency / Executive,3,1
+2023-11-01,2023-11,Other small parties,Agriculture and Forestry,13,3
+2023-11-01,2023-11,Other small parties,Defense and Security,9,2
+2023-11-01,2023-11,Other small parties,Education,11,3
+2023-11-01,2023-11,Other small parties,Energy and Natural Resources,2,1
+2023-11-01,2023-11,Other small parties,Environment and Urbanization,36,5
+2023-11-01,2023-11,Other small parties,Family and Social Services,6,2
+2023-11-01,2023-11,Other small parties,Foreign Affairs,8,2
+2023-11-01,2023-11,Other small parties,Health,38,6
+2023-11-01,2023-11,Other small parties,Industry and Technology,1,1
+2023-11-01,2023-11,Other small parties,Internal Affairs and Security,17,3
+2023-11-01,2023-11,Other small parties,Labor and Social Security,14,6
+2023-11-01,2023-11,Other small parties,Law and Justice,4,1
+2023-11-01,2023-11,Other small parties,Presidency / Executive,18,5
+2023-11-01,2023-11,Other small parties,Trade and Economy,5,2
+2023-11-01,2023-11,Other small parties,Transportation and Infrastructure,16,5
+2023-11-01,2023-11,Other small parties,Youth and Sports,23,5
+2023-11-01,2023-11,YENİ YOL,Agriculture and Forestry,51,9
+2023-11-01,2023-11,YENİ YOL,Culture and Tourism,6,1
+2023-11-01,2023-11,YENİ YOL,Economy and Finance,7,2
+2023-11-01,2023-11,YENİ YOL,Education,5,1
+2023-11-01,2023-11,YENİ YOL,Energy and Natural Resources,3,1
+2023-11-01,2023-11,YENİ YOL,Environment and Urbanization,13,2
+2023-11-01,2023-11,YENİ YOL,Health,31,4
+2023-11-01,2023-11,YENİ YOL,Internal Affairs and Security,7,3
+2023-11-01,2023-11,YENİ YOL,Labor and Social Security,6,1
+2023-11-01,2023-11,YENİ YOL,Law and Justice,28,5
+2023-11-01,2023-11,YENİ YOL,Presidency / Executive,10,2
+2023-11-01,2023-11,YENİ YOL,Trade and Economy,19,2
+2023-11-01,2023-11,YENİ YOL,Transportation and Infrastructure,10,2
+2023-11-01,2023-11,YENİ YOL,Youth and Sports,7,1
+2023-11-01,2023-11,İYİ Parti,Agriculture and Forestry,43,12
+2023-11-01,2023-11,İYİ Parti,Culture and Tourism,3,1
+2023-11-01,2023-11,İYİ Parti,Defense and Security,6,2
+2023-11-01,2023-11,İYİ Parti,Economy and Finance,18,6
+2023-11-01,2023-11,İYİ Parti,Education,34,7
+2023-11-01,2023-11,İYİ Parti,Energy and Natural Resources,2,1
+2023-11-01,2023-11,İYİ Parti,Environment and Urbanization,42,9
+2023-11-01,2023-11,İYİ Parti,Family and Social Services,3,2
+2023-11-01,2023-11,İYİ Parti,Health,33,6
+2023-11-01,2023-11,İYİ Parti,Industry and Technology,22,3
+2023-11-01,2023-11,İYİ Parti,Internal Affairs and Security,31,5
+2023-11-01,2023-11,İYİ Parti,Labor and Social Security,6,4
+2023-11-01,2023-11,İYİ Parti,Law and Justice,60,7
+2023-11-01,2023-11,İYİ Parti,Presidency / Executive,46,14
+2023-11-01,2023-11,İYİ Parti,Trade and Economy,14,4
+2023-11-01,2023-11,İYİ Parti,Transportation and Infrastructure,39,7
+2023-11-01,2023-11,İYİ Parti,Youth and Sports,13,4
+2023-12-01,2023-12,AK Parti,Agriculture and Forestry,5,1
+2023-12-01,2023-12,AK Parti,Culture and Tourism,3,1
+2023-12-01,2023-12,AK Parti,Education,15,4
+2023-12-01,2023-12,AK Parti,Energy and Natural Resources,3,1
+2023-12-01,2023-12,AK Parti,Environment and Urbanization,8,1
+2023-12-01,2023-12,AK Parti,Family and Social Services,6,2
+2023-12-01,2023-12,AK Parti,Health,6,1
+2023-12-01,2023-12,AK Parti,Industry and Technology,15,1
+2023-12-01,2023-12,AK Parti,Internal Affairs and Security,17,4
+2023-12-01,2023-12,AK Parti,Labor and Social Security,8,2
+2023-12-01,2023-12,AK Parti,Law and Justice,1,1
+2023-12-01,2023-12,AK Parti,Presidency / Executive,20,5
+2023-12-01,2023-12,AK Parti,Transportation and Infrastructure,9,2
+2023-12-01,2023-12,CHP,Agriculture and Forestry,227,65
+2023-12-01,2023-12,CHP,Culture and Tourism,33,8
+2023-12-01,2023-12,CHP,Defense and Security,32,7
+2023-12-01,2023-12,CHP,Economy and Finance,135,25
+2023-12-01,2023-12,CHP,Education,148,31
+2023-12-01,2023-12,CHP,Energy and Natural Resources,73,14
+2023-12-01,2023-12,CHP,Environment and Urbanization,229,48
+2023-12-01,2023-12,CHP,Family and Social Services,84,20
+2023-12-01,2023-12,CHP,Foreign Affairs,11,3
+2023-12-01,2023-12,CHP,Health,147,33
+2023-12-01,2023-12,CHP,Industry and Technology,17,4
+2023-12-01,2023-12,CHP,Internal Affairs and Security,244,49
+2023-12-01,2023-12,CHP,Labor and Social Security,78,23
+2023-12-01,2023-12,CHP,Law and Justice,91,20
+2023-12-01,2023-12,CHP,Parliamentary Administration,22,5
+2023-12-01,2023-12,CHP,Presidency / Executive,61,15
+2023-12-01,2023-12,CHP,Trade and Economy,18,4
+2023-12-01,2023-12,CHP,Transportation and Infrastructure,183,37
+2023-12-01,2023-12,CHP,Youth and Sports,85,16
+2023-12-01,2023-12,DEM PARTİ,Agriculture and Forestry,119,19
+2023-12-01,2023-12,DEM PARTİ,Culture and Tourism,22,4
+2023-12-01,2023-12,DEM PARTİ,Defense and Security,1,1
+2023-12-01,2023-12,DEM PARTİ,Economy and Finance,11,3
+2023-12-01,2023-12,DEM PARTİ,Education,211,28
+2023-12-01,2023-12,DEM PARTİ,Energy and Natural Resources,46,11
+2023-12-01,2023-12,DEM PARTİ,Environment and Urbanization,519,55
+2023-12-01,2023-12,DEM PARTİ,Family and Social Services,220,27
+2023-12-01,2023-12,DEM PARTİ,Foreign Affairs,10,1
+2023-12-01,2023-12,DEM PARTİ,Health,85,14
+2023-12-01,2023-12,DEM PARTİ,Industry and Technology,26,3
+2023-12-01,2023-12,DEM PARTİ,Internal Affairs and Security,632,100
+2023-12-01,2023-12,DEM PARTİ,Labor and Social Security,109,17
+2023-12-01,2023-12,DEM PARTİ,Law and Justice,544,84
+2023-12-01,2023-12,DEM PARTİ,Parliamentary Administration,48,10
+2023-12-01,2023-12,DEM PARTİ,Presidency / Executive,141,24
+2023-12-01,2023-12,DEM PARTİ,Transportation and Infrastructure,40,9
+2023-12-01,2023-12,DEM PARTİ,Youth and Sports,20,2
+2023-12-01,2023-12,EMEP,Economy and Finance,1,1
+2023-12-01,2023-12,EMEP,Health,33,3
+2023-12-01,2023-12,EMEP,Labor and Social Security,6,1
+2023-12-01,2023-12,EMEP,Law and Justice,14,1
+2023-12-01,2023-12,EMEP,Presidency / Executive,7,2
+2023-12-01,2023-12,Other small parties,Agriculture and Forestry,12,6
+2023-12-01,2023-12,Other small parties,Culture and Tourism,6,2
+2023-12-01,2023-12,Other small parties,Defense and Security,8,3
+2023-12-01,2023-12,Other small parties,Education,23,9
+2023-12-01,2023-12,Other small parties,Energy and Natural Resources,34,12
+2023-12-01,2023-12,Other small parties,Environment and Urbanization,25,7
+2023-12-01,2023-12,Other small parties,Family and Social Services,4,2
+2023-12-01,2023-12,Other small parties,Health,2,1
+2023-12-01,2023-12,Other small parties,Internal Affairs and Security,39,11
+2023-12-01,2023-12,Other small parties,Labor and Social Security,5,2
+2023-12-01,2023-12,Other small parties,Law and Justice,12,3
+2023-12-01,2023-12,Other small parties,Presidency / Executive,6,1
+2023-12-01,2023-12,Other small parties,Trade and Economy,5,1
+2023-12-01,2023-12,Other small parties,Transportation and Infrastructure,12,8
+2023-12-01,2023-12,Other small parties,Youth and Sports,7,2
+2023-12-01,2023-12,YENİ YOL,Agriculture and Forestry,48,7
+2023-12-01,2023-12,YENİ YOL,Culture and Tourism,3,1
+2023-12-01,2023-12,YENİ YOL,Education,24,3
+2023-12-01,2023-12,YENİ YOL,Energy and Natural Resources,3,1
+2023-12-01,2023-12,YENİ YOL,Environment and Urbanization,21,4
+2023-12-01,2023-12,YENİ YOL,Family and Social Services,31,4
+2023-12-01,2023-12,YENİ YOL,Foreign Affairs,4,1
+2023-12-01,2023-12,YENİ YOL,Health,6,1
+2023-12-01,2023-12,YENİ YOL,Internal Affairs and Security,6,1
+2023-12-01,2023-12,YENİ YOL,Law and Justice,8,2
+2023-12-01,2023-12,YENİ YOL,Trade and Economy,4,1
+2023-12-01,2023-12,YENİ YOL,Transportation and Infrastructure,4,1
+2023-12-01,2023-12,İYİ Parti,Agriculture and Forestry,42,9
+2023-12-01,2023-12,İYİ Parti,Culture and Tourism,11,2
+2023-12-01,2023-12,İYİ Parti,Defense and Security,6,1
+2023-12-01,2023-12,İYİ Parti,Economy and Finance,24,5
+2023-12-01,2023-12,İYİ Parti,Education,8,2
+2023-12-01,2023-12,İYİ Parti,Energy and Natural Resources,12,2
+2023-12-01,2023-12,İYİ Parti,Environment and Urbanization,27,6
+2023-12-01,2023-12,İYİ Parti,Family and Social Services,9,2
+2023-12-01,2023-12,İYİ Parti,Foreign Affairs,17,4
+2023-12-01,2023-12,İYİ Parti,Health,18,3
+2023-12-01,2023-12,İYİ Parti,Internal Affairs and Security,46,9
+2023-12-01,2023-12,İYİ Parti,Labor and Social Security,13,3
+2023-12-01,2023-12,İYİ Parti,Law and Justice,37,9
+2023-12-01,2023-12,İYİ Parti,Parliamentary Administration,5,1
+2023-12-01,2023-12,İYİ Parti,Presidency / Executive,14,5
+2023-12-01,2023-12,İYİ Parti,Trade and Economy,9,2
+2023-12-01,2023-12,İYİ Parti,Transportation and Infrastructure,25,5
+2023-12-01,2023-12,İYİ Parti,Youth and Sports,14,3
+2024-01-01,2024-01,AK Parti,Defense and Security,9,2
+2024-01-01,2024-01,AK Parti,Economy and Finance,15,2
+2024-01-01,2024-01,AK Parti,Education,4,1
+2024-01-01,2024-01,AK Parti,Family and Social Services,12,2
+2024-01-01,2024-01,AK Parti,Foreign Affairs,6,1
+2024-01-01,2024-01,AK Parti,Health,12,2
+2024-01-01,2024-01,AK Parti,Industry and Technology,4,1
+2024-01-01,2024-01,AK Parti,Internal Affairs and Security,8,2
+2024-01-01,2024-01,AK Parti,Law and Justice,4,1
+2024-01-01,2024-01,AK Parti,Presidency / Executive,9,2
+2024-01-01,2024-01,AK Parti,Transportation and Infrastructure,4,1
+2024-01-01,2024-01,CHP,Agriculture and Forestry,120,26
+2024-01-01,2024-01,CHP,Culture and Tourism,88,21
+2024-01-01,2024-01,CHP,Defense and Security,40,8
+2024-01-01,2024-01,CHP,Economy and Finance,69,19
+2024-01-01,2024-01,CHP,Education,159,35
+2024-01-01,2024-01,CHP,Energy and Natural Resources,350,53
+2024-01-01,2024-01,CHP,Environment and Urbanization,266,55
+2024-01-01,2024-01,CHP,Family and Social Services,61,15
+2024-01-01,2024-01,CHP,Foreign Affairs,19,5
+2024-01-01,2024-01,CHP,Health,276,47
+2024-01-01,2024-01,CHP,Industry and Technology,19,4
+2024-01-01,2024-01,CHP,Internal Affairs and Security,153,34
+2024-01-01,2024-01,CHP,Labor and Social Security,125,27
+2024-01-01,2024-01,CHP,Law and Justice,96,21
+2024-01-01,2024-01,CHP,Parliamentary Administration,11,2
+2024-01-01,2024-01,CHP,Presidency / Executive,165,33
+2024-01-01,2024-01,CHP,Trade and Economy,33,8
+2024-01-01,2024-01,CHP,Transportation and Infrastructure,296,57
+2024-01-01,2024-01,CHP,Youth and Sports,45,10
+2024-01-01,2024-01,DEM PARTİ,Agriculture and Forestry,52,9
+2024-01-01,2024-01,DEM PARTİ,Culture and Tourism,31,5
+2024-01-01,2024-01,DEM PARTİ,Defense and Security,2,1
+2024-01-01,2024-01,DEM PARTİ,Economy and Finance,24,3
+2024-01-01,2024-01,DEM PARTİ,Education,207,38
+2024-01-01,2024-01,DEM PARTİ,Energy and Natural Resources,48,13
+2024-01-01,2024-01,DEM PARTİ,Environment and Urbanization,318,65
+2024-01-01,2024-01,DEM PARTİ,Family and Social Services,48,10
+2024-01-01,2024-01,DEM PARTİ,Foreign Affairs,5,1
+2024-01-01,2024-01,DEM PARTİ,Health,132,28
+2024-01-01,2024-01,DEM PARTİ,Industry and Technology,9,2
+2024-01-01,2024-01,DEM PARTİ,Internal Affairs and Security,403,80
+2024-01-01,2024-01,DEM PARTİ,Labor and Social Security,164,34
+2024-01-01,2024-01,DEM PARTİ,Law and Justice,546,96
+2024-01-01,2024-01,DEM PARTİ,Presidency / Executive,98,12
+2024-01-01,2024-01,DEM PARTİ,Transportation and Infrastructure,99,15
+2024-01-01,2024-01,DEM PARTİ,Youth and Sports,47,8
+2024-01-01,2024-01,EMEP,Agriculture and Forestry,4,1
+2024-01-01,2024-01,EMEP,Culture and Tourism,8,1
+2024-01-01,2024-01,EMEP,Education,17,3
+2024-01-01,2024-01,EMEP,Health,10,2
+2024-01-01,2024-01,EMEP,Industry and Technology,6,1
+2024-01-01,2024-01,EMEP,Internal Affairs and Security,2,1
+2024-01-01,2024-01,EMEP,Labor and Social Security,31,5
+2024-01-01,2024-01,EMEP,Law and Justice,5,1
+2024-01-01,2024-01,Other small parties,Agriculture and Forestry,20,3
+2024-01-01,2024-01,Other small parties,Defense and Security,1,1
+2024-01-01,2024-01,Other small parties,Education,16,3
+2024-01-01,2024-01,Other small parties,Energy and Natural Resources,3,1
+2024-01-01,2024-01,Other small parties,Environment and Urbanization,44,7
+2024-01-01,2024-01,Other small parties,Family and Social Services,13,2
+2024-01-01,2024-01,Other small parties,Foreign Affairs,2,1
+2024-01-01,2024-01,Other small parties,Health,15,3
+2024-01-01,2024-01,Other small parties,Industry and Technology,7,1
+2024-01-01,2024-01,Other small parties,Internal Affairs and Security,34,6
+2024-01-01,2024-01,Other small parties,Labor and Social Security,13,3
+2024-01-01,2024-01,Other small parties,Law and Justice,5,1
+2024-01-01,2024-01,Other small parties,Presidency / Executive,5,2
+2024-01-01,2024-01,Other small parties,Transportation and Infrastructure,2,1
+2024-01-01,2024-01,Other small parties,Youth and Sports,9,1
+2024-01-01,2024-01,YENİ YOL,Agriculture and Forestry,24,3
+2024-01-01,2024-01,YENİ YOL,Culture and Tourism,19,2
+2024-01-01,2024-01,YENİ YOL,Economy and Finance,3,1
+2024-01-01,2024-01,YENİ YOL,Education,5,2
+2024-01-01,2024-01,YENİ YOL,Environment and Urbanization,13,2
+2024-01-01,2024-01,YENİ YOL,Health,12,2
+2024-01-01,2024-01,YENİ YOL,Industry and Technology,20,3
+2024-01-01,2024-01,YENİ YOL,Labor and Social Security,3,1
+2024-01-01,2024-01,YENİ YOL,Law and Justice,5,1
+2024-01-01,2024-01,YENİ YOL,Presidency / Executive,24,4
+2024-01-01,2024-01,YENİ YOL,Trade and Economy,17,3
+2024-01-01,2024-01,YENİ YOL,Transportation and Infrastructure,21,5
+2024-01-01,2024-01,YENİ YOL,Youth and Sports,5,2
+2024-01-01,2024-01,İYİ Parti,Agriculture and Forestry,41,9
+2024-01-01,2024-01,İYİ Parti,Culture and Tourism,17,3
+2024-01-01,2024-01,İYİ Parti,Defense and Security,31,3
+2024-01-01,2024-01,İYİ Parti,Economy and Finance,49,12
+2024-01-01,2024-01,İYİ Parti,Education,31,7
+2024-01-01,2024-01,İYİ Parti,Energy and Natural Resources,17,3
+2024-01-01,2024-01,İYİ Parti,Environment and Urbanization,69,9
+2024-01-01,2024-01,İYİ Parti,Family and Social Services,31,6
+2024-01-01,2024-01,İYİ Parti,Foreign Affairs,17,3
+2024-01-01,2024-01,İYİ Parti,Health,41,8
+2024-01-01,2024-01,İYİ Parti,Industry and Technology,31,3
+2024-01-01,2024-01,İYİ Parti,Internal Affairs and Security,68,14
+2024-01-01,2024-01,İYİ Parti,Labor and Social Security,74,17
+2024-01-01,2024-01,İYİ Parti,Law and Justice,30,6
+2024-01-01,2024-01,İYİ Parti,Presidency / Executive,54,20
+2024-01-01,2024-01,İYİ Parti,Trade and Economy,4,2
+2024-01-01,2024-01,İYİ Parti,Transportation and Infrastructure,23,8
+2024-01-01,2024-01,İYİ Parti,Youth and Sports,18,3
+2024-02-01,2024-02,AK Parti,Agriculture and Forestry,39,8
+2024-02-01,2024-02,AK Parti,Culture and Tourism,7,1
+2024-02-01,2024-02,AK Parti,Defense and Security,5,1
+2024-02-01,2024-02,AK Parti,Economy and Finance,2,1
+2024-02-01,2024-02,AK Parti,Education,12,3
+2024-02-01,2024-02,AK Parti,Energy and Natural Resources,18,3
+2024-02-01,2024-02,AK Parti,Environment and Urbanization,44,5
+2024-02-01,2024-02,AK Parti,Foreign Affairs,3,1
+2024-02-01,2024-02,AK Parti,Health,8,2
+2024-02-01,2024-02,AK Parti,Industry and Technology,4,1
+2024-02-01,2024-02,AK Parti,Internal Affairs and Security,13,4
+2024-02-01,2024-02,AK Parti,Labor and Social Security,11,3
+2024-02-01,2024-02,AK Parti,Law and Justice,4,1
+2024-02-01,2024-02,AK Parti,Presidency / Executive,12,3
+2024-02-01,2024-02,AK Parti,Trade and Economy,11,3
+2024-02-01,2024-02,CHP,Agriculture and Forestry,121,26
+2024-02-01,2024-02,CHP,Culture and Tourism,32,5
+2024-02-01,2024-02,CHP,Defense and Security,23,6
+2024-02-01,2024-02,CHP,Economy and Finance,50,10
+2024-02-01,2024-02,CHP,Education,158,25
+2024-02-01,2024-02,CHP,Energy and Natural Resources,146,35
+2024-02-01,2024-02,CHP,Environment and Urbanization,320,71
+2024-02-01,2024-02,CHP,Family and Social Services,77,17
+2024-02-01,2024-02,CHP,Foreign Affairs,21,3
+2024-02-01,2024-02,CHP,Health,228,44
+2024-02-01,2024-02,CHP,Industry and Technology,15,2
+2024-02-01,2024-02,CHP,Internal Affairs and Security,317,63
+2024-02-01,2024-02,CHP,Labor and Social Security,60,14
+2024-02-01,2024-02,CHP,Law and Justice,55,11
+2024-02-01,2024-02,CHP,Parliamentary Administration,7,2
+2024-02-01,2024-02,CHP,Presidency / Executive,138,27
+2024-02-01,2024-02,CHP,Trade and Economy,31,7
+2024-02-01,2024-02,CHP,Transportation and Infrastructure,167,36
+2024-02-01,2024-02,CHP,Youth and Sports,17,4
+2024-02-01,2024-02,DEM PARTİ,Agriculture and Forestry,24,5
+2024-02-01,2024-02,DEM PARTİ,Culture and Tourism,25,7
+2024-02-01,2024-02,DEM PARTİ,Defense and Security,1,1
+2024-02-01,2024-02,DEM PARTİ,Economy and Finance,1,1
+2024-02-01,2024-02,DEM PARTİ,Education,185,33
+2024-02-01,2024-02,DEM PARTİ,Energy and Natural Resources,60,10
+2024-02-01,2024-02,DEM PARTİ,Environment and Urbanization,338,59
+2024-02-01,2024-02,DEM PARTİ,Family and Social Services,77,12
+2024-02-01,2024-02,DEM PARTİ,Foreign Affairs,15,3
+2024-02-01,2024-02,DEM PARTİ,Health,203,27
+2024-02-01,2024-02,DEM PARTİ,Industry and Technology,1,1
+2024-02-01,2024-02,DEM PARTİ,Internal Affairs and Security,199,33
+2024-02-01,2024-02,DEM PARTİ,Labor and Social Security,33,10
+2024-02-01,2024-02,DEM PARTİ,Law and Justice,475,86
+2024-02-01,2024-02,DEM PARTİ,Parliamentary Administration,6,2
+2024-02-01,2024-02,DEM PARTİ,Presidency / Executive,120,12
+2024-02-01,2024-02,DEM PARTİ,Trade and Economy,7,3
+2024-02-01,2024-02,DEM PARTİ,Transportation and Infrastructure,58,9
+2024-02-01,2024-02,DEM PARTİ,Youth and Sports,5,2
+2024-02-01,2024-02,EMEP,Culture and Tourism,7,1
+2024-02-01,2024-02,EMEP,Education,24,4
+2024-02-01,2024-02,EMEP,Environment and Urbanization,19,2
+2024-02-01,2024-02,EMEP,Health,15,3
+2024-02-01,2024-02,EMEP,Labor and Social Security,26,7
+2024-02-01,2024-02,EMEP,Law and Justice,4,1
+2024-02-01,2024-02,Other small parties,Agriculture and Forestry,30,5
+2024-02-01,2024-02,Other small parties,Culture and Tourism,12,3
+2024-02-01,2024-02,Other small parties,Defense and Security,16,3
+2024-02-01,2024-02,Other small parties,Education,25,5
+2024-02-01,2024-02,Other small parties,Energy and Natural Resources,5,1
+2024-02-01,2024-02,Other small parties,Environment and Urbanization,26,5
+2024-02-01,2024-02,Other small parties,Family and Social Services,11,1
+2024-02-01,2024-02,Other small parties,Internal Affairs and Security,13,3
+2024-02-01,2024-02,Other small parties,Labor and Social Security,9,1
+2024-02-01,2024-02,Other small parties,Law and Justice,2,1
+2024-02-01,2024-02,Other small parties,Presidency / Executive,4,1
+2024-02-01,2024-02,YENİ YOL,Agriculture and Forestry,33,5
+2024-02-01,2024-02,YENİ YOL,Economy and Finance,8,2
+2024-02-01,2024-02,YENİ YOL,Education,24,4
+2024-02-01,2024-02,YENİ YOL,Environment and Urbanization,12,2
+2024-02-01,2024-02,YENİ YOL,Family and Social Services,8,1
+2024-02-01,2024-02,YENİ YOL,Foreign Affairs,7,1
+2024-02-01,2024-02,YENİ YOL,Internal Affairs and Security,9,2
+2024-02-01,2024-02,YENİ YOL,Presidency / Executive,14,3
+2024-02-01,2024-02,YENİ YOL,Transportation and Infrastructure,7,2
+2024-02-01,2024-02,YENİ YOL,Youth and Sports,6,1
+2024-02-01,2024-02,İYİ Parti,Agriculture and Forestry,15,4
+2024-02-01,2024-02,İYİ Parti,Culture and Tourism,6,2
+2024-02-01,2024-02,İYİ Parti,Defense and Security,2,1
+2024-02-01,2024-02,İYİ Parti,Economy and Finance,12,3
+2024-02-01,2024-02,İYİ Parti,Education,23,6
+2024-02-01,2024-02,İYİ Parti,Energy and Natural Resources,9,2
+2024-02-01,2024-02,İYİ Parti,Environment and Urbanization,20,4
+2024-02-01,2024-02,İYİ Parti,Family and Social Services,5,1
+2024-02-01,2024-02,İYİ Parti,Foreign Affairs,11,3
+2024-02-01,2024-02,İYİ Parti,Health,24,5
+2024-02-01,2024-02,İYİ Parti,Industry and Technology,3,1
+2024-02-01,2024-02,İYİ Parti,Internal Affairs and Security,21,5
+2024-02-01,2024-02,İYİ Parti,Labor and Social Security,6,2
+2024-02-01,2024-02,İYİ Parti,Law and Justice,5,2
+2024-02-01,2024-02,İYİ Parti,Presidency / Executive,20,4
+2024-02-01,2024-02,İYİ Parti,Trade and Economy,6,1
+2024-02-01,2024-02,İYİ Parti,Transportation and Infrastructure,9,3
+2024-02-01,2024-02,İYİ Parti,Youth and Sports,4,1
+2024-03-01,2024-03,AK Parti,Economy and Finance,5,1
+2024-03-01,2024-03,AK Parti,Environment and Urbanization,44,5
+2024-03-01,2024-03,AK Parti,Health,14,1
+2024-03-01,2024-03,AK Parti,Internal Affairs and Security,10,2
+2024-03-01,2024-03,AK Parti,Labor and Social Security,13,4
+2024-03-01,2024-03,AK Parti,Law and Justice,4,2
+2024-03-01,2024-03,AK Parti,Presidency / Executive,4,2
+2024-03-01,2024-03,CHP,Agriculture and Forestry,186,40
+2024-03-01,2024-03,CHP,Culture and Tourism,45,9
+2024-03-01,2024-03,CHP,Defense and Security,45,9
+2024-03-01,2024-03,CHP,Economy and Finance,121,24
+2024-03-01,2024-03,CHP,Education,251,48
+2024-03-01,2024-03,CHP,Energy and Natural Resources,149,32
+2024-03-01,2024-03,CHP,Environment and Urbanization,429,95
+2024-03-01,2024-03,CHP,Family and Social Services,61,12
+2024-03-01,2024-03,CHP,Foreign Affairs,221,35
+2024-03-01,2024-03,CHP,Health,214,46
+2024-03-01,2024-03,CHP,Industry and Technology,23,5
+2024-03-01,2024-03,CHP,Internal Affairs and Security,287,55
+2024-03-01,2024-03,CHP,Labor and Social Security,91,26
+2024-03-01,2024-03,CHP,Law and Justice,74,17
+2024-03-01,2024-03,CHP,Parliamentary Administration,23,3
+2024-03-01,2024-03,CHP,Presidency / Executive,85,21
+2024-03-01,2024-03,CHP,Trade and Economy,52,13
+2024-03-01,2024-03,CHP,Transportation and Infrastructure,120,23
+2024-03-01,2024-03,CHP,Youth and Sports,35,7
+2024-03-01,2024-03,DEM PARTİ,Agriculture and Forestry,21,4
+2024-03-01,2024-03,DEM PARTİ,Culture and Tourism,20,5
+2024-03-01,2024-03,DEM PARTİ,Defense and Security,7,3
+2024-03-01,2024-03,DEM PARTİ,Economy and Finance,12,4
+2024-03-01,2024-03,DEM PARTİ,Education,29,7
+2024-03-01,2024-03,DEM PARTİ,Energy and Natural Resources,13,4
+2024-03-01,2024-03,DEM PARTİ,Environment and Urbanization,191,52
+2024-03-01,2024-03,DEM PARTİ,Family and Social Services,21,6
+2024-03-01,2024-03,DEM PARTİ,Foreign Affairs,4,1
+2024-03-01,2024-03,DEM PARTİ,Health,89,17
+2024-03-01,2024-03,DEM PARTİ,Internal Affairs and Security,210,40
+2024-03-01,2024-03,DEM PARTİ,Labor and Social Security,38,14
+2024-03-01,2024-03,DEM PARTİ,Law and Justice,627,103
+2024-03-01,2024-03,DEM PARTİ,Parliamentary Administration,3,1
+2024-03-01,2024-03,DEM PARTİ,Presidency / Executive,15,5
+2024-03-01,2024-03,DEM PARTİ,Transportation and Infrastructure,14,4
+2024-03-01,2024-03,DEM PARTİ,Youth and Sports,3,1
+2024-03-01,2024-03,EMEP,Environment and Urbanization,5,1
+2024-03-01,2024-03,EMEP,Family and Social Services,6,1
+2024-03-01,2024-03,EMEP,Health,7,1
+2024-03-01,2024-03,EMEP,Labor and Social Security,19,5
+2024-03-01,2024-03,EMEP,Law and Justice,4,1
+2024-03-01,2024-03,Other small parties,Economy and Finance,4,1
+2024-03-01,2024-03,Other small parties,Energy and Natural Resources,7,1
+2024-03-01,2024-03,Other small parties,Environment and Urbanization,12,2
+2024-03-01,2024-03,Other small parties,Family and Social Services,14,1
+2024-03-01,2024-03,Other small parties,Industry and Technology,2,1
+2024-03-01,2024-03,Other small parties,Internal Affairs and Security,13,3
+2024-03-01,2024-03,Other small parties,Labor and Social Security,2,1
+2024-03-01,2024-03,Other small parties,Law and Justice,9,1
+2024-03-01,2024-03,Other small parties,Presidency / Executive,9,2
+2024-03-01,2024-03,Other small parties,Transportation and Infrastructure,5,2
+2024-03-01,2024-03,YENİ YOL,Agriculture and Forestry,10,2
+2024-03-01,2024-03,YENİ YOL,Economy and Finance,5,1
+2024-03-01,2024-03,YENİ YOL,Education,18,3
+2024-03-01,2024-03,YENİ YOL,Environment and Urbanization,37,6
+2024-03-01,2024-03,YENİ YOL,Health,7,2
+2024-03-01,2024-03,YENİ YOL,Internal Affairs and Security,13,2
+2024-03-01,2024-03,YENİ YOL,Labor and Social Security,7,1
+2024-03-01,2024-03,YENİ YOL,Law and Justice,10,3
+2024-03-01,2024-03,İYİ Parti,Agriculture and Forestry,15,6
+2024-03-01,2024-03,İYİ Parti,Defense and Security,13,2
+2024-03-01,2024-03,İYİ Parti,Economy and Finance,28,6
+2024-03-01,2024-03,İYİ Parti,Education,12,4
+2024-03-01,2024-03,İYİ Parti,Energy and Natural Resources,9,1
+2024-03-01,2024-03,İYİ Parti,Environment and Urbanization,44,8
+2024-03-01,2024-03,İYİ Parti,Family and Social Services,1,1
+2024-03-01,2024-03,İYİ Parti,Health,3,1
+2024-03-01,2024-03,İYİ Parti,Internal Affairs and Security,40,8
+2024-03-01,2024-03,İYİ Parti,Labor and Social Security,35,5
+2024-03-01,2024-03,İYİ Parti,Law and Justice,14,3
+2024-03-01,2024-03,İYİ Parti,Presidency / Executive,24,6
+2024-03-01,2024-03,İYİ Parti,Trade and Economy,8,3
+2024-03-01,2024-03,İYİ Parti,Transportation and Infrastructure,4,1
+2024-03-01,2024-03,İYİ Parti,Youth and Sports,3,1
+2024-04-01,2024-04,AK Parti,Education,4,1
+2024-04-01,2024-04,AK Parti,Energy and Natural Resources,7,1
+2024-04-01,2024-04,AK Parti,Health,6,1
+2024-04-01,2024-04,AK Parti,Internal Affairs and Security,9,2
+2024-04-01,2024-04,AK Parti,Presidency / Executive,5,1
+2024-04-01,2024-04,AK Parti,Transportation and Infrastructure,9,3
+2024-04-01,2024-04,CHP,Agriculture and Forestry,95,23
+2024-04-01,2024-04,CHP,Culture and Tourism,46,10
+2024-04-01,2024-04,CHP,Defense and Security,46,11
+2024-04-01,2024-04,CHP,Economy and Finance,67,13
+2024-04-01,2024-04,CHP,Education,116,17
+2024-04-01,2024-04,CHP,Energy and Natural Resources,41,9
+2024-04-01,2024-04,CHP,Environment and Urbanization,91,24
+2024-04-01,2024-04,CHP,Family and Social Services,26,7
+2024-04-01,2024-04,CHP,Foreign Affairs,2,1
+2024-04-01,2024-04,CHP,Health,73,19
+2024-04-01,2024-04,CHP,Industry and Technology,7,3
+2024-04-01,2024-04,CHP,Internal Affairs and Security,133,29
+2024-04-01,2024-04,CHP,Labor and Social Security,55,13
+2024-04-01,2024-04,CHP,Law and Justice,29,6
+2024-04-01,2024-04,CHP,Presidency / Executive,93,30
+2024-04-01,2024-04,CHP,Trade and Economy,41,8
+2024-04-01,2024-04,CHP,Transportation and Infrastructure,67,15
+2024-04-01,2024-04,CHP,Youth and Sports,22,4
+2024-04-01,2024-04,DEM PARTİ,Agriculture and Forestry,85,11
+2024-04-01,2024-04,DEM PARTİ,Culture and Tourism,19,3
+2024-04-01,2024-04,DEM PARTİ,Defense and Security,9,2
+2024-04-01,2024-04,DEM PARTİ,Education,62,14
+2024-04-01,2024-04,DEM PARTİ,Energy and Natural Resources,43,9
+2024-04-01,2024-04,DEM PARTİ,Environment and Urbanization,196,43
+2024-04-01,2024-04,DEM PARTİ,Family and Social Services,40,9
+2024-04-01,2024-04,DEM PARTİ,Foreign Affairs,6,2
+2024-04-01,2024-04,DEM PARTİ,Health,95,16
+2024-04-01,2024-04,DEM PARTİ,Internal Affairs and Security,267,42
+2024-04-01,2024-04,DEM PARTİ,Labor and Social Security,71,12
+2024-04-01,2024-04,DEM PARTİ,Law and Justice,483,82
+2024-04-01,2024-04,DEM PARTİ,Presidency / Executive,27,6
+2024-04-01,2024-04,DEM PARTİ,Trade and Economy,6,1
+2024-04-01,2024-04,DEM PARTİ,Transportation and Infrastructure,47,10
+2024-04-01,2024-04,DEM PARTİ,Youth and Sports,8,1
+2024-04-01,2024-04,EMEP,Culture and Tourism,4,1
+2024-04-01,2024-04,EMEP,Defense and Security,5,1
+2024-04-01,2024-04,EMEP,Education,4,1
+2024-04-01,2024-04,EMEP,Foreign Affairs,5,1
+2024-04-01,2024-04,EMEP,Industry and Technology,6,1
+2024-04-01,2024-04,EMEP,Internal Affairs and Security,18,4
+2024-04-01,2024-04,EMEP,Labor and Social Security,19,4
+2024-04-01,2024-04,EMEP,Transportation and Infrastructure,4,1
+2024-04-01,2024-04,Other small parties,Agriculture and Forestry,16,1
+2024-04-01,2024-04,Other small parties,Defense and Security,3,1
+2024-04-01,2024-04,Other small parties,Family and Social Services,6,1
+2024-04-01,2024-04,Other small parties,Foreign Affairs,8,2
+2024-04-01,2024-04,Other small parties,Internal Affairs and Security,23,5
+2024-04-01,2024-04,Other small parties,Law and Justice,10,3
+2024-04-01,2024-04,Other small parties,Trade and Economy,4,1
+2024-04-01,2024-04,YENİ YOL,Agriculture and Forestry,7,2
+2024-04-01,2024-04,YENİ YOL,Economy and Finance,8,2
+2024-04-01,2024-04,YENİ YOL,Education,4,1
+2024-04-01,2024-04,YENİ YOL,Energy and Natural Resources,4,1
+2024-04-01,2024-04,YENİ YOL,Environment and Urbanization,17,4
+2024-04-01,2024-04,YENİ YOL,Foreign Affairs,13,2
+2024-04-01,2024-04,YENİ YOL,Health,7,2
+2024-04-01,2024-04,YENİ YOL,Labor and Social Security,7,1
+2024-04-01,2024-04,YENİ YOL,Presidency / Executive,9,2
+2024-04-01,2024-04,İYİ Parti,Agriculture and Forestry,7,1
+2024-04-01,2024-04,İYİ Parti,Defense and Security,1,1
+2024-04-01,2024-04,İYİ Parti,Education,12,2
+2024-04-01,2024-04,İYİ Parti,Environment and Urbanization,9,1
+2024-04-01,2024-04,İYİ Parti,Foreign Affairs,6,1
+2024-04-01,2024-04,İYİ Parti,Health,4,1
+2024-04-01,2024-04,İYİ Parti,Internal Affairs and Security,16,3
+2024-04-01,2024-04,İYİ Parti,Law and Justice,3,1
+2024-04-01,2024-04,İYİ Parti,Presidency / Executive,23,5
+2024-04-01,2024-04,İYİ Parti,Youth and Sports,6,1
+2024-05-01,2024-05,AK Parti,Agriculture and Forestry,42,6
+2024-05-01,2024-05,AK Parti,Culture and Tourism,6,1
+2024-05-01,2024-05,AK Parti,Defense and Security,6,1
+2024-05-01,2024-05,AK Parti,Economy and Finance,21,4
+2024-05-01,2024-05,AK Parti,Education,12,2
+2024-05-01,2024-05,AK Parti,Energy and Natural Resources,6,1
+2024-05-01,2024-05,AK Parti,Environment and Urbanization,14,5
+2024-05-01,2024-05,AK Parti,Family and Social Services,12,2
+2024-05-01,2024-05,AK Parti,Foreign Affairs,6,1
+2024-05-01,2024-05,AK Parti,Health,15,4
+2024-05-01,2024-05,AK Parti,Industry and Technology,6,1
+2024-05-01,2024-05,AK Parti,Internal Affairs and Security,9,2
+2024-05-01,2024-05,AK Parti,Labor and Social Security,6,1
+2024-05-01,2024-05,AK Parti,Law and Justice,14,2
+2024-05-01,2024-05,AK Parti,Presidency / Executive,8,2
+2024-05-01,2024-05,AK Parti,Trade and Economy,6,1
+2024-05-01,2024-05,AK Parti,Transportation and Infrastructure,36,7
+2024-05-01,2024-05,AK Parti,Youth and Sports,10,2
+2024-05-01,2024-05,CHP,Agriculture and Forestry,336,66
+2024-05-01,2024-05,CHP,Culture and Tourism,88,19
+2024-05-01,2024-05,CHP,Defense and Security,19,7
+2024-05-01,2024-05,CHP,Economy and Finance,237,47
+2024-05-01,2024-05,CHP,Education,157,33
+2024-05-01,2024-05,CHP,Energy and Natural Resources,199,39
+2024-05-01,2024-05,CHP,Environment and Urbanization,209,44
+2024-05-01,2024-05,CHP,Family and Social Services,71,15
+2024-05-01,2024-05,CHP,Foreign Affairs,48,10
+2024-05-01,2024-05,CHP,Health,218,43
+2024-05-01,2024-05,CHP,Industry and Technology,45,12
+2024-05-01,2024-05,CHP,Internal Affairs and Security,287,69
+2024-05-01,2024-05,CHP,Labor and Social Security,94,24
+2024-05-01,2024-05,CHP,Law and Justice,153,37
+2024-05-01,2024-05,CHP,Presidency / Executive,142,27
+2024-05-01,2024-05,CHP,Trade and Economy,64,12
+2024-05-01,2024-05,CHP,Transportation and Infrastructure,120,27
+2024-05-01,2024-05,CHP,Youth and Sports,28,6
+2024-05-01,2024-05,DEM PARTİ,Agriculture and Forestry,103,15
+2024-05-01,2024-05,DEM PARTİ,Culture and Tourism,10,3
+2024-05-01,2024-05,DEM PARTİ,Defense and Security,30,5
+2024-05-01,2024-05,DEM PARTİ,Economy and Finance,51,10
+2024-05-01,2024-05,DEM PARTİ,Education,106,19
+2024-05-01,2024-05,DEM PARTİ,Energy and Natural Resources,59,11
+2024-05-01,2024-05,DEM PARTİ,Environment and Urbanization,112,28
+2024-05-01,2024-05,DEM PARTİ,Family and Social Services,130,18
+2024-05-01,2024-05,DEM PARTİ,Foreign Affairs,29,7
+2024-05-01,2024-05,DEM PARTİ,Health,166,30
+2024-05-01,2024-05,DEM PARTİ,Industry and Technology,8,2
+2024-05-01,2024-05,DEM PARTİ,Internal Affairs and Security,187,28
+2024-05-01,2024-05,DEM PARTİ,Labor and Social Security,60,10
+2024-05-01,2024-05,DEM PARTİ,Law and Justice,924,150
+2024-05-01,2024-05,DEM PARTİ,Parliamentary Administration,60,6
+2024-05-01,2024-05,DEM PARTİ,Presidency / Executive,82,14
+2024-05-01,2024-05,DEM PARTİ,Trade and Economy,23,4
+2024-05-01,2024-05,DEM PARTİ,Transportation and Infrastructure,103,17
+2024-05-01,2024-05,DEM PARTİ,Youth and Sports,19,5
+2024-05-01,2024-05,EMEP,Defense and Security,7,1
+2024-05-01,2024-05,EMEP,Education,9,2
+2024-05-01,2024-05,EMEP,Environment and Urbanization,4,1
+2024-05-01,2024-05,EMEP,Family and Social Services,3,1
+2024-05-01,2024-05,EMEP,Health,22,4
+2024-05-01,2024-05,EMEP,Internal Affairs and Security,17,2
+2024-05-01,2024-05,EMEP,Labor and Social Security,13,3
+2024-05-01,2024-05,EMEP,Law and Justice,25,5
+2024-05-01,2024-05,Other small parties,Agriculture and Forestry,9,3
+2024-05-01,2024-05,Other small parties,Culture and Tourism,1,1
+2024-05-01,2024-05,Other small parties,Defense and Security,9,2
+2024-05-01,2024-05,Other small parties,Economy and Finance,3,1
+2024-05-01,2024-05,Other small parties,Energy and Natural Resources,4,1
+2024-05-01,2024-05,Other small parties,Environment and Urbanization,27,5
+2024-05-01,2024-05,Other small parties,Foreign Affairs,6,2
+2024-05-01,2024-05,Other small parties,Health,6,2
+2024-05-01,2024-05,Other small parties,Industry and Technology,4,1
+2024-05-01,2024-05,Other small parties,Internal Affairs and Security,5,2
+2024-05-01,2024-05,Other small parties,Labor and Social Security,5,1
+2024-05-01,2024-05,Other small parties,Law and Justice,8,2
+2024-05-01,2024-05,Other small parties,Presidency / Executive,12,2
+2024-05-01,2024-05,Other small parties,Trade and Economy,4,1
+2024-05-01,2024-05,Other small parties,Transportation and Infrastructure,3,1
+2024-05-01,2024-05,Other small parties,Youth and Sports,2,1
+2024-05-01,2024-05,YENİ YOL,Agriculture and Forestry,42,9
+2024-05-01,2024-05,YENİ YOL,Culture and Tourism,2,1
+2024-05-01,2024-05,YENİ YOL,Defense and Security,2,1
+2024-05-01,2024-05,YENİ YOL,Economy and Finance,13,4
+2024-05-01,2024-05,YENİ YOL,Education,8,3
+2024-05-01,2024-05,YENİ YOL,Energy and Natural Resources,9,3
+2024-05-01,2024-05,YENİ YOL,Environment and Urbanization,2,1
+2024-05-01,2024-05,YENİ YOL,Family and Social Services,9,2
+2024-05-01,2024-05,YENİ YOL,Foreign Affairs,2,1
+2024-05-01,2024-05,YENİ YOL,Health,19,3
+2024-05-01,2024-05,YENİ YOL,Industry and Technology,2,1
+2024-05-01,2024-05,YENİ YOL,Internal Affairs and Security,2,1
+2024-05-01,2024-05,YENİ YOL,Labor and Social Security,42,5
+2024-05-01,2024-05,YENİ YOL,Law and Justice,9,3
+2024-05-01,2024-05,YENİ YOL,Presidency / Executive,12,2
+2024-05-01,2024-05,YENİ YOL,Trade and Economy,9,3
+2024-05-01,2024-05,YENİ YOL,Transportation and Infrastructure,12,3
+2024-05-01,2024-05,YENİ YOL,Youth and Sports,20,4
+2024-05-01,2024-05,İYİ Parti,Agriculture and Forestry,67,14
+2024-05-01,2024-05,İYİ Parti,Culture and Tourism,4,1
+2024-05-01,2024-05,İYİ Parti,Defense and Security,19,4
+2024-05-01,2024-05,İYİ Parti,Economy and Finance,38,11
+2024-05-01,2024-05,İYİ Parti,Education,72,14
+2024-05-01,2024-05,İYİ Parti,Environment and Urbanization,36,8
+2024-05-01,2024-05,İYİ Parti,Family and Social Services,14,6
+2024-05-01,2024-05,İYİ Parti,Foreign Affairs,7,1
+2024-05-01,2024-05,İYİ Parti,Health,58,12
+2024-05-01,2024-05,İYİ Parti,Internal Affairs and Security,29,7
+2024-05-01,2024-05,İYİ Parti,Labor and Social Security,64,13
+2024-05-01,2024-05,İYİ Parti,Law and Justice,24,6
+2024-05-01,2024-05,İYİ Parti,Presidency / Executive,45,6
+2024-05-01,2024-05,İYİ Parti,Trade and Economy,14,3
+2024-05-01,2024-05,İYİ Parti,Transportation and Infrastructure,21,5
+2024-05-01,2024-05,İYİ Parti,Youth and Sports,2,1
+2024-06-01,2024-06,AK Parti,Agriculture and Forestry,15,3
+2024-06-01,2024-06,AK Parti,Culture and Tourism,4,1
+2024-06-01,2024-06,AK Parti,Energy and Natural Resources,32,4
+2024-06-01,2024-06,AK Parti,Environment and Urbanization,13,3
+2024-06-01,2024-06,AK Parti,Family and Social Services,3,1
+2024-06-01,2024-06,AK Parti,Foreign Affairs,4,1
+2024-06-01,2024-06,AK Parti,Internal Affairs and Security,21,5
+2024-06-01,2024-06,AK Parti,Presidency / Executive,5,1
+2024-06-01,2024-06,AK Parti,Youth and Sports,8,2
+2024-06-01,2024-06,CHP,Agriculture and Forestry,298,50
+2024-06-01,2024-06,CHP,Culture and Tourism,58,10
+2024-06-01,2024-06,CHP,Defense and Security,44,8
+2024-06-01,2024-06,CHP,Economy and Finance,121,24
+2024-06-01,2024-06,CHP,Education,142,30
+2024-06-01,2024-06,CHP,Energy and Natural Resources,71,16
+2024-06-01,2024-06,CHP,Environment and Urbanization,168,31
+2024-06-01,2024-06,CHP,Family and Social Services,41,8
+2024-06-01,2024-06,CHP,Foreign Affairs,22,5
+2024-06-01,2024-06,CHP,Health,94,18
+2024-06-01,2024-06,CHP,Industry and Technology,16,5
+2024-06-01,2024-06,CHP,Internal Affairs and Security,176,36
+2024-06-01,2024-06,CHP,Labor and Social Security,62,15
+2024-06-01,2024-06,CHP,Law and Justice,80,24
+2024-06-01,2024-06,CHP,Presidency / Executive,118,22
+2024-06-01,2024-06,CHP,Trade and Economy,65,12
+2024-06-01,2024-06,CHP,Transportation and Infrastructure,90,19
+2024-06-01,2024-06,CHP,Youth and Sports,33,8
+2024-06-01,2024-06,DEM PARTİ,Agriculture and Forestry,128,18
+2024-06-01,2024-06,DEM PARTİ,Culture and Tourism,28,4
+2024-06-01,2024-06,DEM PARTİ,Defense and Security,2,1
+2024-06-01,2024-06,DEM PARTİ,Economy and Finance,35,5
+2024-06-01,2024-06,DEM PARTİ,Education,97,15
+2024-06-01,2024-06,DEM PARTİ,Energy and Natural Resources,47,8
+2024-06-01,2024-06,DEM PARTİ,Environment and Urbanization,134,28
+2024-06-01,2024-06,DEM PARTİ,Family and Social Services,46,7
+2024-06-01,2024-06,DEM PARTİ,Foreign Affairs,31,10
+2024-06-01,2024-06,DEM PARTİ,Health,125,23
+2024-06-01,2024-06,DEM PARTİ,Internal Affairs and Security,114,26
+2024-06-01,2024-06,DEM PARTİ,Labor and Social Security,44,9
+2024-06-01,2024-06,DEM PARTİ,Law and Justice,577,94
+2024-06-01,2024-06,DEM PARTİ,Parliamentary Administration,3,1
+2024-06-01,2024-06,DEM PARTİ,Presidency / Executive,50,6
+2024-06-01,2024-06,DEM PARTİ,Trade and Economy,17,3
+2024-06-01,2024-06,DEM PARTİ,Transportation and Infrastructure,10,1
+2024-06-01,2024-06,EMEP,Economy and Finance,1,1
+2024-06-01,2024-06,EMEP,Education,8,1
+2024-06-01,2024-06,EMEP,Environment and Urbanization,7,1
+2024-06-01,2024-06,EMEP,Health,11,1
+2024-06-01,2024-06,EMEP,Industry and Technology,1,1
+2024-06-01,2024-06,EMEP,Internal Affairs and Security,16,3
+2024-06-01,2024-06,EMEP,Labor and Social Security,1,1
+2024-06-01,2024-06,Other small parties,Agriculture and Forestry,24,6
+2024-06-01,2024-06,Other small parties,Culture and Tourism,6,1
+2024-06-01,2024-06,Other small parties,Defense and Security,6,1
+2024-06-01,2024-06,Other small parties,Economy and Finance,10,2
+2024-06-01,2024-06,Other small parties,Environment and Urbanization,28,6
+2024-06-01,2024-06,Other small parties,Family and Social Services,4,1
+2024-06-01,2024-06,Other small parties,Foreign Affairs,26,5
+2024-06-01,2024-06,Other small parties,Health,25,6
+2024-06-01,2024-06,Other small parties,Industry and Technology,3,1
+2024-06-01,2024-06,Other small parties,Internal Affairs and Security,13,2
+2024-06-01,2024-06,Other small parties,Labor and Social Security,6,2
+2024-06-01,2024-06,Other small parties,Presidency / Executive,3,1
+2024-06-01,2024-06,Other small parties,Trade and Economy,12,2
+2024-06-01,2024-06,Other small parties,Transportation and Infrastructure,4,1
+2024-06-01,2024-06,YENİ YOL,Agriculture and Forestry,16,2
+2024-06-01,2024-06,YENİ YOL,Defense and Security,12,2
+2024-06-01,2024-06,YENİ YOL,Foreign Affairs,8,1
+2024-06-01,2024-06,YENİ YOL,Health,12,1
+2024-06-01,2024-06,YENİ YOL,Internal Affairs and Security,6,1
+2024-06-01,2024-06,YENİ YOL,Labor and Social Security,20,3
+2024-06-01,2024-06,YENİ YOL,Law and Justice,2,1
+2024-06-01,2024-06,YENİ YOL,Presidency / Executive,9,2
+2024-06-01,2024-06,YENİ YOL,Transportation and Infrastructure,3,1
+2024-06-01,2024-06,İYİ Parti,Agriculture and Forestry,73,14
+2024-06-01,2024-06,İYİ Parti,Culture and Tourism,7,2
+2024-06-01,2024-06,İYİ Parti,Defense and Security,3,1
+2024-06-01,2024-06,İYİ Parti,Economy and Finance,31,6
+2024-06-01,2024-06,İYİ Parti,Education,37,7
+2024-06-01,2024-06,İYİ Parti,Energy and Natural Resources,22,3
+2024-06-01,2024-06,İYİ Parti,Environment and Urbanization,60,14
+2024-06-01,2024-06,İYİ Parti,Family and Social Services,24,4
+2024-06-01,2024-06,İYİ Parti,Foreign Affairs,45,8
+2024-06-01,2024-06,İYİ Parti,Health,33,6
+2024-06-01,2024-06,İYİ Parti,Industry and Technology,4,1
+2024-06-01,2024-06,İYİ Parti,Internal Affairs and Security,51,9
+2024-06-01,2024-06,İYİ Parti,Labor and Social Security,32,6
+2024-06-01,2024-06,İYİ Parti,Law and Justice,8,2
+2024-06-01,2024-06,İYİ Parti,Parliamentary Administration,3,1
+2024-06-01,2024-06,İYİ Parti,Presidency / Executive,31,6
+2024-06-01,2024-06,İYİ Parti,Trade and Economy,7,2
+2024-06-01,2024-06,İYİ Parti,Transportation and Infrastructure,46,7
+2024-06-01,2024-06,İYİ Parti,Youth and Sports,5,2
+2024-07-01,2024-07,AK Parti,Agriculture and Forestry,12,2
+2024-07-01,2024-07,AK Parti,Culture and Tourism,8,1
+2024-07-01,2024-07,AK Parti,Economy and Finance,21,5
+2024-07-01,2024-07,AK Parti,Education,25,3
+2024-07-01,2024-07,AK Parti,Energy and Natural Resources,17,3
+2024-07-01,2024-07,AK Parti,Environment and Urbanization,76,10
+2024-07-01,2024-07,AK Parti,Family and Social Services,21,2
+2024-07-01,2024-07,AK Parti,Health,24,4
+2024-07-01,2024-07,AK Parti,Internal Affairs and Security,14,3
+2024-07-01,2024-07,AK Parti,Labor and Social Security,44,11
+2024-07-01,2024-07,AK Parti,Law and Justice,8,1
+2024-07-01,2024-07,AK Parti,Presidency / Executive,5,1
+2024-07-01,2024-07,AK Parti,Transportation and Infrastructure,3,1
+2024-07-01,2024-07,AK Parti,Youth and Sports,12,1
+2024-07-01,2024-07,CHP,Agriculture and Forestry,364,70
+2024-07-01,2024-07,CHP,Culture and Tourism,48,11
+2024-07-01,2024-07,CHP,Defense and Security,16,4
+2024-07-01,2024-07,CHP,Economy and Finance,159,32
+2024-07-01,2024-07,CHP,Education,239,48
+2024-07-01,2024-07,CHP,Energy and Natural Resources,193,43
+2024-07-01,2024-07,CHP,Environment and Urbanization,406,85
+2024-07-01,2024-07,CHP,Family and Social Services,101,22
+2024-07-01,2024-07,CHP,Foreign Affairs,28,7
+2024-07-01,2024-07,CHP,Health,195,37
+2024-07-01,2024-07,CHP,Industry and Technology,31,7
+2024-07-01,2024-07,CHP,Internal Affairs and Security,189,43
+2024-07-01,2024-07,CHP,Labor and Social Security,182,38
+2024-07-01,2024-07,CHP,Law and Justice,94,25
+2024-07-01,2024-07,CHP,Parliamentary Administration,16,3
+2024-07-01,2024-07,CHP,Presidency / Executive,114,18
+2024-07-01,2024-07,CHP,Trade and Economy,63,13
+2024-07-01,2024-07,CHP,Transportation and Infrastructure,282,63
+2024-07-01,2024-07,CHP,Youth and Sports,16,4
+2024-07-01,2024-07,DEM PARTİ,Agriculture and Forestry,129,23
+2024-07-01,2024-07,DEM PARTİ,Culture and Tourism,48,7
+2024-07-01,2024-07,DEM PARTİ,Defense and Security,27,5
+2024-07-01,2024-07,DEM PARTİ,Economy and Finance,26,3
+2024-07-01,2024-07,DEM PARTİ,Education,69,11
+2024-07-01,2024-07,DEM PARTİ,Energy and Natural Resources,128,21
+2024-07-01,2024-07,DEM PARTİ,Environment and Urbanization,175,32
+2024-07-01,2024-07,DEM PARTİ,Family and Social Services,75,16
+2024-07-01,2024-07,DEM PARTİ,Foreign Affairs,6,3
+2024-07-01,2024-07,DEM PARTİ,Health,264,33
+2024-07-01,2024-07,DEM PARTİ,Industry and Technology,11,1
+2024-07-01,2024-07,DEM PARTİ,Internal Affairs and Security,405,54
+2024-07-01,2024-07,DEM PARTİ,Labor and Social Security,70,17
+2024-07-01,2024-07,DEM PARTİ,Law and Justice,1593,219
+2024-07-01,2024-07,DEM PARTİ,Parliamentary Administration,4,1
+2024-07-01,2024-07,DEM PARTİ,Presidency / Executive,118,15
+2024-07-01,2024-07,DEM PARTİ,Trade and Economy,5,2
+2024-07-01,2024-07,DEM PARTİ,Transportation and Infrastructure,130,20
+2024-07-01,2024-07,DEM PARTİ,Youth and Sports,11,2
+2024-07-01,2024-07,EMEP,Culture and Tourism,4,1
+2024-07-01,2024-07,EMEP,Education,12,2
+2024-07-01,2024-07,EMEP,Environment and Urbanization,5,1
+2024-07-01,2024-07,EMEP,Health,26,1
+2024-07-01,2024-07,EMEP,Internal Affairs and Security,14,3
+2024-07-01,2024-07,EMEP,Labor and Social Security,27,4
+2024-07-01,2024-07,EMEP,Law and Justice,14,3
+2024-07-01,2024-07,EMEP,Transportation and Infrastructure,16,3
+2024-07-01,2024-07,Other small parties,Agriculture and Forestry,45,10
+2024-07-01,2024-07,Other small parties,Culture and Tourism,34,9
+2024-07-01,2024-07,Other small parties,Economy and Finance,18,4
+2024-07-01,2024-07,Other small parties,Education,15,3
+2024-07-01,2024-07,Other small parties,Energy and Natural Resources,19,3
+2024-07-01,2024-07,Other small parties,Environment and Urbanization,16,5
+2024-07-01,2024-07,Other small parties,Family and Social Services,9,3
+2024-07-01,2024-07,Other small parties,Foreign Affairs,19,3
+2024-07-01,2024-07,Other small parties,Health,17,4
+2024-07-01,2024-07,Other small parties,Industry and Technology,8,2
+2024-07-01,2024-07,Other small parties,Internal Affairs and Security,29,6
+2024-07-01,2024-07,Other small parties,Labor and Social Security,12,3
+2024-07-01,2024-07,Other small parties,Law and Justice,30,4
+2024-07-01,2024-07,Other small parties,Presidency / Executive,8,1
+2024-07-01,2024-07,Other small parties,Trade and Economy,25,4
+2024-07-01,2024-07,Other small parties,Transportation and Infrastructure,42,9
+2024-07-01,2024-07,Other small parties,Youth and Sports,9,1
+2024-07-01,2024-07,YENİ YOL,Agriculture and Forestry,19,3
+2024-07-01,2024-07,YENİ YOL,Culture and Tourism,16,1
+2024-07-01,2024-07,YENİ YOL,Economy and Finance,37,7
+2024-07-01,2024-07,YENİ YOL,Education,14,3
+2024-07-01,2024-07,YENİ YOL,Energy and Natural Resources,15,1
+2024-07-01,2024-07,YENİ YOL,Environment and Urbanization,7,2
+2024-07-01,2024-07,YENİ YOL,Foreign Affairs,9,1
+2024-07-01,2024-07,YENİ YOL,Health,28,4
+2024-07-01,2024-07,YENİ YOL,Industry and Technology,7,1
+2024-07-01,2024-07,YENİ YOL,Internal Affairs and Security,71,8
+2024-07-01,2024-07,YENİ YOL,Labor and Social Security,17,2
+2024-07-01,2024-07,YENİ YOL,Law and Justice,12,2
+2024-07-01,2024-07,YENİ YOL,Presidency / Executive,32,5
+2024-07-01,2024-07,YENİ YOL,Transportation and Infrastructure,32,3
+2024-07-01,2024-07,YENİ YOL,Youth and Sports,16,2
+2024-07-01,2024-07,İYİ Parti,Agriculture and Forestry,37,7
+2024-07-01,2024-07,İYİ Parti,Culture and Tourism,9,2
+2024-07-01,2024-07,İYİ Parti,Economy and Finance,58,13
+2024-07-01,2024-07,İYİ Parti,Education,12,3
+2024-07-01,2024-07,İYİ Parti,Energy and Natural Resources,12,3
+2024-07-01,2024-07,İYİ Parti,Environment and Urbanization,57,9
+2024-07-01,2024-07,İYİ Parti,Family and Social Services,32,6
+2024-07-01,2024-07,İYİ Parti,Foreign Affairs,17,3
+2024-07-01,2024-07,İYİ Parti,Health,33,7
+2024-07-01,2024-07,İYİ Parti,Industry and Technology,12,3
+2024-07-01,2024-07,İYİ Parti,Internal Affairs and Security,41,9
+2024-07-01,2024-07,İYİ Parti,Labor and Social Security,13,4
+2024-07-01,2024-07,İYİ Parti,Parliamentary Administration,3,1
+2024-07-01,2024-07,İYİ Parti,Presidency / Executive,9,2
+2024-07-01,2024-07,İYİ Parti,Trade and Economy,19,4
+2024-07-01,2024-07,İYİ Parti,Transportation and Infrastructure,24,4
+2024-08-01,2024-08,AK Parti,Agriculture and Forestry,3,1
+2024-08-01,2024-08,AK Parti,Economy and Finance,22,6
+2024-08-01,2024-08,AK Parti,Education,19,4
+2024-08-01,2024-08,AK Parti,Family and Social Services,3,1
+2024-08-01,2024-08,AK Parti,Health,12,3
+2024-08-01,2024-08,AK Parti,Industry and Technology,9,1
+2024-08-01,2024-08,AK Parti,Internal Affairs and Security,5,1
+2024-08-01,2024-08,AK Parti,Labor and Social Security,7,3
+2024-08-01,2024-08,AK Parti,Presidency / Executive,14,2
+2024-08-01,2024-08,AK Parti,Trade and Economy,12,2
+2024-08-01,2024-08,AK Parti,Youth and Sports,5,1
+2024-08-01,2024-08,CHP,Agriculture and Forestry,234,55
+2024-08-01,2024-08,CHP,Culture and Tourism,58,14
+2024-08-01,2024-08,CHP,Defense and Security,17,5
+2024-08-01,2024-08,CHP,Economy and Finance,73,17
+2024-08-01,2024-08,CHP,Education,169,36
+2024-08-01,2024-08,CHP,Energy and Natural Resources,61,18
+2024-08-01,2024-08,CHP,Environment and Urbanization,200,49
+2024-08-01,2024-08,CHP,Family and Social Services,17,4
+2024-08-01,2024-08,CHP,Foreign Affairs,24,5
+2024-08-01,2024-08,CHP,Health,205,46
+2024-08-01,2024-08,CHP,Industry and Technology,5,2
+2024-08-01,2024-08,CHP,Internal Affairs and Security,139,29
+2024-08-01,2024-08,CHP,Labor and Social Security,53,13
+2024-08-01,2024-08,CHP,Law and Justice,50,15
+2024-08-01,2024-08,CHP,Parliamentary Administration,17,3
+2024-08-01,2024-08,CHP,Presidency / Executive,51,13
+2024-08-01,2024-08,CHP,Trade and Economy,19,5
+2024-08-01,2024-08,CHP,Transportation and Infrastructure,132,26
+2024-08-01,2024-08,CHP,Youth and Sports,69,14
+2024-08-01,2024-08,DEM PARTİ,Agriculture and Forestry,159,21
+2024-08-01,2024-08,DEM PARTİ,Culture and Tourism,31,5
+2024-08-01,2024-08,DEM PARTİ,Defense and Security,7,1
+2024-08-01,2024-08,DEM PARTİ,Economy and Finance,13,2
+2024-08-01,2024-08,DEM PARTİ,Education,76,14
+2024-08-01,2024-08,DEM PARTİ,Energy and Natural Resources,60,12
+2024-08-01,2024-08,DEM PARTİ,Environment and Urbanization,263,54
+2024-08-01,2024-08,DEM PARTİ,Family and Social Services,15,4
+2024-08-01,2024-08,DEM PARTİ,Foreign Affairs,37,12
+2024-08-01,2024-08,DEM PARTİ,Health,143,26
+2024-08-01,2024-08,DEM PARTİ,Internal Affairs and Security,266,48
+2024-08-01,2024-08,DEM PARTİ,Labor and Social Security,73,17
+2024-08-01,2024-08,DEM PARTİ,Law and Justice,933,157
+2024-08-01,2024-08,DEM PARTİ,Parliamentary Administration,10,2
+2024-08-01,2024-08,DEM PARTİ,Presidency / Executive,78,10
+2024-08-01,2024-08,DEM PARTİ,Trade and Economy,11,2
+2024-08-01,2024-08,DEM PARTİ,Transportation and Infrastructure,76,12
+2024-08-01,2024-08,DEM PARTİ,Youth and Sports,13,2
+2024-08-01,2024-08,EMEP,Economy and Finance,6,1
+2024-08-01,2024-08,EMEP,Education,19,3
+2024-08-01,2024-08,EMEP,Environment and Urbanization,22,3
+2024-08-01,2024-08,EMEP,Family and Social Services,8,1
+2024-08-01,2024-08,EMEP,Health,8,1
+2024-08-01,2024-08,EMEP,Labor and Social Security,26,5
+2024-08-01,2024-08,EMEP,Trade and Economy,5,1
+2024-08-01,2024-08,EMEP,Transportation and Infrastructure,4,1
+2024-08-01,2024-08,EMEP,Youth and Sports,13,2
+2024-08-01,2024-08,Other small parties,Agriculture and Forestry,42,5
+2024-08-01,2024-08,Other small parties,Culture and Tourism,5,1
+2024-08-01,2024-08,Other small parties,Economy and Finance,3,1
+2024-08-01,2024-08,Other small parties,Environment and Urbanization,17,3
+2024-08-01,2024-08,Other small parties,Foreign Affairs,16,2
+2024-08-01,2024-08,Other small parties,Health,15,5
+2024-08-01,2024-08,Other small parties,Internal Affairs and Security,28,3
+2024-08-01,2024-08,Other small parties,Labor and Social Security,12,2
+2024-08-01,2024-08,Other small parties,Law and Justice,7,1
+2024-08-01,2024-08,Other small parties,Presidency / Executive,7,1
+2024-08-01,2024-08,Other small parties,Transportation and Infrastructure,14,3
+2024-08-01,2024-08,YENİ YOL,Agriculture and Forestry,49,6
+2024-08-01,2024-08,YENİ YOL,Culture and Tourism,5,1
+2024-08-01,2024-08,YENİ YOL,Defense and Security,10,1
+2024-08-01,2024-08,YENİ YOL,Economy and Finance,29,4
+2024-08-01,2024-08,YENİ YOL,Education,13,3
+2024-08-01,2024-08,YENİ YOL,Energy and Natural Resources,10,1
+2024-08-01,2024-08,YENİ YOL,Family and Social Services,9,1
+2024-08-01,2024-08,YENİ YOL,Health,8,2
+2024-08-01,2024-08,YENİ YOL,Internal Affairs and Security,27,4
+2024-08-01,2024-08,YENİ YOL,Labor and Social Security,13,1
+2024-08-01,2024-08,YENİ YOL,Law and Justice,19,2
+2024-08-01,2024-08,YENİ YOL,Presidency / Executive,22,3
+2024-08-01,2024-08,YENİ YOL,Trade and Economy,3,1
+2024-08-01,2024-08,YENİ YOL,Transportation and Infrastructure,9,2
+2024-08-01,2024-08,YENİ YOL,Youth and Sports,18,2
+2024-08-01,2024-08,İYİ Parti,Agriculture and Forestry,69,10
+2024-08-01,2024-08,İYİ Parti,Culture and Tourism,41,5
+2024-08-01,2024-08,İYİ Parti,Defense and Security,4,1
+2024-08-01,2024-08,İYİ Parti,Economy and Finance,12,3
+2024-08-01,2024-08,İYİ Parti,Education,24,5
+2024-08-01,2024-08,İYİ Parti,Energy and Natural Resources,2,1
+2024-08-01,2024-08,İYİ Parti,Environment and Urbanization,38,6
+2024-08-01,2024-08,İYİ Parti,Family and Social Services,2,1
+2024-08-01,2024-08,İYİ Parti,Foreign Affairs,17,3
+2024-08-01,2024-08,İYİ Parti,Health,42,7
+2024-08-01,2024-08,İYİ Parti,Industry and Technology,11,1
+2024-08-01,2024-08,İYİ Parti,Internal Affairs and Security,20,5
+2024-08-01,2024-08,İYİ Parti,Labor and Social Security,5,2
+2024-08-01,2024-08,İYİ Parti,Law and Justice,4,1
+2024-08-01,2024-08,İYİ Parti,Presidency / Executive,8,3
+2024-08-01,2024-08,İYİ Parti,Trade and Economy,6,2
+2024-08-01,2024-08,İYİ Parti,Transportation and Infrastructure,26,5
+2024-08-01,2024-08,İYİ Parti,Youth and Sports,7,1
+2024-09-01,2024-09,AK Parti,Defense and Security,4,1
+2024-09-01,2024-09,AK Parti,Economy and Finance,6,1
+2024-09-01,2024-09,AK Parti,Education,15,5
+2024-09-01,2024-09,AK Parti,Health,4,1
+2024-09-01,2024-09,AK Parti,Industry and Technology,4,1
+2024-09-01,2024-09,AK Parti,Internal Affairs and Security,11,2
+2024-09-01,2024-09,AK Parti,Labor and Social Security,4,1
+2024-09-01,2024-09,AK Parti,Law and Justice,2,1
+2024-09-01,2024-09,AK Parti,Presidency / Executive,3,2
+2024-09-01,2024-09,AK Parti,Transportation and Infrastructure,19,4
+2024-09-01,2024-09,AK Parti,Youth and Sports,5,1
+2024-09-01,2024-09,CHP,Agriculture and Forestry,181,39
+2024-09-01,2024-09,CHP,Culture and Tourism,56,8
+2024-09-01,2024-09,CHP,Defense and Security,68,11
+2024-09-01,2024-09,CHP,Economy and Finance,69,15
+2024-09-01,2024-09,CHP,Education,302,59
+2024-09-01,2024-09,CHP,Energy and Natural Resources,58,10
+2024-09-01,2024-09,CHP,Environment and Urbanization,207,56
+2024-09-01,2024-09,CHP,Family and Social Services,83,14
+2024-09-01,2024-09,CHP,Foreign Affairs,59,12
+2024-09-01,2024-09,CHP,Health,120,30
+2024-09-01,2024-09,CHP,Industry and Technology,26,5
+2024-09-01,2024-09,CHP,Internal Affairs and Security,251,59
+2024-09-01,2024-09,CHP,Labor and Social Security,73,14
+2024-09-01,2024-09,CHP,Law and Justice,35,9
+2024-09-01,2024-09,CHP,Parliamentary Administration,6,1
+2024-09-01,2024-09,CHP,Presidency / Executive,84,14
+2024-09-01,2024-09,CHP,Trade and Economy,28,8
+2024-09-01,2024-09,CHP,Transportation and Infrastructure,171,37
+2024-09-01,2024-09,CHP,Youth and Sports,79,16
+2024-09-01,2024-09,DEM PARTİ,Agriculture and Forestry,144,24
+2024-09-01,2024-09,DEM PARTİ,Culture and Tourism,10,2
+2024-09-01,2024-09,DEM PARTİ,Defense and Security,14,1
+2024-09-01,2024-09,DEM PARTİ,Economy and Finance,50,8
+2024-09-01,2024-09,DEM PARTİ,Education,238,33
+2024-09-01,2024-09,DEM PARTİ,Energy and Natural Resources,40,6
+2024-09-01,2024-09,DEM PARTİ,Environment and Urbanization,140,23
+2024-09-01,2024-09,DEM PARTİ,Family and Social Services,121,17
+2024-09-01,2024-09,DEM PARTİ,Foreign Affairs,7,1
+2024-09-01,2024-09,DEM PARTİ,Health,139,23
+2024-09-01,2024-09,DEM PARTİ,Industry and Technology,52,7
+2024-09-01,2024-09,DEM PARTİ,Internal Affairs and Security,834,106
+2024-09-01,2024-09,DEM PARTİ,Labor and Social Security,28,6
+2024-09-01,2024-09,DEM PARTİ,Law and Justice,542,85
+2024-09-01,2024-09,DEM PARTİ,Presidency / Executive,13,3
+2024-09-01,2024-09,DEM PARTİ,Trade and Economy,5,2
+2024-09-01,2024-09,DEM PARTİ,Transportation and Infrastructure,71,12
+2024-09-01,2024-09,DEM PARTİ,Youth and Sports,9,2
+2024-09-01,2024-09,EMEP,Education,17,3
+2024-09-01,2024-09,EMEP,Environment and Urbanization,11,2
+2024-09-01,2024-09,EMEP,Health,8,1
+2024-09-01,2024-09,EMEP,Internal Affairs and Security,6,1
+2024-09-01,2024-09,EMEP,Labor and Social Security,32,5
+2024-09-01,2024-09,EMEP,Law and Justice,3,1
+2024-09-01,2024-09,EMEP,Trade and Economy,1,1
+2024-09-01,2024-09,Other small parties,Agriculture and Forestry,27,6
+2024-09-01,2024-09,Other small parties,Defense and Security,1,1
+2024-09-01,2024-09,Other small parties,Economy and Finance,10,2
+2024-09-01,2024-09,Other small parties,Education,18,2
+2024-09-01,2024-09,Other small parties,Environment and Urbanization,15,3
+2024-09-01,2024-09,Other small parties,Family and Social Services,14,3
+2024-09-01,2024-09,Other small parties,Foreign Affairs,4,1
+2024-09-01,2024-09,Other small parties,Internal Affairs and Security,45,8
+2024-09-01,2024-09,Other small parties,Labor and Social Security,6,1
+2024-09-01,2024-09,Other small parties,Law and Justice,4,2
+2024-09-01,2024-09,Other small parties,Presidency / Executive,14,2
+2024-09-01,2024-09,Other small parties,Transportation and Infrastructure,2,1
+2024-09-01,2024-09,YENİ YOL,Agriculture and Forestry,44,7
+2024-09-01,2024-09,YENİ YOL,Culture and Tourism,27,5
+2024-09-01,2024-09,YENİ YOL,Defense and Security,6,1
+2024-09-01,2024-09,YENİ YOL,Economy and Finance,15,3
+2024-09-01,2024-09,YENİ YOL,Education,34,5
+2024-09-01,2024-09,YENİ YOL,Energy and Natural Resources,13,2
+2024-09-01,2024-09,YENİ YOL,Environment and Urbanization,13,3
+2024-09-01,2024-09,YENİ YOL,Family and Social Services,15,2
+2024-09-01,2024-09,YENİ YOL,Foreign Affairs,13,1
+2024-09-01,2024-09,YENİ YOL,Health,36,4
+2024-09-01,2024-09,YENİ YOL,Internal Affairs and Security,41,6
+2024-09-01,2024-09,YENİ YOL,Labor and Social Security,23,4
+2024-09-01,2024-09,YENİ YOL,Presidency / Executive,8,2
+2024-09-01,2024-09,YENİ YOL,Transportation and Infrastructure,24,5
+2024-09-01,2024-09,YENİ YOL,Youth and Sports,22,3
+2024-09-01,2024-09,İYİ Parti,Agriculture and Forestry,19,4
+2024-09-01,2024-09,İYİ Parti,Economy and Finance,11,3
+2024-09-01,2024-09,İYİ Parti,Education,75,16
+2024-09-01,2024-09,İYİ Parti,Energy and Natural Resources,12,3
+2024-09-01,2024-09,İYİ Parti,Environment and Urbanization,57,10
+2024-09-01,2024-09,İYİ Parti,Family and Social Services,36,6
+2024-09-01,2024-09,İYİ Parti,Foreign Affairs,11,4
+2024-09-01,2024-09,İYİ Parti,Health,8,3
+2024-09-01,2024-09,İYİ Parti,Industry and Technology,11,1
+2024-09-01,2024-09,İYİ Parti,Internal Affairs and Security,55,9
+2024-09-01,2024-09,İYİ Parti,Labor and Social Security,4,2
+2024-09-01,2024-09,İYİ Parti,Law and Justice,4,2
+2024-09-01,2024-09,İYİ Parti,Presidency / Executive,23,9
+2024-09-01,2024-09,İYİ Parti,Transportation and Infrastructure,23,5
+2024-09-01,2024-09,İYİ Parti,Youth and Sports,17,2
+2024-10-01,2024-10,AK Parti,Agriculture and Forestry,12,1
+2024-10-01,2024-10,AK Parti,Defense and Security,10,1
+2024-10-01,2024-10,AK Parti,Education,35,5
+2024-10-01,2024-10,AK Parti,Environment and Urbanization,21,3
+2024-10-01,2024-10,AK Parti,Foreign Affairs,10,1
+2024-10-01,2024-10,AK Parti,Health,11,3
+2024-10-01,2024-10,AK Parti,Internal Affairs and Security,15,3
+2024-10-01,2024-10,AK Parti,Law and Justice,4,1
+2024-10-01,2024-10,AK Parti,Presidency / Executive,5,1
+2024-10-01,2024-10,AK Parti,Transportation and Infrastructure,6,1
+2024-10-01,2024-10,CHP,Agriculture and Forestry,333,76
+2024-10-01,2024-10,CHP,Culture and Tourism,125,22
+2024-10-01,2024-10,CHP,Defense and Security,35,8
+2024-10-01,2024-10,CHP,Economy and Finance,138,30
+2024-10-01,2024-10,CHP,Education,350,76
+2024-10-01,2024-10,CHP,Energy and Natural Resources,150,33
+2024-10-01,2024-10,CHP,Environment and Urbanization,241,51
+2024-10-01,2024-10,CHP,Family and Social Services,66,14
+2024-10-01,2024-10,CHP,Foreign Affairs,45,10
+2024-10-01,2024-10,CHP,Health,464,94
+2024-10-01,2024-10,CHP,Industry and Technology,23,4
+2024-10-01,2024-10,CHP,Internal Affairs and Security,729,211
+2024-10-01,2024-10,CHP,Labor and Social Security,139,30
+2024-10-01,2024-10,CHP,Law and Justice,143,29
+2024-10-01,2024-10,CHP,Parliamentary Administration,36,6
+2024-10-01,2024-10,CHP,Presidency / Executive,191,34
+2024-10-01,2024-10,CHP,Trade and Economy,77,20
+2024-10-01,2024-10,CHP,Transportation and Infrastructure,257,64
+2024-10-01,2024-10,CHP,Youth and Sports,71,18
+2024-10-01,2024-10,DEM PARTİ,Agriculture and Forestry,109,21
+2024-10-01,2024-10,DEM PARTİ,Culture and Tourism,51,14
+2024-10-01,2024-10,DEM PARTİ,Defense and Security,20,6
+2024-10-01,2024-10,DEM PARTİ,Economy and Finance,34,9
+2024-10-01,2024-10,DEM PARTİ,Education,623,113
+2024-10-01,2024-10,DEM PARTİ,Energy and Natural Resources,62,10
+2024-10-01,2024-10,DEM PARTİ,Environment and Urbanization,330,59
+2024-10-01,2024-10,DEM PARTİ,Family and Social Services,54,11
+2024-10-01,2024-10,DEM PARTİ,Foreign Affairs,36,11
+2024-10-01,2024-10,DEM PARTİ,Health,310,52
+2024-10-01,2024-10,DEM PARTİ,Industry and Technology,23,4
+2024-10-01,2024-10,DEM PARTİ,Internal Affairs and Security,2336,389
+2024-10-01,2024-10,DEM PARTİ,Labor and Social Security,105,20
+2024-10-01,2024-10,DEM PARTİ,Law and Justice,981,180
+2024-10-01,2024-10,DEM PARTİ,Parliamentary Administration,16,1
+2024-10-01,2024-10,DEM PARTİ,Presidency / Executive,88,19
+2024-10-01,2024-10,DEM PARTİ,Trade and Economy,29,7
+2024-10-01,2024-10,DEM PARTİ,Transportation and Infrastructure,79,14
+2024-10-01,2024-10,DEM PARTİ,Youth and Sports,42,5
+2024-10-01,2024-10,EMEP,Agriculture and Forestry,5,1
+2024-10-01,2024-10,EMEP,Education,11,2
+2024-10-01,2024-10,EMEP,Family and Social Services,11,1
+2024-10-01,2024-10,EMEP,Health,29,3
+2024-10-01,2024-10,EMEP,Internal Affairs and Security,9,1
+2024-10-01,2024-10,EMEP,Labor and Social Security,15,2
+2024-10-01,2024-10,EMEP,Presidency / Executive,2,1
+2024-10-01,2024-10,EMEP,Youth and Sports,16,2
+2024-10-01,2024-10,Other small parties,Agriculture and Forestry,37,7
+2024-10-01,2024-10,Other small parties,Culture and Tourism,2,1
+2024-10-01,2024-10,Other small parties,Economy and Finance,5,2
+2024-10-01,2024-10,Other small parties,Education,18,3
+2024-10-01,2024-10,Other small parties,Energy and Natural Resources,3,1
+2024-10-01,2024-10,Other small parties,Environment and Urbanization,9,1
+2024-10-01,2024-10,Other small parties,Family and Social Services,5,2
+2024-10-01,2024-10,Other small parties,Health,9,4
+2024-10-01,2024-10,Other small parties,Internal Affairs and Security,17,4
+2024-10-01,2024-10,Other small parties,Labor and Social Security,5,2
+2024-10-01,2024-10,Other small parties,Law and Justice,19,4
+2024-10-01,2024-10,Other small parties,Presidency / Executive,10,3
+2024-10-01,2024-10,Other small parties,Trade and Economy,13,3
+2024-10-01,2024-10,Other small parties,Transportation and Infrastructure,3,1
+2024-10-01,2024-10,Other small parties,Youth and Sports,3,1
+2024-10-01,2024-10,YENİ YOL,Agriculture and Forestry,75,14
+2024-10-01,2024-10,YENİ YOL,Defense and Security,12,2
+2024-10-01,2024-10,YENİ YOL,Economy and Finance,15,3
+2024-10-01,2024-10,YENİ YOL,Education,12,3
+2024-10-01,2024-10,YENİ YOL,Energy and Natural Resources,2,1
+2024-10-01,2024-10,YENİ YOL,Environment and Urbanization,3,1
+2024-10-01,2024-10,YENİ YOL,Family and Social Services,6,2
+2024-10-01,2024-10,YENİ YOL,Foreign Affairs,5,1
+2024-10-01,2024-10,YENİ YOL,Health,11,2
+2024-10-01,2024-10,YENİ YOL,Industry and Technology,4,1
+2024-10-01,2024-10,YENİ YOL,Internal Affairs and Security,23,3
+2024-10-01,2024-10,YENİ YOL,Labor and Social Security,5,1
+2024-10-01,2024-10,YENİ YOL,Law and Justice,2,1
+2024-10-01,2024-10,YENİ YOL,Presidency / Executive,36,7
+2024-10-01,2024-10,YENİ YOL,Trade and Economy,11,1
+2024-10-01,2024-10,YENİ YOL,Transportation and Infrastructure,8,2
+2024-10-01,2024-10,YENİ YOL,Youth and Sports,5,1
+2024-10-01,2024-10,İYİ Parti,Agriculture and Forestry,46,7
+2024-10-01,2024-10,İYİ Parti,Culture and Tourism,5,1
+2024-10-01,2024-10,İYİ Parti,Defense and Security,24,4
+2024-10-01,2024-10,İYİ Parti,Economy and Finance,16,4
+2024-10-01,2024-10,İYİ Parti,Education,32,7
+2024-10-01,2024-10,İYİ Parti,Energy and Natural Resources,20,6
+2024-10-01,2024-10,İYİ Parti,Environment and Urbanization,36,7
+2024-10-01,2024-10,İYİ Parti,Family and Social Services,15,3
+2024-10-01,2024-10,İYİ Parti,Foreign Affairs,26,5
+2024-10-01,2024-10,İYİ Parti,Health,33,7
+2024-10-01,2024-10,İYİ Parti,Internal Affairs and Security,151,28
+2024-10-01,2024-10,İYİ Parti,Labor and Social Security,125,32
+2024-10-01,2024-10,İYİ Parti,Law and Justice,8,2
+2024-10-01,2024-10,İYİ Parti,Presidency / Executive,22,7
+2024-10-01,2024-10,İYİ Parti,Trade and Economy,33,8
+2024-10-01,2024-10,İYİ Parti,Transportation and Infrastructure,23,4
+2024-10-01,2024-10,İYİ Parti,Youth and Sports,20,3
+2024-11-01,2024-11,AK Parti,Agriculture and Forestry,19,2
+2024-11-01,2024-11,AK Parti,Economy and Finance,10,2
+2024-11-01,2024-11,AK Parti,Education,9,2
+2024-11-01,2024-11,AK Parti,Energy and Natural Resources,5,1
+2024-11-01,2024-11,AK Parti,Environment and Urbanization,3,1
+2024-11-01,2024-11,AK Parti,Family and Social Services,22,4
+2024-11-01,2024-11,AK Parti,Health,15,4
+2024-11-01,2024-11,AK Parti,Trade and Economy,7,2
+2024-11-01,2024-11,AK Parti,Transportation and Infrastructure,1,1
+2024-11-01,2024-11,CHP,Agriculture and Forestry,179,32
+2024-11-01,2024-11,CHP,Culture and Tourism,91,13
+2024-11-01,2024-11,CHP,Defense and Security,60,9
+2024-11-01,2024-11,CHP,Economy and Finance,63,15
+2024-11-01,2024-11,CHP,Education,187,31
+2024-11-01,2024-11,CHP,Energy and Natural Resources,80,14
+2024-11-01,2024-11,CHP,Environment and Urbanization,202,34
+2024-11-01,2024-11,CHP,Family and Social Services,127,23
+2024-11-01,2024-11,CHP,Foreign Affairs,31,5
+2024-11-01,2024-11,CHP,Health,271,52
+2024-11-01,2024-11,CHP,Industry and Technology,31,6
+2024-11-01,2024-11,CHP,Internal Affairs and Security,143,33
+2024-11-01,2024-11,CHP,Labor and Social Security,126,18
+2024-11-01,2024-11,CHP,Law and Justice,73,10
+2024-11-01,2024-11,CHP,Parliamentary Administration,12,2
+2024-11-01,2024-11,CHP,Presidency / Executive,120,16
+2024-11-01,2024-11,CHP,Trade and Economy,60,13
+2024-11-01,2024-11,CHP,Transportation and Infrastructure,162,33
+2024-11-01,2024-11,CHP,Youth and Sports,33,5
+2024-11-01,2024-11,DEM PARTİ,Agriculture and Forestry,55,7
+2024-11-01,2024-11,DEM PARTİ,Culture and Tourism,36,4
+2024-11-01,2024-11,DEM PARTİ,Defense and Security,13,4
+2024-11-01,2024-11,DEM PARTİ,Economy and Finance,12,2
+2024-11-01,2024-11,DEM PARTİ,Education,71,11
+2024-11-01,2024-11,DEM PARTİ,Energy and Natural Resources,91,12
+2024-11-01,2024-11,DEM PARTİ,Environment and Urbanization,188,33
+2024-11-01,2024-11,DEM PARTİ,Family and Social Services,1705,97
+2024-11-01,2024-11,DEM PARTİ,Foreign Affairs,10,3
+2024-11-01,2024-11,DEM PARTİ,Health,130,26
+2024-11-01,2024-11,DEM PARTİ,Internal Affairs and Security,411,70
+2024-11-01,2024-11,DEM PARTİ,Labor and Social Security,52,11
+2024-11-01,2024-11,DEM PARTİ,Law and Justice,708,128
+2024-11-01,2024-11,DEM PARTİ,Presidency / Executive,58,10
+2024-11-01,2024-11,DEM PARTİ,Trade and Economy,11,3
+2024-11-01,2024-11,DEM PARTİ,Transportation and Infrastructure,34,7
+2024-11-01,2024-11,DEM PARTİ,Youth and Sports,37,7
+2024-11-01,2024-11,EMEP,Education,11,2
+2024-11-01,2024-11,EMEP,Energy and Natural Resources,6,1
+2024-11-01,2024-11,EMEP,Family and Social Services,17,2
+2024-11-01,2024-11,EMEP,Health,14,2
+2024-11-01,2024-11,EMEP,Internal Affairs and Security,12,2
+2024-11-01,2024-11,EMEP,Labor and Social Security,16,4
+2024-11-01,2024-11,EMEP,Trade and Economy,4,1
+2024-11-01,2024-11,EMEP,Youth and Sports,12,2
+2024-11-01,2024-11,Other small parties,Agriculture and Forestry,44,10
+2024-11-01,2024-11,Other small parties,Culture and Tourism,13,3
+2024-11-01,2024-11,Other small parties,Defense and Security,3,1
+2024-11-01,2024-11,Other small parties,Economy and Finance,3,1
+2024-11-01,2024-11,Other small parties,Education,15,5
+2024-11-01,2024-11,Other small parties,Energy and Natural Resources,36,4
+2024-11-01,2024-11,Other small parties,Environment and Urbanization,38,8
+2024-11-01,2024-11,Other small parties,Foreign Affairs,13,3
+2024-11-01,2024-11,Other small parties,Health,51,13
+2024-11-01,2024-11,Other small parties,Internal Affairs and Security,24,6
+2024-11-01,2024-11,Other small parties,Labor and Social Security,5,1
+2024-11-01,2024-11,Other small parties,Law and Justice,7,1
+2024-11-01,2024-11,Other small parties,Parliamentary Administration,4,1
+2024-11-01,2024-11,Other small parties,Presidency / Executive,13,5
+2024-11-01,2024-11,Other small parties,Trade and Economy,11,3
+2024-11-01,2024-11,Other small parties,Transportation and Infrastructure,29,11
+2024-11-01,2024-11,Other small parties,Youth and Sports,3,1
+2024-11-01,2024-11,YENİ YOL,Agriculture and Forestry,73,12
+2024-11-01,2024-11,YENİ YOL,Culture and Tourism,4,1
+2024-11-01,2024-11,YENİ YOL,Defense and Security,9,2
+2024-11-01,2024-11,YENİ YOL,Economy and Finance,10,1
+2024-11-01,2024-11,YENİ YOL,Education,19,4
+2024-11-01,2024-11,YENİ YOL,Energy and Natural Resources,25,4
+2024-11-01,2024-11,YENİ YOL,Environment and Urbanization,13,3
+2024-11-01,2024-11,YENİ YOL,Family and Social Services,36,4
+2024-11-01,2024-11,YENİ YOL,Health,48,8
+2024-11-01,2024-11,YENİ YOL,Industry and Technology,6,1
+2024-11-01,2024-11,YENİ YOL,Internal Affairs and Security,18,3
+2024-11-01,2024-11,YENİ YOL,Labor and Social Security,11,2
+2024-11-01,2024-11,YENİ YOL,Law and Justice,1,1
+2024-11-01,2024-11,YENİ YOL,Presidency / Executive,36,4
+2024-11-01,2024-11,YENİ YOL,Trade and Economy,23,3
+2024-11-01,2024-11,YENİ YOL,Transportation and Infrastructure,11,2
+2024-11-01,2024-11,YENİ YOL,Youth and Sports,14,2
+2024-11-01,2024-11,İYİ Parti,Agriculture and Forestry,68,9
+2024-11-01,2024-11,İYİ Parti,Culture and Tourism,11,3
+2024-11-01,2024-11,İYİ Parti,Defense and Security,28,4
+2024-11-01,2024-11,İYİ Parti,Economy and Finance,20,4
+2024-11-01,2024-11,İYİ Parti,Education,10,2
+2024-11-01,2024-11,İYİ Parti,Energy and Natural Resources,11,2
+2024-11-01,2024-11,İYİ Parti,Environment and Urbanization,43,7
+2024-11-01,2024-11,İYİ Parti,Family and Social Services,14,3
+2024-11-01,2024-11,İYİ Parti,Foreign Affairs,9,3
+2024-11-01,2024-11,İYİ Parti,Health,56,12
+2024-11-01,2024-11,İYİ Parti,Industry and Technology,3,1
+2024-11-01,2024-11,İYİ Parti,Internal Affairs and Security,37,9
+2024-11-01,2024-11,İYİ Parti,Labor and Social Security,4,1
+2024-11-01,2024-11,İYİ Parti,Law and Justice,8,1
+2024-11-01,2024-11,İYİ Parti,Parliamentary Administration,2,1
+2024-11-01,2024-11,İYİ Parti,Presidency / Executive,22,5
+2024-11-01,2024-11,İYİ Parti,Trade and Economy,25,4
+2024-11-01,2024-11,İYİ Parti,Transportation and Infrastructure,20,4
+2024-12-01,2024-12,AK Parti,Agriculture and Forestry,155,18
+2024-12-01,2024-12,AK Parti,Culture and Tourism,178,20
+2024-12-01,2024-12,AK Parti,Education,206,24
+2024-12-01,2024-12,AK Parti,Environment and Urbanization,212,25
+2024-12-01,2024-12,AK Parti,Family and Social Services,212,24
+2024-12-01,2024-12,AK Parti,Health,150,17
+2024-12-01,2024-12,AK Parti,Industry and Technology,28,3
+2024-12-01,2024-12,AK Parti,Internal Affairs and Security,216,25
+2024-12-01,2024-12,AK Parti,Law and Justice,5,1
+2024-12-01,2024-12,AK Parti,Presidency / Executive,10,1
+2024-12-01,2024-12,AK Parti,Transportation and Infrastructure,203,23
+2024-12-01,2024-12,CHP,Agriculture and Forestry,408,110
+2024-12-01,2024-12,CHP,Culture and Tourism,101,23
+2024-12-01,2024-12,CHP,Defense and Security,63,16
+2024-12-01,2024-12,CHP,Economy and Finance,167,38
+2024-12-01,2024-12,CHP,Education,244,52
+2024-12-01,2024-12,CHP,Energy and Natural Resources,163,39
+2024-12-01,2024-12,CHP,Environment and Urbanization,318,56
+2024-12-01,2024-12,CHP,Family and Social Services,154,30
+2024-12-01,2024-12,CHP,Foreign Affairs,16,4
+2024-12-01,2024-12,CHP,Health,289,65
+2024-12-01,2024-12,CHP,Industry and Technology,62,14
+2024-12-01,2024-12,CHP,Internal Affairs and Security,320,60
+2024-12-01,2024-12,CHP,Labor and Social Security,182,37
+2024-12-01,2024-12,CHP,Law and Justice,181,37
+2024-12-01,2024-12,CHP,Parliamentary Administration,4,1
+2024-12-01,2024-12,CHP,Presidency / Executive,122,22
+2024-12-01,2024-12,CHP,Trade and Economy,100,21
+2024-12-01,2024-12,CHP,Transportation and Infrastructure,312,57
+2024-12-01,2024-12,CHP,Youth and Sports,49,13
+2024-12-01,2024-12,DEM PARTİ,Agriculture and Forestry,45,9
+2024-12-01,2024-12,DEM PARTİ,Culture and Tourism,48,8
+2024-12-01,2024-12,DEM PARTİ,Defense and Security,22,6
+2024-12-01,2024-12,DEM PARTİ,Economy and Finance,27,7
+2024-12-01,2024-12,DEM PARTİ,Education,172,30
+2024-12-01,2024-12,DEM PARTİ,Energy and Natural Resources,34,7
+2024-12-01,2024-12,DEM PARTİ,Environment and Urbanization,200,40
+2024-12-01,2024-12,DEM PARTİ,Family and Social Services,123,17
+2024-12-01,2024-12,DEM PARTİ,Foreign Affairs,8,3
+2024-12-01,2024-12,DEM PARTİ,Health,115,26
+2024-12-01,2024-12,DEM PARTİ,Industry and Technology,26,3
+2024-12-01,2024-12,DEM PARTİ,Internal Affairs and Security,344,65
+2024-12-01,2024-12,DEM PARTİ,Labor and Social Security,85,16
+2024-12-01,2024-12,DEM PARTİ,Law and Justice,726,133
+2024-12-01,2024-12,DEM PARTİ,Parliamentary Administration,22,3
+2024-12-01,2024-12,DEM PARTİ,Presidency / Executive,47,8
+2024-12-01,2024-12,DEM PARTİ,Trade and Economy,32,5
+2024-12-01,2024-12,DEM PARTİ,Transportation and Infrastructure,86,16
+2024-12-01,2024-12,DEM PARTİ,Youth and Sports,46,7
+2024-12-01,2024-12,EMEP,Energy and Natural Resources,10,1
+2024-12-01,2024-12,EMEP,Environment and Urbanization,4,1
+2024-12-01,2024-12,EMEP,Health,17,2
+2024-12-01,2024-12,EMEP,Labor and Social Security,29,6
+2024-12-01,2024-12,EMEP,Law and Justice,9,2
+2024-12-01,2024-12,EMEP,Presidency / Executive,8,1
+2024-12-01,2024-12,Other small parties,Agriculture and Forestry,35,4
+2024-12-01,2024-12,Other small parties,Culture and Tourism,5,2
+2024-12-01,2024-12,Other small parties,Economy and Finance,2,1
+2024-12-01,2024-12,Other small parties,Education,59,11
+2024-12-01,2024-12,Other small parties,Energy and Natural Resources,2,1
+2024-12-01,2024-12,Other small parties,Environment and Urbanization,14,3
+2024-12-01,2024-12,Other small parties,Family and Social Services,16,3
+2024-12-01,2024-12,Other small parties,Health,19,3
+2024-12-01,2024-12,Other small parties,Internal Affairs and Security,7,2
+2024-12-01,2024-12,Other small parties,Labor and Social Security,14,3
+2024-12-01,2024-12,Other small parties,Law and Justice,11,5
+2024-12-01,2024-12,Other small parties,Parliamentary Administration,4,1
+2024-12-01,2024-12,Other small parties,Presidency / Executive,22,4
+2024-12-01,2024-12,Other small parties,Transportation and Infrastructure,13,3
+2024-12-01,2024-12,Other small parties,Youth and Sports,4,1
+2024-12-01,2024-12,YENİ YOL,Agriculture and Forestry,22,4
+2024-12-01,2024-12,YENİ YOL,Culture and Tourism,8,2
+2024-12-01,2024-12,YENİ YOL,Defense and Security,11,3
+2024-12-01,2024-12,YENİ YOL,Economy and Finance,11,3
+2024-12-01,2024-12,YENİ YOL,Education,26,6
+2024-12-01,2024-12,YENİ YOL,Energy and Natural Resources,15,3
+2024-12-01,2024-12,YENİ YOL,Environment and Urbanization,7,2
+2024-12-01,2024-12,YENİ YOL,Family and Social Services,13,3
+2024-12-01,2024-12,YENİ YOL,Foreign Affairs,1,1
+2024-12-01,2024-12,YENİ YOL,Health,14,4
+2024-12-01,2024-12,YENİ YOL,Industry and Technology,1,1
+2024-12-01,2024-12,YENİ YOL,Internal Affairs and Security,25,4
+2024-12-01,2024-12,YENİ YOL,Labor and Social Security,35,6
+2024-12-01,2024-12,YENİ YOL,Law and Justice,13,3
+2024-12-01,2024-12,YENİ YOL,Presidency / Executive,9,2
+2024-12-01,2024-12,YENİ YOL,Trade and Economy,11,3
+2024-12-01,2024-12,YENİ YOL,Transportation and Infrastructure,19,5
+2024-12-01,2024-12,YENİ YOL,Youth and Sports,6,2
+2024-12-01,2024-12,İYİ Parti,Agriculture and Forestry,297,94
+2024-12-01,2024-12,İYİ Parti,Culture and Tourism,285,93
+2024-12-01,2024-12,İYİ Parti,Defense and Security,19,4
+2024-12-01,2024-12,İYİ Parti,Economy and Finance,38,4
+2024-12-01,2024-12,İYİ Parti,Education,296,94
+2024-12-01,2024-12,İYİ Parti,Energy and Natural Resources,17,3
+2024-12-01,2024-12,İYİ Parti,Environment and Urbanization,338,102
+2024-12-01,2024-12,İYİ Parti,Family and Social Services,275,90
+2024-12-01,2024-12,İYİ Parti,Foreign Affairs,11,2
+2024-12-01,2024-12,İYİ Parti,Health,336,98
+2024-12-01,2024-12,İYİ Parti,Industry and Technology,12,2
+2024-12-01,2024-12,İYİ Parti,Internal Affairs and Security,291,94
+2024-12-01,2024-12,İYİ Parti,Labor and Social Security,30,5
+2024-12-01,2024-12,İYİ Parti,Law and Justice,300,96
+2024-12-01,2024-12,İYİ Parti,Presidency / Executive,9,3
+2024-12-01,2024-12,İYİ Parti,Trade and Economy,46,10
+2024-12-01,2024-12,İYİ Parti,Transportation and Infrastructure,306,96
+2024-12-01,2024-12,İYİ Parti,Youth and Sports,274,89
+2025-01-01,2025-01,AK Parti,Culture and Tourism,4,1
+2025-01-01,2025-01,AK Parti,Transportation and Infrastructure,2,1
+2025-01-01,2025-01,CHP,Agriculture and Forestry,269,60
+2025-01-01,2025-01,CHP,Culture and Tourism,166,33
+2025-01-01,2025-01,CHP,Defense and Security,9,2
+2025-01-01,2025-01,CHP,Economy and Finance,109,22
+2025-01-01,2025-01,CHP,Education,168,38
+2025-01-01,2025-01,CHP,Energy and Natural Resources,137,35
+2025-01-01,2025-01,CHP,Environment and Urbanization,247,52
+2025-01-01,2025-01,CHP,Family and Social Services,77,18
+2025-01-01,2025-01,CHP,Foreign Affairs,14,4
+2025-01-01,2025-01,CHP,Health,188,44
+2025-01-01,2025-01,CHP,Industry and Technology,44,9
+2025-01-01,2025-01,CHP,Internal Affairs and Security,453,93
+2025-01-01,2025-01,CHP,Labor and Social Security,71,13
+2025-01-01,2025-01,CHP,Law and Justice,78,18
+2025-01-01,2025-01,CHP,Parliamentary Administration,10,2
+2025-01-01,2025-01,CHP,Presidency / Executive,72,15
+2025-01-01,2025-01,CHP,Trade and Economy,42,11
+2025-01-01,2025-01,CHP,Transportation and Infrastructure,372,81
+2025-01-01,2025-01,CHP,Youth and Sports,33,8
+2025-01-01,2025-01,DEM PARTİ,Agriculture and Forestry,69,13
+2025-01-01,2025-01,DEM PARTİ,Culture and Tourism,79,10
+2025-01-01,2025-01,DEM PARTİ,Defense and Security,10,4
+2025-01-01,2025-01,DEM PARTİ,Economy and Finance,5,1
+2025-01-01,2025-01,DEM PARTİ,Education,140,24
+2025-01-01,2025-01,DEM PARTİ,Energy and Natural Resources,59,11
+2025-01-01,2025-01,DEM PARTİ,Environment and Urbanization,100,19
+2025-01-01,2025-01,DEM PARTİ,Family and Social Services,61,11
+2025-01-01,2025-01,DEM PARTİ,Foreign Affairs,12,4
+2025-01-01,2025-01,DEM PARTİ,Health,600,79
+2025-01-01,2025-01,DEM PARTİ,Industry and Technology,7,1
+2025-01-01,2025-01,DEM PARTİ,Internal Affairs and Security,210,34
+2025-01-01,2025-01,DEM PARTİ,Labor and Social Security,85,18
+2025-01-01,2025-01,DEM PARTİ,Law and Justice,713,117
+2025-01-01,2025-01,DEM PARTİ,Presidency / Executive,43,8
+2025-01-01,2025-01,DEM PARTİ,Trade and Economy,18,4
+2025-01-01,2025-01,DEM PARTİ,Transportation and Infrastructure,61,12
+2025-01-01,2025-01,DEM PARTİ,Youth and Sports,15,3
+2025-01-01,2025-01,EMEP,Agriculture and Forestry,4,1
+2025-01-01,2025-01,EMEP,Culture and Tourism,12,1
+2025-01-01,2025-01,EMEP,Education,26,3
+2025-01-01,2025-01,EMEP,Energy and Natural Resources,11,2
+2025-01-01,2025-01,EMEP,Health,5,1
+2025-01-01,2025-01,EMEP,Internal Affairs and Security,7,1
+2025-01-01,2025-01,EMEP,Labor and Social Security,23,5
+2025-01-01,2025-01,EMEP,Presidency / Executive,3,1
+2025-01-01,2025-01,Other small parties,Agriculture and Forestry,19,6
+2025-01-01,2025-01,Other small parties,Culture and Tourism,10,2
+2025-01-01,2025-01,Other small parties,Economy and Finance,4,1
+2025-01-01,2025-01,Other small parties,Education,12,5
+2025-01-01,2025-01,Other small parties,Energy and Natural Resources,3,1
+2025-01-01,2025-01,Other small parties,Environment and Urbanization,15,5
+2025-01-01,2025-01,Other small parties,Family and Social Services,2,1
+2025-01-01,2025-01,Other small parties,Health,21,7
+2025-01-01,2025-01,Other small parties,Internal Affairs and Security,9,3
+2025-01-01,2025-01,Other small parties,Labor and Social Security,10,3
+2025-01-01,2025-01,Other small parties,Law and Justice,5,2
+2025-01-01,2025-01,Other small parties,Presidency / Executive,7,2
+2025-01-01,2025-01,Other small parties,Trade and Economy,4,1
+2025-01-01,2025-01,Other small parties,Transportation and Infrastructure,24,9
+2025-01-01,2025-01,Other small parties,Youth and Sports,1,1
+2025-01-01,2025-01,YENİ YOL,Agriculture and Forestry,50,9
+2025-01-01,2025-01,YENİ YOL,Culture and Tourism,45,6
+2025-01-01,2025-01,YENİ YOL,Defense and Security,11,2
+2025-01-01,2025-01,YENİ YOL,Economy and Finance,11,2
+2025-01-01,2025-01,YENİ YOL,Education,8,2
+2025-01-01,2025-01,YENİ YOL,Energy and Natural Resources,23,3
+2025-01-01,2025-01,YENİ YOL,Environment and Urbanization,40,6
+2025-01-01,2025-01,YENİ YOL,Family and Social Services,11,2
+2025-01-01,2025-01,YENİ YOL,Foreign Affairs,5,1
+2025-01-01,2025-01,YENİ YOL,Health,28,5
+2025-01-01,2025-01,YENİ YOL,Internal Affairs and Security,11,2
+2025-01-01,2025-01,YENİ YOL,Labor and Social Security,20,4
+2025-01-01,2025-01,YENİ YOL,Law and Justice,14,2
+2025-01-01,2025-01,YENİ YOL,Presidency / Executive,23,4
+2025-01-01,2025-01,YENİ YOL,Trade and Economy,5,1
+2025-01-01,2025-01,YENİ YOL,Transportation and Infrastructure,84,12
+2025-01-01,2025-01,YENİ YOL,Youth and Sports,6,1
+2025-01-01,2025-01,İYİ Parti,Agriculture and Forestry,37,6
+2025-01-01,2025-01,İYİ Parti,Culture and Tourism,103,15
+2025-01-01,2025-01,İYİ Parti,Defense and Security,25,3
+2025-01-01,2025-01,İYİ Parti,Economy and Finance,14,3
+2025-01-01,2025-01,İYİ Parti,Education,34,6
+2025-01-01,2025-01,İYİ Parti,Energy and Natural Resources,16,4
+2025-01-01,2025-01,İYİ Parti,Environment and Urbanization,92,17
+2025-01-01,2025-01,İYİ Parti,Family and Social Services,25,5
+2025-01-01,2025-01,İYİ Parti,Health,35,7
+2025-01-01,2025-01,İYİ Parti,Industry and Technology,14,1
+2025-01-01,2025-01,İYİ Parti,Internal Affairs and Security,37,6
+2025-01-01,2025-01,İYİ Parti,Labor and Social Security,40,5
+2025-01-01,2025-01,İYİ Parti,Law and Justice,40,6
+2025-01-01,2025-01,İYİ Parti,Presidency / Executive,26,4
+2025-01-01,2025-01,İYİ Parti,Trade and Economy,5,2
+2025-01-01,2025-01,İYİ Parti,Transportation and Infrastructure,23,5
+2025-01-01,2025-01,İYİ Parti,Youth and Sports,6,1
+2025-02-01,2025-02,AK Parti,Environment and Urbanization,1,1
+2025-02-01,2025-02,AK Parti,Family and Social Services,4,1
+2025-02-01,2025-02,CHP,Agriculture and Forestry,285,64
+2025-02-01,2025-02,CHP,Culture and Tourism,102,19
+2025-02-01,2025-02,CHP,Defense and Security,47,11
+2025-02-01,2025-02,CHP,Economy and Finance,95,19
+2025-02-01,2025-02,CHP,Education,115,26
+2025-02-01,2025-02,CHP,Energy and Natural Resources,70,16
+2025-02-01,2025-02,CHP,Environment and Urbanization,411,65
+2025-02-01,2025-02,CHP,Family and Social Services,44,11
+2025-02-01,2025-02,CHP,Foreign Affairs,39,8
+2025-02-01,2025-02,CHP,Health,257,51
+2025-02-01,2025-02,CHP,Industry and Technology,36,8
+2025-02-01,2025-02,CHP,Internal Affairs and Security,231,45
+2025-02-01,2025-02,CHP,Labor and Social Security,84,18
+2025-02-01,2025-02,CHP,Law and Justice,116,24
+2025-02-01,2025-02,CHP,Presidency / Executive,71,14
+2025-02-01,2025-02,CHP,Trade and Economy,25,8
+2025-02-01,2025-02,CHP,Transportation and Infrastructure,195,43
+2025-02-01,2025-02,CHP,Youth and Sports,42,8
+2025-02-01,2025-02,DEM PARTİ,Agriculture and Forestry,78,10
+2025-02-01,2025-02,DEM PARTİ,Culture and Tourism,54,8
+2025-02-01,2025-02,DEM PARTİ,Defense and Security,17,2
+2025-02-01,2025-02,DEM PARTİ,Economy and Finance,44,7
+2025-02-01,2025-02,DEM PARTİ,Education,327,44
+2025-02-01,2025-02,DEM PARTİ,Energy and Natural Resources,70,14
+2025-02-01,2025-02,DEM PARTİ,Environment and Urbanization,223,37
+2025-02-01,2025-02,DEM PARTİ,Family and Social Services,105,16
+2025-02-01,2025-02,DEM PARTİ,Foreign Affairs,21,3
+2025-02-01,2025-02,DEM PARTİ,Health,214,31
+2025-02-01,2025-02,DEM PARTİ,Industry and Technology,17,3
+2025-02-01,2025-02,DEM PARTİ,Internal Affairs and Security,373,63
+2025-02-01,2025-02,DEM PARTİ,Labor and Social Security,168,28
+2025-02-01,2025-02,DEM PARTİ,Law and Justice,629,97
+2025-02-01,2025-02,DEM PARTİ,Parliamentary Administration,14,2
+2025-02-01,2025-02,DEM PARTİ,Presidency / Executive,90,10
+2025-02-01,2025-02,DEM PARTİ,Trade and Economy,22,3
+2025-02-01,2025-02,DEM PARTİ,Transportation and Infrastructure,78,12
+2025-02-01,2025-02,DEM PARTİ,Youth and Sports,60,7
+2025-02-01,2025-02,EMEP,Economy and Finance,14,4
+2025-02-01,2025-02,EMEP,Education,4,1
+2025-02-01,2025-02,EMEP,Environment and Urbanization,5,1
+2025-02-01,2025-02,EMEP,Health,9,2
+2025-02-01,2025-02,EMEP,Industry and Technology,21,5
+2025-02-01,2025-02,EMEP,Internal Affairs and Security,4,1
+2025-02-01,2025-02,EMEP,Labor and Social Security,66,11
+2025-02-01,2025-02,EMEP,Law and Justice,3,1
+2025-02-01,2025-02,Other small parties,Agriculture and Forestry,41,8
+2025-02-01,2025-02,Other small parties,Culture and Tourism,1,1
+2025-02-01,2025-02,Other small parties,Economy and Finance,41,4
+2025-02-01,2025-02,Other small parties,Education,21,3
+2025-02-01,2025-02,Other small parties,Energy and Natural Resources,7,3
+2025-02-01,2025-02,Other small parties,Environment and Urbanization,37,7
+2025-02-01,2025-02,Other small parties,Family and Social Services,8,3
+2025-02-01,2025-02,Other small parties,Health,17,2
+2025-02-01,2025-02,Other small parties,Industry and Technology,11,1
+2025-02-01,2025-02,Other small parties,Internal Affairs and Security,19,5
+2025-02-01,2025-02,Other small parties,Labor and Social Security,15,3
+2025-02-01,2025-02,Other small parties,Law and Justice,27,5
+2025-02-01,2025-02,Other small parties,Trade and Economy,5,1
+2025-02-01,2025-02,Other small parties,Transportation and Infrastructure,48,11
+2025-02-01,2025-02,Other small parties,Youth and Sports,4,1
+2025-02-01,2025-02,YENİ YOL,Agriculture and Forestry,48,9
+2025-02-01,2025-02,YENİ YOL,Culture and Tourism,9,2
+2025-02-01,2025-02,YENİ YOL,Defense and Security,7,2
+2025-02-01,2025-02,YENİ YOL,Economy and Finance,18,3
+2025-02-01,2025-02,YENİ YOL,Education,25,4
+2025-02-01,2025-02,YENİ YOL,Energy and Natural Resources,10,2
+2025-02-01,2025-02,YENİ YOL,Environment and Urbanization,53,9
+2025-02-01,2025-02,YENİ YOL,Foreign Affairs,14,3
+2025-02-01,2025-02,YENİ YOL,Health,45,6
+2025-02-01,2025-02,YENİ YOL,Industry and Technology,7,2
+2025-02-01,2025-02,YENİ YOL,Internal Affairs and Security,17,6
+2025-02-01,2025-02,YENİ YOL,Labor and Social Security,9,2
+2025-02-01,2025-02,YENİ YOL,Law and Justice,31,6
+2025-02-01,2025-02,YENİ YOL,Parliamentary Administration,3,1
+2025-02-01,2025-02,YENİ YOL,Presidency / Executive,35,8
+2025-02-01,2025-02,YENİ YOL,Trade and Economy,18,4
+2025-02-01,2025-02,YENİ YOL,Transportation and Infrastructure,38,10
+2025-02-01,2025-02,YENİ YOL,Youth and Sports,5,1
+2025-02-01,2025-02,İYİ Parti,Agriculture and Forestry,66,10
+2025-02-01,2025-02,İYİ Parti,Culture and Tourism,44,7
+2025-02-01,2025-02,İYİ Parti,Defense and Security,7,1
+2025-02-01,2025-02,İYİ Parti,Economy and Finance,49,8
+2025-02-01,2025-02,İYİ Parti,Education,38,6
+2025-02-01,2025-02,İYİ Parti,Energy and Natural Resources,57,8
+2025-02-01,2025-02,İYİ Parti,Environment and Urbanization,126,23
+2025-02-01,2025-02,İYİ Parti,Family and Social Services,22,2
+2025-02-01,2025-02,İYİ Parti,Health,64,10
+2025-02-01,2025-02,İYİ Parti,Industry and Technology,4,1
+2025-02-01,2025-02,İYİ Parti,Internal Affairs and Security,65,11
+2025-02-01,2025-02,İYİ Parti,Labor and Social Security,47,8
+2025-02-01,2025-02,İYİ Parti,Law and Justice,53,8
+2025-02-01,2025-02,İYİ Parti,Presidency / Executive,20,3
+2025-02-01,2025-02,İYİ Parti,Trade and Economy,23,4
+2025-02-01,2025-02,İYİ Parti,Transportation and Infrastructure,69,11
+2025-02-01,2025-02,İYİ Parti,Youth and Sports,10,2
+2025-03-01,2025-03,AK Parti,Health,7,1
+2025-03-01,2025-03,CHP,Agriculture and Forestry,543,83
+2025-03-01,2025-03,CHP,Culture and Tourism,93,22
+2025-03-01,2025-03,CHP,Defense and Security,46,8
+2025-03-01,2025-03,CHP,Economy and Finance,564,81
+2025-03-01,2025-03,CHP,Education,251,42
+2025-03-01,2025-03,CHP,Energy and Natural Resources,255,32
+2025-03-01,2025-03,CHP,Environment and Urbanization,370,62
+2025-03-01,2025-03,CHP,Family and Social Services,170,23
+2025-03-01,2025-03,CHP,Foreign Affairs,24,5
+2025-03-01,2025-03,CHP,Health,316,49
+2025-03-01,2025-03,CHP,Industry and Technology,203,26
+2025-03-01,2025-03,CHP,Internal Affairs and Security,513,93
+2025-03-01,2025-03,CHP,Labor and Social Security,169,31
+2025-03-01,2025-03,CHP,Law and Justice,382,55
+2025-03-01,2025-03,CHP,Parliamentary Administration,4,2
+2025-03-01,2025-03,CHP,Presidency / Executive,219,38
+2025-03-01,2025-03,CHP,Trade and Economy,156,24
+2025-03-01,2025-03,CHP,Transportation and Infrastructure,165,33
+2025-03-01,2025-03,CHP,Youth and Sports,70,11
+2025-03-01,2025-03,DEM PARTİ,Agriculture and Forestry,72,12
+2025-03-01,2025-03,DEM PARTİ,Culture and Tourism,31,5
+2025-03-01,2025-03,DEM PARTİ,Defense and Security,16,2
+2025-03-01,2025-03,DEM PARTİ,Economy and Finance,38,6
+2025-03-01,2025-03,DEM PARTİ,Education,105,19
+2025-03-01,2025-03,DEM PARTİ,Energy and Natural Resources,62,11
+2025-03-01,2025-03,DEM PARTİ,Environment and Urbanization,235,53
+2025-03-01,2025-03,DEM PARTİ,Family and Social Services,83,12
+2025-03-01,2025-03,DEM PARTİ,Foreign Affairs,22,4
+2025-03-01,2025-03,DEM PARTİ,Health,91,18
+2025-03-01,2025-03,DEM PARTİ,Industry and Technology,19,3
+2025-03-01,2025-03,DEM PARTİ,Internal Affairs and Security,256,51
+2025-03-01,2025-03,DEM PARTİ,Labor and Social Security,144,28
+2025-03-01,2025-03,DEM PARTİ,Law and Justice,956,150
+2025-03-01,2025-03,DEM PARTİ,Presidency / Executive,53,7
+2025-03-01,2025-03,DEM PARTİ,Trade and Economy,21,4
+2025-03-01,2025-03,DEM PARTİ,Transportation and Infrastructure,87,13
+2025-03-01,2025-03,DEM PARTİ,Youth and Sports,9,1
+2025-03-01,2025-03,EMEP,Economy and Finance,9,1
+2025-03-01,2025-03,EMEP,Education,7,1
+2025-03-01,2025-03,EMEP,Energy and Natural Resources,7,1
+2025-03-01,2025-03,EMEP,Environment and Urbanization,2,1
+2025-03-01,2025-03,EMEP,Family and Social Services,15,2
+2025-03-01,2025-03,EMEP,Internal Affairs and Security,3,1
+2025-03-01,2025-03,EMEP,Labor and Social Security,60,8
+2025-03-01,2025-03,EMEP,Law and Justice,15,1
+2025-03-01,2025-03,EMEP,Transportation and Infrastructure,11,1
+2025-03-01,2025-03,Other small parties,Agriculture and Forestry,32,6
+2025-03-01,2025-03,Other small parties,Education,27,4
+2025-03-01,2025-03,Other small parties,Energy and Natural Resources,19,3
+2025-03-01,2025-03,Other small parties,Environment and Urbanization,8,2
+2025-03-01,2025-03,Other small parties,Family and Social Services,10,2
+2025-03-01,2025-03,Other small parties,Foreign Affairs,12,2
+2025-03-01,2025-03,Other small parties,Health,26,5
+2025-03-01,2025-03,Other small parties,Internal Affairs and Security,34,6
+2025-03-01,2025-03,Other small parties,Law and Justice,5,1
+2025-03-01,2025-03,Other small parties,Trade and Economy,11,2
+2025-03-01,2025-03,Other small parties,Transportation and Infrastructure,5,1
+2025-03-01,2025-03,Other small parties,Youth and Sports,6,1
+2025-03-01,2025-03,YENİ YOL,Agriculture and Forestry,95,16
+2025-03-01,2025-03,YENİ YOL,Culture and Tourism,6,1
+2025-03-01,2025-03,YENİ YOL,Defense and Security,6,1
+2025-03-01,2025-03,YENİ YOL,Economy and Finance,35,8
+2025-03-01,2025-03,YENİ YOL,Education,40,8
+2025-03-01,2025-03,YENİ YOL,Energy and Natural Resources,22,3
+2025-03-01,2025-03,YENİ YOL,Environment and Urbanization,61,9
+2025-03-01,2025-03,YENİ YOL,Family and Social Services,33,7
+2025-03-01,2025-03,YENİ YOL,Foreign Affairs,14,3
+2025-03-01,2025-03,YENİ YOL,Health,41,6
+2025-03-01,2025-03,YENİ YOL,Industry and Technology,12,2
+2025-03-01,2025-03,YENİ YOL,Internal Affairs and Security,30,6
+2025-03-01,2025-03,YENİ YOL,Labor and Social Security,15,3
+2025-03-01,2025-03,YENİ YOL,Law and Justice,28,5
+2025-03-01,2025-03,YENİ YOL,Presidency / Executive,16,3
+2025-03-01,2025-03,YENİ YOL,Trade and Economy,15,3
+2025-03-01,2025-03,YENİ YOL,Transportation and Infrastructure,28,6
+2025-03-01,2025-03,YENİ YOL,Youth and Sports,6,1
+2025-03-01,2025-03,İYİ Parti,Agriculture and Forestry,97,18
+2025-03-01,2025-03,İYİ Parti,Culture and Tourism,28,6
+2025-03-01,2025-03,İYİ Parti,Defense and Security,8,2
+2025-03-01,2025-03,İYİ Parti,Economy and Finance,39,6
+2025-03-01,2025-03,İYİ Parti,Education,139,26
+2025-03-01,2025-03,İYİ Parti,Energy and Natural Resources,39,7
+2025-03-01,2025-03,İYİ Parti,Environment and Urbanization,908,180
+2025-03-01,2025-03,İYİ Parti,Family and Social Services,48,10
+2025-03-01,2025-03,İYİ Parti,Foreign Affairs,30,8
+2025-03-01,2025-03,İYİ Parti,Health,143,25
+2025-03-01,2025-03,İYİ Parti,Industry and Technology,56,9
+2025-03-01,2025-03,İYİ Parti,Internal Affairs and Security,299,75
+2025-03-01,2025-03,İYİ Parti,Labor and Social Security,64,12
+2025-03-01,2025-03,İYİ Parti,Law and Justice,17,4
+2025-03-01,2025-03,İYİ Parti,Parliamentary Administration,9,2
+2025-03-01,2025-03,İYİ Parti,Presidency / Executive,141,36
+2025-03-01,2025-03,İYİ Parti,Trade and Economy,24,5
+2025-03-01,2025-03,İYİ Parti,Transportation and Infrastructure,47,8
+2025-03-01,2025-03,İYİ Parti,Youth and Sports,28,5
+2025-04-01,2025-04,CHP,Agriculture and Forestry,535,94
+2025-04-01,2025-04,CHP,Culture and Tourism,57,11
+2025-04-01,2025-04,CHP,Defense and Security,18,5
+2025-04-01,2025-04,CHP,Economy and Finance,396,59
+2025-04-01,2025-04,CHP,Education,246,45
+2025-04-01,2025-04,CHP,Energy and Natural Resources,197,30
+2025-04-01,2025-04,CHP,Environment and Urbanization,381,58
+2025-04-01,2025-04,CHP,Family and Social Services,121,16
+2025-04-01,2025-04,CHP,Foreign Affairs,34,8
+2025-04-01,2025-04,CHP,Health,241,38
+2025-04-01,2025-04,CHP,Industry and Technology,122,17
+2025-04-01,2025-04,CHP,Internal Affairs and Security,391,63
+2025-04-01,2025-04,CHP,Labor and Social Security,98,18
+2025-04-01,2025-04,CHP,Law and Justice,320,48
+2025-04-01,2025-04,CHP,Presidency / Executive,199,34
+2025-04-01,2025-04,CHP,Trade and Economy,162,22
+2025-04-01,2025-04,CHP,Transportation and Infrastructure,290,46
+2025-04-01,2025-04,CHP,Youth and Sports,106,18
+2025-04-01,2025-04,DEM PARTİ,Agriculture and Forestry,119,19
+2025-04-01,2025-04,DEM PARTİ,Culture and Tourism,36,5
+2025-04-01,2025-04,DEM PARTİ,Defense and Security,9,2
+2025-04-01,2025-04,DEM PARTİ,Economy and Finance,16,4
+2025-04-01,2025-04,DEM PARTİ,Education,156,25
+2025-04-01,2025-04,DEM PARTİ,Energy and Natural Resources,92,14
+2025-04-01,2025-04,DEM PARTİ,Environment and Urbanization,127,25
+2025-04-01,2025-04,DEM PARTİ,Family and Social Services,15,2
+2025-04-01,2025-04,DEM PARTİ,Foreign Affairs,3,1
+2025-04-01,2025-04,DEM PARTİ,Health,162,24
+2025-04-01,2025-04,DEM PARTİ,Industry and Technology,3,1
+2025-04-01,2025-04,DEM PARTİ,Internal Affairs and Security,335,55
+2025-04-01,2025-04,DEM PARTİ,Labor and Social Security,97,12
+2025-04-01,2025-04,DEM PARTİ,Law and Justice,738,115
+2025-04-01,2025-04,DEM PARTİ,Parliamentary Administration,1,1
+2025-04-01,2025-04,DEM PARTİ,Presidency / Executive,28,7
+2025-04-01,2025-04,DEM PARTİ,Trade and Economy,7,2
+2025-04-01,2025-04,DEM PARTİ,Transportation and Infrastructure,41,7
+2025-04-01,2025-04,DEM PARTİ,Youth and Sports,19,3
+2025-04-01,2025-04,EMEP,Agriculture and Forestry,14,3
+2025-04-01,2025-04,EMEP,Education,36,5
+2025-04-01,2025-04,EMEP,Energy and Natural Resources,11,1
+2025-04-01,2025-04,EMEP,Environment and Urbanization,12,2
+2025-04-01,2025-04,EMEP,Family and Social Services,5,1
+2025-04-01,2025-04,EMEP,Health,49,5
+2025-04-01,2025-04,EMEP,Internal Affairs and Security,9,2
+2025-04-01,2025-04,EMEP,Labor and Social Security,60,10
+2025-04-01,2025-04,EMEP,Law and Justice,22,3
+2025-04-01,2025-04,EMEP,Presidency / Executive,9,1
+2025-04-01,2025-04,EMEP,Transportation and Infrastructure,8,1
+2025-04-01,2025-04,Other small parties,Agriculture and Forestry,73,12
+2025-04-01,2025-04,Other small parties,Education,27,4
+2025-04-01,2025-04,Other small parties,Energy and Natural Resources,16,3
+2025-04-01,2025-04,Other small parties,Environment and Urbanization,37,7
+2025-04-01,2025-04,Other small parties,Family and Social Services,6,2
+2025-04-01,2025-04,Other small parties,Foreign Affairs,4,1
+2025-04-01,2025-04,Other small parties,Health,8,2
+2025-04-01,2025-04,Other small parties,Industry and Technology,1,1
+2025-04-01,2025-04,Other small parties,Internal Affairs and Security,32,6
+2025-04-01,2025-04,Other small parties,Labor and Social Security,11,2
+2025-04-01,2025-04,Other small parties,Law and Justice,24,4
+2025-04-01,2025-04,Other small parties,Parliamentary Administration,2,1
+2025-04-01,2025-04,Other small parties,Presidency / Executive,9,2
+2025-04-01,2025-04,Other small parties,Trade and Economy,11,3
+2025-04-01,2025-04,Other small parties,Transportation and Infrastructure,8,2
+2025-04-01,2025-04,YENİ YOL,Agriculture and Forestry,101,17
+2025-04-01,2025-04,YENİ YOL,Culture and Tourism,9,2
+2025-04-01,2025-04,YENİ YOL,Economy and Finance,19,4
+2025-04-01,2025-04,YENİ YOL,Education,20,3
+2025-04-01,2025-04,YENİ YOL,Energy and Natural Resources,11,2
+2025-04-01,2025-04,YENİ YOL,Environment and Urbanization,41,8
+2025-04-01,2025-04,YENİ YOL,Family and Social Services,9,2
+2025-04-01,2025-04,YENİ YOL,Foreign Affairs,19,4
+2025-04-01,2025-04,YENİ YOL,Health,26,5
+2025-04-01,2025-04,YENİ YOL,Internal Affairs and Security,30,7
+2025-04-01,2025-04,YENİ YOL,Labor and Social Security,11,2
+2025-04-01,2025-04,YENİ YOL,Law and Justice,28,6
+2025-04-01,2025-04,YENİ YOL,Parliamentary Administration,3,1
+2025-04-01,2025-04,YENİ YOL,Trade and Economy,8,2
+2025-04-01,2025-04,YENİ YOL,Transportation and Infrastructure,41,8
+2025-04-01,2025-04,YENİ YOL,Youth and Sports,3,1
+2025-04-01,2025-04,İYİ Parti,Agriculture and Forestry,663,95
+2025-04-01,2025-04,İYİ Parti,Culture and Tourism,18,3
+2025-04-01,2025-04,İYİ Parti,Defense and Security,13,2
+2025-04-01,2025-04,İYİ Parti,Economy and Finance,29,5
+2025-04-01,2025-04,İYİ Parti,Education,75,12
+2025-04-01,2025-04,İYİ Parti,Energy and Natural Resources,40,6
+2025-04-01,2025-04,İYİ Parti,Environment and Urbanization,106,16
+2025-04-01,2025-04,İYİ Parti,Family and Social Services,30,5
+2025-04-01,2025-04,İYİ Parti,Foreign Affairs,33,6
+2025-04-01,2025-04,İYİ Parti,Health,54,9
+2025-04-01,2025-04,İYİ Parti,Industry and Technology,18,2
+2025-04-01,2025-04,İYİ Parti,Internal Affairs and Security,68,10
+2025-04-01,2025-04,İYİ Parti,Labor and Social Security,57,8
+2025-04-01,2025-04,İYİ Parti,Law and Justice,21,3
+2025-04-01,2025-04,İYİ Parti,Parliamentary Administration,10,2
+2025-04-01,2025-04,İYİ Parti,Presidency / Executive,55,12
+2025-04-01,2025-04,İYİ Parti,Trade and Economy,24,4
+2025-04-01,2025-04,İYİ Parti,Transportation and Infrastructure,26,5
+2025-04-01,2025-04,İYİ Parti,Youth and Sports,15,2
+2025-05-01,2025-05,AK Parti,Education,2,1
+2025-05-01,2025-05,AK Parti,Environment and Urbanization,3,1
+2025-05-01,2025-05,CHP,Agriculture and Forestry,357,64
+2025-05-01,2025-05,CHP,Culture and Tourism,117,19
+2025-05-01,2025-05,CHP,Defense and Security,27,6
+2025-05-01,2025-05,CHP,Economy and Finance,156,29
+2025-05-01,2025-05,CHP,Education,268,49
+2025-05-01,2025-05,CHP,Energy and Natural Resources,246,33
+2025-05-01,2025-05,CHP,Environment and Urbanization,378,69
+2025-05-01,2025-05,CHP,Family and Social Services,105,19
+2025-05-01,2025-05,CHP,Health,355,60
+2025-05-01,2025-05,CHP,Industry and Technology,125,26
+2025-05-01,2025-05,CHP,Internal Affairs and Security,364,62
+2025-05-01,2025-05,CHP,Labor and Social Security,105,20
+2025-05-01,2025-05,CHP,Law and Justice,199,33
+2025-05-01,2025-05,CHP,Presidency / Executive,57,12
+2025-05-01,2025-05,CHP,Trade and Economy,147,21
+2025-05-01,2025-05,CHP,Transportation and Infrastructure,211,41
+2025-05-01,2025-05,CHP,Youth and Sports,87,14
+2025-05-01,2025-05,DEM PARTİ,Agriculture and Forestry,236,40
+2025-05-01,2025-05,DEM PARTİ,Culture and Tourism,25,4
+2025-05-01,2025-05,DEM PARTİ,Economy and Finance,16,5
+2025-05-01,2025-05,DEM PARTİ,Education,125,24
+2025-05-01,2025-05,DEM PARTİ,Energy and Natural Resources,121,15
+2025-05-01,2025-05,DEM PARTİ,Environment and Urbanization,161,31
+2025-05-01,2025-05,DEM PARTİ,Family and Social Services,60,9
+2025-05-01,2025-05,DEM PARTİ,Health,158,23
+2025-05-01,2025-05,DEM PARTİ,Industry and Technology,6,1
+2025-05-01,2025-05,DEM PARTİ,Internal Affairs and Security,228,34
+2025-05-01,2025-05,DEM PARTİ,Labor and Social Security,91,16
+2025-05-01,2025-05,DEM PARTİ,Law and Justice,711,113
+2025-05-01,2025-05,DEM PARTİ,Parliamentary Administration,58,4
+2025-05-01,2025-05,DEM PARTİ,Presidency / Executive,36,9
+2025-05-01,2025-05,DEM PARTİ,Transportation and Infrastructure,75,14
+2025-05-01,2025-05,DEM PARTİ,Youth and Sports,24,4
+2025-05-01,2025-05,EMEP,Culture and Tourism,6,1
+2025-05-01,2025-05,EMEP,Education,8,1
+2025-05-01,2025-05,EMEP,Labor and Social Security,18,4
+2025-05-01,2025-05,EMEP,Law and Justice,11,2
+2025-05-01,2025-05,Other small parties,Agriculture and Forestry,49,8
+2025-05-01,2025-05,Other small parties,Culture and Tourism,6,2
+2025-05-01,2025-05,Other small parties,Defense and Security,7,2
+2025-05-01,2025-05,Other small parties,Economy and Finance,14,3
+2025-05-01,2025-05,Other small parties,Education,23,5
+2025-05-01,2025-05,Other small parties,Energy and Natural Resources,40,5
+2025-05-01,2025-05,Other small parties,Environment and Urbanization,22,6
+2025-05-01,2025-05,Other small parties,Family and Social Services,11,3
+2025-05-01,2025-05,Other small parties,Foreign Affairs,4,1
+2025-05-01,2025-05,Other small parties,Health,28,6
+2025-05-01,2025-05,Other small parties,Industry and Technology,4,1
+2025-05-01,2025-05,Other small parties,Internal Affairs and Security,23,4
+2025-05-01,2025-05,Other small parties,Law and Justice,15,3
+2025-05-01,2025-05,Other small parties,Parliamentary Administration,5,1
+2025-05-01,2025-05,Other small parties,Presidency / Executive,22,2
+2025-05-01,2025-05,Other small parties,Trade and Economy,4,1
+2025-05-01,2025-05,Other small parties,Transportation and Infrastructure,26,5
+2025-05-01,2025-05,YENİ YOL,Agriculture and Forestry,153,26
+2025-05-01,2025-05,YENİ YOL,Culture and Tourism,25,5
+2025-05-01,2025-05,YENİ YOL,Defense and Security,7,1
+2025-05-01,2025-05,YENİ YOL,Economy and Finance,29,5
+2025-05-01,2025-05,YENİ YOL,Education,37,5
+2025-05-01,2025-05,YENİ YOL,Energy and Natural Resources,11,2
+2025-05-01,2025-05,YENİ YOL,Environment and Urbanization,67,11
+2025-05-01,2025-05,YENİ YOL,Family and Social Services,35,6
+2025-05-01,2025-05,YENİ YOL,Foreign Affairs,3,1
+2025-05-01,2025-05,YENİ YOL,Health,60,11
+2025-05-01,2025-05,YENİ YOL,Industry and Technology,7,1
+2025-05-01,2025-05,YENİ YOL,Internal Affairs and Security,71,11
+2025-05-01,2025-05,YENİ YOL,Labor and Social Security,39,7
+2025-05-01,2025-05,YENİ YOL,Law and Justice,28,6
+2025-05-01,2025-05,YENİ YOL,Presidency / Executive,41,7
+2025-05-01,2025-05,YENİ YOL,Trade and Economy,35,6
+2025-05-01,2025-05,YENİ YOL,Transportation and Infrastructure,43,8
+2025-05-01,2025-05,YENİ YOL,Youth and Sports,3,1
+2025-05-01,2025-05,İYİ Parti,Agriculture and Forestry,63,10
+2025-05-01,2025-05,İYİ Parti,Culture and Tourism,36,7
+2025-05-01,2025-05,İYİ Parti,Defense and Security,9,2
+2025-05-01,2025-05,İYİ Parti,Economy and Finance,54,11
+2025-05-01,2025-05,İYİ Parti,Education,53,9
+2025-05-01,2025-05,İYİ Parti,Energy and Natural Resources,14,2
+2025-05-01,2025-05,İYİ Parti,Environment and Urbanization,119,22
+2025-05-01,2025-05,İYİ Parti,Family and Social Services,34,6
+2025-05-01,2025-05,İYİ Parti,Foreign Affairs,32,6
+2025-05-01,2025-05,İYİ Parti,Health,37,6
+2025-05-01,2025-05,İYİ Parti,Internal Affairs and Security,56,12
+2025-05-01,2025-05,İYİ Parti,Labor and Social Security,42,7
+2025-05-01,2025-05,İYİ Parti,Law and Justice,13,4
+2025-05-01,2025-05,İYİ Parti,Presidency / Executive,19,4
+2025-05-01,2025-05,İYİ Parti,Transportation and Infrastructure,37,7
+2025-06-01,2025-06,AK Parti,Culture and Tourism,6,1
+2025-06-01,2025-06,AK Parti,Health,8,1
+2025-06-01,2025-06,AK Parti,Internal Affairs and Security,10,3
+2025-06-01,2025-06,CHP,Agriculture and Forestry,369,67
+2025-06-01,2025-06,CHP,Culture and Tourism,87,16
+2025-06-01,2025-06,CHP,Defense and Security,37,8
+2025-06-01,2025-06,CHP,Economy and Finance,146,28
+2025-06-01,2025-06,CHP,Education,143,27
+2025-06-01,2025-06,CHP,Energy and Natural Resources,260,34
+2025-06-01,2025-06,CHP,Environment and Urbanization,343,58
+2025-06-01,2025-06,CHP,Family and Social Services,76,12
+2025-06-01,2025-06,CHP,Foreign Affairs,4,1
+2025-06-01,2025-06,CHP,Health,279,52
+2025-06-01,2025-06,CHP,Industry and Technology,84,12
+2025-06-01,2025-06,CHP,Internal Affairs and Security,307,53
+2025-06-01,2025-06,CHP,Labor and Social Security,144,25
+2025-06-01,2025-06,CHP,Law and Justice,598,88
+2025-06-01,2025-06,CHP,Parliamentary Administration,4,1
+2025-06-01,2025-06,CHP,Presidency / Executive,90,17
+2025-06-01,2025-06,CHP,Trade and Economy,108,15
+2025-06-01,2025-06,CHP,Transportation and Infrastructure,241,41
+2025-06-01,2025-06,CHP,Youth and Sports,65,12
+2025-06-01,2025-06,DEM PARTİ,Agriculture and Forestry,119,17
+2025-06-01,2025-06,DEM PARTİ,Culture and Tourism,34,4
+2025-06-01,2025-06,DEM PARTİ,Defense and Security,9,3
+2025-06-01,2025-06,DEM PARTİ,Economy and Finance,23,3
+2025-06-01,2025-06,DEM PARTİ,Education,177,27
+2025-06-01,2025-06,DEM PARTİ,Energy and Natural Resources,59,11
+2025-06-01,2025-06,DEM PARTİ,Environment and Urbanization,255,41
+2025-06-01,2025-06,DEM PARTİ,Family and Social Services,179,20
+2025-06-01,2025-06,DEM PARTİ,Foreign Affairs,26,4
+2025-06-01,2025-06,DEM PARTİ,Health,148,25
+2025-06-01,2025-06,DEM PARTİ,Industry and Technology,7,1
+2025-06-01,2025-06,DEM PARTİ,Internal Affairs and Security,204,37
+2025-06-01,2025-06,DEM PARTİ,Labor and Social Security,75,12
+2025-06-01,2025-06,DEM PARTİ,Law and Justice,758,122
+2025-06-01,2025-06,DEM PARTİ,Presidency / Executive,110,9
+2025-06-01,2025-06,DEM PARTİ,Trade and Economy,29,4
+2025-06-01,2025-06,DEM PARTİ,Transportation and Infrastructure,39,8
+2025-06-01,2025-06,DEM PARTİ,Youth and Sports,31,4
+2025-06-01,2025-06,EMEP,Agriculture and Forestry,6,1
+2025-06-01,2025-06,EMEP,Culture and Tourism,2,1
+2025-06-01,2025-06,EMEP,Health,10,1
+2025-06-01,2025-06,EMEP,Internal Affairs and Security,8,1
+2025-06-01,2025-06,EMEP,Labor and Social Security,30,4
+2025-06-01,2025-06,EMEP,Law and Justice,8,1
+2025-06-01,2025-06,Other small parties,Agriculture and Forestry,40,9
+2025-06-01,2025-06,Other small parties,Culture and Tourism,8,2
+2025-06-01,2025-06,Other small parties,Economy and Finance,14,3
+2025-06-01,2025-06,Other small parties,Education,13,3
+2025-06-01,2025-06,Other small parties,Energy and Natural Resources,8,1
+2025-06-01,2025-06,Other small parties,Environment and Urbanization,32,5
+2025-06-01,2025-06,Other small parties,Family and Social Services,6,1
+2025-06-01,2025-06,Other small parties,Health,4,1
+2025-06-01,2025-06,Other small parties,Internal Affairs and Security,10,3
+2025-06-01,2025-06,Other small parties,Labor and Social Security,9,2
+2025-06-01,2025-06,Other small parties,Law and Justice,17,3
+2025-06-01,2025-06,Other small parties,Presidency / Executive,3,1
+2025-06-01,2025-06,Other small parties,Trade and Economy,17,2
+2025-06-01,2025-06,Other small parties,Transportation and Infrastructure,19,5
+2025-06-01,2025-06,Other small parties,Youth and Sports,11,2
+2025-06-01,2025-06,YENİ YOL,Agriculture and Forestry,82,12
+2025-06-01,2025-06,YENİ YOL,Culture and Tourism,4,1
+2025-06-01,2025-06,YENİ YOL,Defense and Security,20,4
+2025-06-01,2025-06,YENİ YOL,Economy and Finance,27,6
+2025-06-01,2025-06,YENİ YOL,Education,41,9
+2025-06-01,2025-06,YENİ YOL,Energy and Natural Resources,15,2
+2025-06-01,2025-06,YENİ YOL,Environment and Urbanization,89,10
+2025-06-01,2025-06,YENİ YOL,Family and Social Services,108,19
+2025-06-01,2025-06,YENİ YOL,Foreign Affairs,13,3
+2025-06-01,2025-06,YENİ YOL,Health,99,18
+2025-06-01,2025-06,YENİ YOL,Industry and Technology,6,2
+2025-06-01,2025-06,YENİ YOL,Internal Affairs and Security,128,25
+2025-06-01,2025-06,YENİ YOL,Labor and Social Security,32,5
+2025-06-01,2025-06,YENİ YOL,Law and Justice,40,7
+2025-06-01,2025-06,YENİ YOL,Presidency / Executive,34,7
+2025-06-01,2025-06,YENİ YOL,Trade and Economy,24,3
+2025-06-01,2025-06,YENİ YOL,Transportation and Infrastructure,11,3
+2025-06-01,2025-06,YENİ YOL,Youth and Sports,35,5
+2025-06-01,2025-06,İYİ Parti,Agriculture and Forestry,36,6
+2025-06-01,2025-06,İYİ Parti,Culture and Tourism,8,2
+2025-06-01,2025-06,İYİ Parti,Defense and Security,7,2
+2025-06-01,2025-06,İYİ Parti,Economy and Finance,16,2
+2025-06-01,2025-06,İYİ Parti,Education,17,2
+2025-06-01,2025-06,İYİ Parti,Energy and Natural Resources,16,3
+2025-06-01,2025-06,İYİ Parti,Environment and Urbanization,68,10
+2025-06-01,2025-06,İYİ Parti,Foreign Affairs,19,3
+2025-06-01,2025-06,İYİ Parti,Health,32,6
+2025-06-01,2025-06,İYİ Parti,Internal Affairs and Security,59,12
+2025-06-01,2025-06,İYİ Parti,Labor and Social Security,19,2
+2025-06-01,2025-06,İYİ Parti,Law and Justice,4,1
+2025-06-01,2025-06,İYİ Parti,Transportation and Infrastructure,19,3
+2025-07-01,2025-07,AK Parti,Health,11,1
+2025-07-01,2025-07,CHP,Agriculture and Forestry,788,124
+2025-07-01,2025-07,CHP,Culture and Tourism,155,31
+2025-07-01,2025-07,CHP,Defense and Security,144,20
+2025-07-01,2025-07,CHP,Economy and Finance,204,38
+2025-07-01,2025-07,CHP,Education,336,56
+2025-07-01,2025-07,CHP,Energy and Natural Resources,162,33
+2025-07-01,2025-07,CHP,Environment and Urbanization,317,50
+2025-07-01,2025-07,CHP,Family and Social Services,98,18
+2025-07-01,2025-07,CHP,Foreign Affairs,59,10
+2025-07-01,2025-07,CHP,Health,225,43
+2025-07-01,2025-07,CHP,Industry and Technology,103,19
+2025-07-01,2025-07,CHP,Internal Affairs and Security,307,55
+2025-07-01,2025-07,CHP,Labor and Social Security,159,31
+2025-07-01,2025-07,CHP,Law and Justice,214,36
+2025-07-01,2025-07,CHP,Parliamentary Administration,3,1
+2025-07-01,2025-07,CHP,Presidency / Executive,147,28
+2025-07-01,2025-07,CHP,Trade and Economy,126,24
+2025-07-01,2025-07,CHP,Transportation and Infrastructure,378,73
+2025-07-01,2025-07,CHP,Youth and Sports,59,10
+2025-07-01,2025-07,DEM PARTİ,Agriculture and Forestry,209,29
+2025-07-01,2025-07,DEM PARTİ,Culture and Tourism,53,10
+2025-07-01,2025-07,DEM PARTİ,Defense and Security,56,9
+2025-07-01,2025-07,DEM PARTİ,Economy and Finance,68,15
+2025-07-01,2025-07,DEM PARTİ,Education,167,35
+2025-07-01,2025-07,DEM PARTİ,Energy and Natural Resources,98,17
+2025-07-01,2025-07,DEM PARTİ,Environment and Urbanization,213,38
+2025-07-01,2025-07,DEM PARTİ,Family and Social Services,105,23
+2025-07-01,2025-07,DEM PARTİ,Health,223,42
+2025-07-01,2025-07,DEM PARTİ,Industry and Technology,16,3
+2025-07-01,2025-07,DEM PARTİ,Internal Affairs and Security,471,78
+2025-07-01,2025-07,DEM PARTİ,Labor and Social Security,64,16
+2025-07-01,2025-07,DEM PARTİ,Law and Justice,770,105
+2025-07-01,2025-07,DEM PARTİ,Parliamentary Administration,10,1
+2025-07-01,2025-07,DEM PARTİ,Presidency / Executive,48,14
+2025-07-01,2025-07,DEM PARTİ,Trade and Economy,6,2
+2025-07-01,2025-07,DEM PARTİ,Transportation and Infrastructure,98,15
+2025-07-01,2025-07,DEM PARTİ,Youth and Sports,23,4
+2025-07-01,2025-07,EMEP,Agriculture and Forestry,7,1
+2025-07-01,2025-07,EMEP,Culture and Tourism,11,1
+2025-07-01,2025-07,EMEP,Defense and Security,10,1
+2025-07-01,2025-07,EMEP,Education,18,2
+2025-07-01,2025-07,EMEP,Energy and Natural Resources,26,1
+2025-07-01,2025-07,EMEP,Environment and Urbanization,7,1
+2025-07-01,2025-07,EMEP,Labor and Social Security,35,3
+2025-07-01,2025-07,EMEP,Law and Justice,45,5
+2025-07-01,2025-07,Other small parties,Agriculture and Forestry,33,6
+2025-07-01,2025-07,Other small parties,Culture and Tourism,26,3
+2025-07-01,2025-07,Other small parties,Defense and Security,21,2
+2025-07-01,2025-07,Other small parties,Education,36,6
+2025-07-01,2025-07,Other small parties,Energy and Natural Resources,10,2
+2025-07-01,2025-07,Other small parties,Environment and Urbanization,21,3
+2025-07-01,2025-07,Other small parties,Family and Social Services,12,1
+2025-07-01,2025-07,Other small parties,Health,12,2
+2025-07-01,2025-07,Other small parties,Industry and Technology,7,1
+2025-07-01,2025-07,Other small parties,Internal Affairs and Security,17,3
+2025-07-01,2025-07,Other small parties,Labor and Social Security,12,3
+2025-07-01,2025-07,Other small parties,Law and Justice,15,3
+2025-07-01,2025-07,Other small parties,Presidency / Executive,10,2
+2025-07-01,2025-07,Other small parties,Trade and Economy,9,3
+2025-07-01,2025-07,Other small parties,Transportation and Infrastructure,22,5
+2025-07-01,2025-07,YENİ YOL,Agriculture and Forestry,159,21
+2025-07-01,2025-07,YENİ YOL,Culture and Tourism,29,5
+2025-07-01,2025-07,YENİ YOL,Defense and Security,10,1
+2025-07-01,2025-07,YENİ YOL,Economy and Finance,36,7
+2025-07-01,2025-07,YENİ YOL,Education,49,8
+2025-07-01,2025-07,YENİ YOL,Energy and Natural Resources,18,3
+2025-07-01,2025-07,YENİ YOL,Environment and Urbanization,58,7
+2025-07-01,2025-07,YENİ YOL,Family and Social Services,8,2
+2025-07-01,2025-07,YENİ YOL,Foreign Affairs,15,2
+2025-07-01,2025-07,YENİ YOL,Health,31,7
+2025-07-01,2025-07,YENİ YOL,Industry and Technology,7,1
+2025-07-01,2025-07,YENİ YOL,Internal Affairs and Security,54,10
+2025-07-01,2025-07,YENİ YOL,Labor and Social Security,16,2
+2025-07-01,2025-07,YENİ YOL,Law and Justice,24,4
+2025-07-01,2025-07,YENİ YOL,Presidency / Executive,17,4
+2025-07-01,2025-07,YENİ YOL,Trade and Economy,23,5
+2025-07-01,2025-07,YENİ YOL,Transportation and Infrastructure,15,3
+2025-07-01,2025-07,YENİ YOL,Youth and Sports,3,1
+2025-07-01,2025-07,İYİ Parti,Agriculture and Forestry,3047,343
+2025-07-01,2025-07,İYİ Parti,Culture and Tourism,21,4
+2025-07-01,2025-07,İYİ Parti,Defense and Security,101,10
+2025-07-01,2025-07,İYİ Parti,Economy and Finance,33,5
+2025-07-01,2025-07,İYİ Parti,Education,119,16
+2025-07-01,2025-07,İYİ Parti,Energy and Natural Resources,57,9
+2025-07-01,2025-07,İYİ Parti,Environment and Urbanization,311,55
+2025-07-01,2025-07,İYİ Parti,Family and Social Services,7,2
+2025-07-01,2025-07,İYİ Parti,Foreign Affairs,9,2
+2025-07-01,2025-07,İYİ Parti,Health,56,11
+2025-07-01,2025-07,İYİ Parti,Industry and Technology,25,4
+2025-07-01,2025-07,İYİ Parti,Internal Affairs and Security,54,11
+2025-07-01,2025-07,İYİ Parti,Labor and Social Security,18,3
+2025-07-01,2025-07,İYİ Parti,Law and Justice,45,9
+2025-07-01,2025-07,İYİ Parti,Presidency / Executive,41,6
+2025-07-01,2025-07,İYİ Parti,Trade and Economy,45,7
+2025-07-01,2025-07,İYİ Parti,Transportation and Infrastructure,27,4
+2025-07-01,2025-07,İYİ Parti,Youth and Sports,7,2
+2025-08-01,2025-08,CHP,Agriculture and Forestry,594,90
+2025-08-01,2025-08,CHP,Culture and Tourism,179,27
+2025-08-01,2025-08,CHP,Defense and Security,132,17
+2025-08-01,2025-08,CHP,Economy and Finance,271,43
+2025-08-01,2025-08,CHP,Education,328,55
+2025-08-01,2025-08,CHP,Energy and Natural Resources,104,17
+2025-08-01,2025-08,CHP,Environment and Urbanization,272,49
+2025-08-01,2025-08,CHP,Family and Social Services,145,24
+2025-08-01,2025-08,CHP,Foreign Affairs,59,10
+2025-08-01,2025-08,CHP,Health,213,40
+2025-08-01,2025-08,CHP,Industry and Technology,130,22
+2025-08-01,2025-08,CHP,Internal Affairs and Security,537,76
+2025-08-01,2025-08,CHP,Labor and Social Security,126,29
+2025-08-01,2025-08,CHP,Law and Justice,199,35
+2025-08-01,2025-08,CHP,Parliamentary Administration,19,2
+2025-08-01,2025-08,CHP,Presidency / Executive,117,20
+2025-08-01,2025-08,CHP,Trade and Economy,103,22
+2025-08-01,2025-08,CHP,Transportation and Infrastructure,342,59
+2025-08-01,2025-08,CHP,Youth and Sports,115,21
+2025-08-01,2025-08,DEM PARTİ,Agriculture and Forestry,230,26
+2025-08-01,2025-08,DEM PARTİ,Culture and Tourism,34,6
+2025-08-01,2025-08,DEM PARTİ,Defense and Security,6,1
+2025-08-01,2025-08,DEM PARTİ,Economy and Finance,18,3
+2025-08-01,2025-08,DEM PARTİ,Education,151,25
+2025-08-01,2025-08,DEM PARTİ,Energy and Natural Resources,163,24
+2025-08-01,2025-08,DEM PARTİ,Environment and Urbanization,279,41
+2025-08-01,2025-08,DEM PARTİ,Family and Social Services,351,55
+2025-08-01,2025-08,DEM PARTİ,Foreign Affairs,21,3
+2025-08-01,2025-08,DEM PARTİ,Health,127,25
+2025-08-01,2025-08,DEM PARTİ,Internal Affairs and Security,676,88
+2025-08-01,2025-08,DEM PARTİ,Labor and Social Security,92,12
+2025-08-01,2025-08,DEM PARTİ,Law and Justice,840,136
+2025-08-01,2025-08,DEM PARTİ,Parliamentary Administration,228,39
+2025-08-01,2025-08,DEM PARTİ,Presidency / Executive,78,11
+2025-08-01,2025-08,DEM PARTİ,Transportation and Infrastructure,50,9
+2025-08-01,2025-08,DEM PARTİ,Youth and Sports,21,3
+2025-08-01,2025-08,EMEP,Agriculture and Forestry,12,2
+2025-08-01,2025-08,EMEP,Education,15,2
+2025-08-01,2025-08,EMEP,Environment and Urbanization,14,1
+2025-08-01,2025-08,EMEP,Family and Social Services,10,1
+2025-08-01,2025-08,EMEP,Internal Affairs and Security,49,5
+2025-08-01,2025-08,EMEP,Labor and Social Security,61,7
+2025-08-01,2025-08,EMEP,Law and Justice,3,1
+2025-08-01,2025-08,EMEP,Transportation and Infrastructure,6,1
+2025-08-01,2025-08,Other small parties,Agriculture and Forestry,72,20
+2025-08-01,2025-08,Other small parties,Culture and Tourism,5,1
+2025-08-01,2025-08,Other small parties,Defense and Security,6,1
+2025-08-01,2025-08,Other small parties,Economy and Finance,6,1
+2025-08-01,2025-08,Other small parties,Education,49,14
+2025-08-01,2025-08,Other small parties,Energy and Natural Resources,1,1
+2025-08-01,2025-08,Other small parties,Environment and Urbanization,21,5
+2025-08-01,2025-08,Other small parties,Family and Social Services,10,2
+2025-08-01,2025-08,Other small parties,Foreign Affairs,8,1
+2025-08-01,2025-08,Other small parties,Health,32,7
+2025-08-01,2025-08,Other small parties,Industry and Technology,7,1
+2025-08-01,2025-08,Other small parties,Internal Affairs and Security,75,19
+2025-08-01,2025-08,Other small parties,Labor and Social Security,15,4
+2025-08-01,2025-08,Other small parties,Law and Justice,6,1
+2025-08-01,2025-08,Other small parties,Transportation and Infrastructure,39,21
+2025-08-01,2025-08,YENİ YOL,Agriculture and Forestry,87,13
+2025-08-01,2025-08,YENİ YOL,Culture and Tourism,32,4
+2025-08-01,2025-08,YENİ YOL,Defense and Security,6,1
+2025-08-01,2025-08,YENİ YOL,Economy and Finance,35,8
+2025-08-01,2025-08,YENİ YOL,Education,42,6
+2025-08-01,2025-08,YENİ YOL,Energy and Natural Resources,28,5
+2025-08-01,2025-08,YENİ YOL,Environment and Urbanization,15,3
+2025-08-01,2025-08,YENİ YOL,Family and Social Services,11,2
+2025-08-01,2025-08,YENİ YOL,Foreign Affairs,8,1
+2025-08-01,2025-08,YENİ YOL,Health,22,4
+2025-08-01,2025-08,YENİ YOL,Internal Affairs and Security,20,3
+2025-08-01,2025-08,YENİ YOL,Labor and Social Security,23,3
+2025-08-01,2025-08,YENİ YOL,Parliamentary Administration,8,1
+2025-08-01,2025-08,YENİ YOL,Presidency / Executive,31,4
+2025-08-01,2025-08,YENİ YOL,Trade and Economy,22,4
+2025-08-01,2025-08,YENİ YOL,Transportation and Infrastructure,20,3
+2025-08-01,2025-08,YENİ YOL,Youth and Sports,5,1
+2025-08-01,2025-08,İYİ Parti,Agriculture and Forestry,102,14
+2025-08-01,2025-08,İYİ Parti,Defense and Security,16,2
+2025-08-01,2025-08,İYİ Parti,Economy and Finance,24,3
+2025-08-01,2025-08,İYİ Parti,Education,12,2
+2025-08-01,2025-08,İYİ Parti,Energy and Natural Resources,10,2
+2025-08-01,2025-08,İYİ Parti,Environment and Urbanization,13,2
+2025-08-01,2025-08,İYİ Parti,Foreign Affairs,27,4
+2025-08-01,2025-08,İYİ Parti,Health,12,2
+2025-08-01,2025-08,İYİ Parti,Internal Affairs and Security,9,1
+2025-08-01,2025-08,İYİ Parti,Labor and Social Security,32,4
+2025-08-01,2025-08,İYİ Parti,Law and Justice,7,1
+2025-08-01,2025-08,İYİ Parti,Presidency / Executive,4,1
+2025-08-01,2025-08,İYİ Parti,Trade and Economy,17,2
+2025-08-01,2025-08,İYİ Parti,Transportation and Infrastructure,43,5
+2025-09-01,2025-09,AK Parti,Transportation and Infrastructure,5,1
+2025-09-01,2025-09,CHP,Agriculture and Forestry,415,76
+2025-09-01,2025-09,CHP,Culture and Tourism,116,13
+2025-09-01,2025-09,CHP,Defense and Security,35,4
+2025-09-01,2025-09,CHP,Economy and Finance,146,21
+2025-09-01,2025-09,CHP,Education,265,44
+2025-09-01,2025-09,CHP,Energy and Natural Resources,132,21
+2025-09-01,2025-09,CHP,Environment and Urbanization,173,27
+2025-09-01,2025-09,CHP,Family and Social Services,39,8
+2025-09-01,2025-09,CHP,Foreign Affairs,14,3
+2025-09-01,2025-09,CHP,Health,253,40
+2025-09-01,2025-09,CHP,Industry and Technology,40,7
+2025-09-01,2025-09,CHP,Internal Affairs and Security,190,29
+2025-09-01,2025-09,CHP,Labor and Social Security,71,13
+2025-09-01,2025-09,CHP,Law and Justice,95,16
+2025-09-01,2025-09,CHP,Parliamentary Administration,28,3
+2025-09-01,2025-09,CHP,Presidency / Executive,110,17
+2025-09-01,2025-09,CHP,Trade and Economy,50,8
+2025-09-01,2025-09,CHP,Transportation and Infrastructure,196,36
+2025-09-01,2025-09,CHP,Youth and Sports,51,8
+2025-09-01,2025-09,DEM PARTİ,Agriculture and Forestry,237,31
+2025-09-01,2025-09,DEM PARTİ,Culture and Tourism,35,6
+2025-09-01,2025-09,DEM PARTİ,Defense and Security,14,2
+2025-09-01,2025-09,DEM PARTİ,Economy and Finance,17,4
+2025-09-01,2025-09,DEM PARTİ,Education,390,55
+2025-09-01,2025-09,DEM PARTİ,Energy and Natural Resources,74,8
+2025-09-01,2025-09,DEM PARTİ,Environment and Urbanization,323,60
+2025-09-01,2025-09,DEM PARTİ,Family and Social Services,138,13
+2025-09-01,2025-09,DEM PARTİ,Foreign Affairs,8,2
+2025-09-01,2025-09,DEM PARTİ,Health,200,22
+2025-09-01,2025-09,DEM PARTİ,Industry and Technology,16,2
+2025-09-01,2025-09,DEM PARTİ,Internal Affairs and Security,321,45
+2025-09-01,2025-09,DEM PARTİ,Labor and Social Security,53,9
+2025-09-01,2025-09,DEM PARTİ,Law and Justice,882,135
+2025-09-01,2025-09,DEM PARTİ,Presidency / Executive,46,6
+2025-09-01,2025-09,DEM PARTİ,Trade and Economy,31,4
+2025-09-01,2025-09,DEM PARTİ,Transportation and Infrastructure,107,18
+2025-09-01,2025-09,DEM PARTİ,Youth and Sports,74,10
+2025-09-01,2025-09,EMEP,Education,61,8
+2025-09-01,2025-09,EMEP,Energy and Natural Resources,13,1
+2025-09-01,2025-09,EMEP,Environment and Urbanization,11,1
+2025-09-01,2025-09,EMEP,Family and Social Services,28,4
+2025-09-01,2025-09,EMEP,Internal Affairs and Security,19,2
+2025-09-01,2025-09,EMEP,Labor and Social Security,82,10
+2025-09-01,2025-09,EMEP,Law and Justice,5,1
+2025-09-01,2025-09,Other small parties,Agriculture and Forestry,35,6
+2025-09-01,2025-09,Other small parties,Culture and Tourism,18,6
+2025-09-01,2025-09,Other small parties,Defense and Security,4,1
+2025-09-01,2025-09,Other small parties,Economy and Finance,16,4
+2025-09-01,2025-09,Other small parties,Education,23,5
+2025-09-01,2025-09,Other small parties,Energy and Natural Resources,17,4
+2025-09-01,2025-09,Other small parties,Environment and Urbanization,7,2
+2025-09-01,2025-09,Other small parties,Family and Social Services,24,6
+2025-09-01,2025-09,Other small parties,Foreign Affairs,13,2
+2025-09-01,2025-09,Other small parties,Health,22,5
+2025-09-01,2025-09,Other small parties,Industry and Technology,4,1
+2025-09-01,2025-09,Other small parties,Internal Affairs and Security,7,2
+2025-09-01,2025-09,Other small parties,Labor and Social Security,13,4
+2025-09-01,2025-09,Other small parties,Law and Justice,9,2
+2025-09-01,2025-09,Other small parties,Presidency / Executive,10,2
+2025-09-01,2025-09,Other small parties,Trade and Economy,3,1
+2025-09-01,2025-09,Other small parties,Transportation and Infrastructure,21,4
+2025-09-01,2025-09,Other small parties,Youth and Sports,12,3
+2025-09-01,2025-09,YENİ YOL,Agriculture and Forestry,109,15
+2025-09-01,2025-09,YENİ YOL,Culture and Tourism,27,4
+2025-09-01,2025-09,YENİ YOL,Defense and Security,20,3
+2025-09-01,2025-09,YENİ YOL,Economy and Finance,28,7
+2025-09-01,2025-09,YENİ YOL,Education,59,10
+2025-09-01,2025-09,YENİ YOL,Energy and Natural Resources,10,1
+2025-09-01,2025-09,YENİ YOL,Environment and Urbanization,107,15
+2025-09-01,2025-09,YENİ YOL,Family and Social Services,19,3
+2025-09-01,2025-09,YENİ YOL,Foreign Affairs,19,3
+2025-09-01,2025-09,YENİ YOL,Health,10,3
+2025-09-01,2025-09,YENİ YOL,Industry and Technology,8,2
+2025-09-01,2025-09,YENİ YOL,Internal Affairs and Security,20,4
+2025-09-01,2025-09,YENİ YOL,Labor and Social Security,18,3
+2025-09-01,2025-09,YENİ YOL,Law and Justice,19,3
+2025-09-01,2025-09,YENİ YOL,Presidency / Executive,23,5
+2025-09-01,2025-09,YENİ YOL,Trade and Economy,22,4
+2025-09-01,2025-09,YENİ YOL,Transportation and Infrastructure,20,4
+2025-09-01,2025-09,YENİ YOL,Youth and Sports,18,3
+2025-09-01,2025-09,İYİ Parti,Agriculture and Forestry,55,8
+2025-09-01,2025-09,İYİ Parti,Culture and Tourism,7,1
+2025-09-01,2025-09,İYİ Parti,Economy and Finance,33,5
+2025-09-01,2025-09,İYİ Parti,Education,12,2
+2025-09-01,2025-09,İYİ Parti,Environment and Urbanization,23,4
+2025-09-01,2025-09,İYİ Parti,Family and Social Services,10,2
+2025-09-01,2025-09,İYİ Parti,Foreign Affairs,18,3
+2025-09-01,2025-09,İYİ Parti,Internal Affairs and Security,42,6
+2025-09-01,2025-09,İYİ Parti,Labor and Social Security,8,3
+2025-09-01,2025-09,İYİ Parti,Law and Justice,16,2
+2025-09-01,2025-09,İYİ Parti,Trade and Economy,47,5
+2025-09-01,2025-09,İYİ Parti,Transportation and Infrastructure,14,3
+2025-09-01,2025-09,İYİ Parti,Youth and Sports,26,3
+2025-10-01,2025-10,AK Parti,Agriculture and Forestry,8,2
+2025-10-01,2025-10,AK Parti,Education,7,2
+2025-10-01,2025-10,AK Parti,Environment and Urbanization,9,2
+2025-10-01,2025-10,AK Parti,Health,2,1
+2025-10-01,2025-10,AK Parti,Industry and Technology,2,1
+2025-10-01,2025-10,AK Parti,Transportation and Infrastructure,3,1
+2025-10-01,2025-10,CHP,Agriculture and Forestry,486,85
+2025-10-01,2025-10,CHP,Culture and Tourism,157,31
+2025-10-01,2025-10,CHP,Defense and Security,59,8
+2025-10-01,2025-10,CHP,Economy and Finance,225,39
+2025-10-01,2025-10,CHP,Education,321,58
+2025-10-01,2025-10,CHP,Energy and Natural Resources,203,33
+2025-10-01,2025-10,CHP,Environment and Urbanization,269,44
+2025-10-01,2025-10,CHP,Family and Social Services,122,18
+2025-10-01,2025-10,CHP,Foreign Affairs,80,14
+2025-10-01,2025-10,CHP,Health,397,58
+2025-10-01,2025-10,CHP,Industry and Technology,84,10
+2025-10-01,2025-10,CHP,Internal Affairs and Security,471,92
+2025-10-01,2025-10,CHP,Labor and Social Security,152,27
+2025-10-01,2025-10,CHP,Law and Justice,317,50
+2025-10-01,2025-10,CHP,Parliamentary Administration,38,6
+2025-10-01,2025-10,CHP,Presidency / Executive,195,28
+2025-10-01,2025-10,CHP,Trade and Economy,89,13
+2025-10-01,2025-10,CHP,Transportation and Infrastructure,260,42
+2025-10-01,2025-10,CHP,Youth and Sports,192,28
+2025-10-01,2025-10,DEM PARTİ,Agriculture and Forestry,114,16
+2025-10-01,2025-10,DEM PARTİ,Culture and Tourism,72,9
+2025-10-01,2025-10,DEM PARTİ,Defense and Security,8,1
+2025-10-01,2025-10,DEM PARTİ,Economy and Finance,76,15
+2025-10-01,2025-10,DEM PARTİ,Education,550,80
+2025-10-01,2025-10,DEM PARTİ,Energy and Natural Resources,60,11
+2025-10-01,2025-10,DEM PARTİ,Environment and Urbanization,309,45
+2025-10-01,2025-10,DEM PARTİ,Family and Social Services,116,19
+2025-10-01,2025-10,DEM PARTİ,Foreign Affairs,21,5
+2025-10-01,2025-10,DEM PARTİ,Health,154,24
+2025-10-01,2025-10,DEM PARTİ,Industry and Technology,47,8
+2025-10-01,2025-10,DEM PARTİ,Internal Affairs and Security,311,48
+2025-10-01,2025-10,DEM PARTİ,Labor and Social Security,70,13
+2025-10-01,2025-10,DEM PARTİ,Law and Justice,959,142
+2025-10-01,2025-10,DEM PARTİ,Presidency / Executive,83,11
+2025-10-01,2025-10,DEM PARTİ,Trade and Economy,22,3
+2025-10-01,2025-10,DEM PARTİ,Transportation and Infrastructure,131,18
+2025-10-01,2025-10,DEM PARTİ,Youth and Sports,52,8
+2025-10-01,2025-10,EMEP,Defense and Security,8,1
+2025-10-01,2025-10,EMEP,Economy and Finance,5,1
+2025-10-01,2025-10,EMEP,Education,75,8
+2025-10-01,2025-10,EMEP,Environment and Urbanization,12,1
+2025-10-01,2025-10,EMEP,Health,3,1
+2025-10-01,2025-10,EMEP,Internal Affairs and Security,9,2
+2025-10-01,2025-10,EMEP,Labor and Social Security,52,5
+2025-10-01,2025-10,EMEP,Law and Justice,2,2
+2025-10-01,2025-10,EMEP,Presidency / Executive,6,2
+2025-10-01,2025-10,EMEP,Transportation and Infrastructure,4,1
+2025-10-01,2025-10,Other small parties,Agriculture and Forestry,64,12
+2025-10-01,2025-10,Other small parties,Culture and Tourism,3,1
+2025-10-01,2025-10,Other small parties,Defense and Security,5,1
+2025-10-01,2025-10,Other small parties,Economy and Finance,6,2
+2025-10-01,2025-10,Other small parties,Education,32,5
+2025-10-01,2025-10,Other small parties,Energy and Natural Resources,18,3
+2025-10-01,2025-10,Other small parties,Environment and Urbanization,18,3
+2025-10-01,2025-10,Other small parties,Family and Social Services,5,1
+2025-10-01,2025-10,Other small parties,Foreign Affairs,5,1
+2025-10-01,2025-10,Other small parties,Health,21,4
+2025-10-01,2025-10,Other small parties,Internal Affairs and Security,36,5
+2025-10-01,2025-10,Other small parties,Labor and Social Security,8,2
+2025-10-01,2025-10,Other small parties,Law and Justice,49,5
+2025-10-01,2025-10,Other small parties,Presidency / Executive,12,1
+2025-10-01,2025-10,Other small parties,Trade and Economy,13,3
+2025-10-01,2025-10,Other small parties,Transportation and Infrastructure,8,3
+2025-10-01,2025-10,Other small parties,Youth and Sports,10,2
+2025-10-01,2025-10,YENİ YOL,Agriculture and Forestry,46,8
+2025-10-01,2025-10,YENİ YOL,Culture and Tourism,9,2
+2025-10-01,2025-10,YENİ YOL,Defense and Security,4,1
+2025-10-01,2025-10,YENİ YOL,Economy and Finance,32,4
+2025-10-01,2025-10,YENİ YOL,Education,39,7
+2025-10-01,2025-10,YENİ YOL,Environment and Urbanization,53,8
+2025-10-01,2025-10,YENİ YOL,Family and Social Services,16,3
+2025-10-01,2025-10,YENİ YOL,Foreign Affairs,21,2
+2025-10-01,2025-10,YENİ YOL,Health,17,2
+2025-10-01,2025-10,YENİ YOL,Industry and Technology,5,1
+2025-10-01,2025-10,YENİ YOL,Internal Affairs and Security,26,5
+2025-10-01,2025-10,YENİ YOL,Law and Justice,50,7
+2025-10-01,2025-10,YENİ YOL,Parliamentary Administration,11,3
+2025-10-01,2025-10,YENİ YOL,Presidency / Executive,41,5
+2025-10-01,2025-10,YENİ YOL,Trade and Economy,29,4
+2025-10-01,2025-10,YENİ YOL,Transportation and Infrastructure,38,6
+2025-10-01,2025-10,İYİ Parti,Agriculture and Forestry,115,17
+2025-10-01,2025-10,İYİ Parti,Culture and Tourism,20,4
+2025-10-01,2025-10,İYİ Parti,Defense and Security,25,5
+2025-10-01,2025-10,İYİ Parti,Economy and Finance,78,14
+2025-10-01,2025-10,İYİ Parti,Education,66,9
+2025-10-01,2025-10,İYİ Parti,Energy and Natural Resources,46,13
+2025-10-01,2025-10,İYİ Parti,Environment and Urbanization,73,17
+2025-10-01,2025-10,İYİ Parti,Family and Social Services,21,3
+2025-10-01,2025-10,İYİ Parti,Foreign Affairs,15,3
+2025-10-01,2025-10,İYİ Parti,Health,89,13
+2025-10-01,2025-10,İYİ Parti,Industry and Technology,38,6
+2025-10-01,2025-10,İYİ Parti,Internal Affairs and Security,62,14
+2025-10-01,2025-10,İYİ Parti,Labor and Social Security,32,6
+2025-10-01,2025-10,İYİ Parti,Law and Justice,24,7
+2025-10-01,2025-10,İYİ Parti,Parliamentary Administration,14,4
+2025-10-01,2025-10,İYİ Parti,Presidency / Executive,24,4
+2025-10-01,2025-10,İYİ Parti,Trade and Economy,69,15
+2025-10-01,2025-10,İYİ Parti,Transportation and Infrastructure,16,2
+2025-10-01,2025-10,İYİ Parti,Youth and Sports,15,2
+2025-11-01,2025-11,AK Parti,Environment and Urbanization,3,1
+2025-11-01,2025-11,CHP,Agriculture and Forestry,455,77
+2025-11-01,2025-11,CHP,Culture and Tourism,103,19
+2025-11-01,2025-11,CHP,Defense and Security,40,7
+2025-11-01,2025-11,CHP,Economy and Finance,98,18
+2025-11-01,2025-11,CHP,Education,184,36
+2025-11-01,2025-11,CHP,Energy and Natural Resources,51,11
+2025-11-01,2025-11,CHP,Environment and Urbanization,217,39
+2025-11-01,2025-11,CHP,Family and Social Services,91,16
+2025-11-01,2025-11,CHP,Foreign Affairs,22,3
+2025-11-01,2025-11,CHP,Health,159,29
+2025-11-01,2025-11,CHP,Industry and Technology,70,9
+2025-11-01,2025-11,CHP,Internal Affairs and Security,259,54
+2025-11-01,2025-11,CHP,Labor and Social Security,123,20
+2025-11-01,2025-11,CHP,Law and Justice,146,24
+2025-11-01,2025-11,CHP,Parliamentary Administration,21,6
+2025-11-01,2025-11,CHP,Presidency / Executive,209,45
+2025-11-01,2025-11,CHP,Trade and Economy,47,9
+2025-11-01,2025-11,CHP,Transportation and Infrastructure,144,31
+2025-11-01,2025-11,CHP,Youth and Sports,96,12
+2025-11-01,2025-11,DEM PARTİ,Agriculture and Forestry,90,12
+2025-11-01,2025-11,DEM PARTİ,Culture and Tourism,20,4
+2025-11-01,2025-11,DEM PARTİ,Defense and Security,11,2
+2025-11-01,2025-11,DEM PARTİ,Economy and Finance,27,6
+2025-11-01,2025-11,DEM PARTİ,Education,91,15
+2025-11-01,2025-11,DEM PARTİ,Energy and Natural Resources,57,10
+2025-11-01,2025-11,DEM PARTİ,Environment and Urbanization,233,39
+2025-11-01,2025-11,DEM PARTİ,Family and Social Services,188,27
+2025-11-01,2025-11,DEM PARTİ,Foreign Affairs,8,1
+2025-11-01,2025-11,DEM PARTİ,Health,109,23
+2025-11-01,2025-11,DEM PARTİ,Industry and Technology,6,2
+2025-11-01,2025-11,DEM PARTİ,Internal Affairs and Security,335,46
+2025-11-01,2025-11,DEM PARTİ,Labor and Social Security,178,26
+2025-11-01,2025-11,DEM PARTİ,Law and Justice,736,100
+2025-11-01,2025-11,DEM PARTİ,Presidency / Executive,41,10
+2025-11-01,2025-11,DEM PARTİ,Trade and Economy,8,2
+2025-11-01,2025-11,DEM PARTİ,Transportation and Infrastructure,77,14
+2025-11-01,2025-11,DEM PARTİ,Youth and Sports,56,11
+2025-11-01,2025-11,EMEP,Energy and Natural Resources,6,2
+2025-11-01,2025-11,EMEP,Health,7,1
+2025-11-01,2025-11,EMEP,Internal Affairs and Security,3,1
+2025-11-01,2025-11,EMEP,Labor and Social Security,35,4
+2025-11-01,2025-11,EMEP,Law and Justice,36,5
+2025-11-01,2025-11,EMEP,Presidency / Executive,5,1
+2025-11-01,2025-11,EMEP,Transportation and Infrastructure,7,1
+2025-11-01,2025-11,EMEP,Youth and Sports,8,1
+2025-11-01,2025-11,Other small parties,Agriculture and Forestry,58,9
+2025-11-01,2025-11,Other small parties,Culture and Tourism,13,3
+2025-11-01,2025-11,Other small parties,Economy and Finance,3,1
+2025-11-01,2025-11,Other small parties,Energy and Natural Resources,45,7
+2025-11-01,2025-11,Other small parties,Environment and Urbanization,41,6
+2025-11-01,2025-11,Other small parties,Family and Social Services,10,2
+2025-11-01,2025-11,Other small parties,Health,43,7
+2025-11-01,2025-11,Other small parties,Industry and Technology,20,3
+2025-11-01,2025-11,Other small parties,Internal Affairs and Security,9,1
+2025-11-01,2025-11,Other small parties,Labor and Social Security,27,5
+2025-11-01,2025-11,Other small parties,Law and Justice,7,1
+2025-11-01,2025-11,Other small parties,Presidency / Executive,8,2
+2025-11-01,2025-11,Other small parties,Trade and Economy,21,3
+2025-11-01,2025-11,Other small parties,Transportation and Infrastructure,17,4
+2025-11-01,2025-11,Other small parties,Youth and Sports,2,1
+2025-11-01,2025-11,YENİ YOL,Agriculture and Forestry,93,16
+2025-11-01,2025-11,YENİ YOL,Culture and Tourism,15,3
+2025-11-01,2025-11,YENİ YOL,Defense and Security,6,1
+2025-11-01,2025-11,YENİ YOL,Economy and Finance,17,2
+2025-11-01,2025-11,YENİ YOL,Education,22,2
+2025-11-01,2025-11,YENİ YOL,Energy and Natural Resources,14,2
+2025-11-01,2025-11,YENİ YOL,Environment and Urbanization,106,15
+2025-11-01,2025-11,YENİ YOL,Family and Social Services,4,1
+2025-11-01,2025-11,YENİ YOL,Foreign Affairs,4,1
+2025-11-01,2025-11,YENİ YOL,Health,6,1
+2025-11-01,2025-11,YENİ YOL,Internal Affairs and Security,25,2
+2025-11-01,2025-11,YENİ YOL,Labor and Social Security,18,3
+2025-11-01,2025-11,YENİ YOL,Law and Justice,12,3
+2025-11-01,2025-11,YENİ YOL,Parliamentary Administration,7,4
+2025-11-01,2025-11,YENİ YOL,Presidency / Executive,10,2
+2025-11-01,2025-11,YENİ YOL,Transportation and Infrastructure,41,6
+2025-11-01,2025-11,YENİ YOL,Youth and Sports,10,2
+2025-11-01,2025-11,İYİ Parti,Agriculture and Forestry,156,26
+2025-11-01,2025-11,İYİ Parti,Culture and Tourism,9,2
+2025-11-01,2025-11,İYİ Parti,Defense and Security,30,4
+2025-11-01,2025-11,İYİ Parti,Economy and Finance,20,3
+2025-11-01,2025-11,İYİ Parti,Education,28,4
+2025-11-01,2025-11,İYİ Parti,Energy and Natural Resources,30,3
+2025-11-01,2025-11,İYİ Parti,Environment and Urbanization,130,17
+2025-11-01,2025-11,İYİ Parti,Family and Social Services,6,1
+2025-11-01,2025-11,İYİ Parti,Foreign Affairs,14,3
+2025-11-01,2025-11,İYİ Parti,Health,14,2
+2025-11-01,2025-11,İYİ Parti,Internal Affairs and Security,20,4
+2025-11-01,2025-11,İYİ Parti,Labor and Social Security,19,2
+2025-11-01,2025-11,İYİ Parti,Law and Justice,18,3
+2025-11-01,2025-11,İYİ Parti,Parliamentary Administration,7,1
+2025-11-01,2025-11,İYİ Parti,Presidency / Executive,14,3
+2025-11-01,2025-11,İYİ Parti,Trade and Economy,8,2
+2025-11-01,2025-11,İYİ Parti,Transportation and Infrastructure,10,2
+2025-11-01,2025-11,İYİ Parti,Youth and Sports,33,4
+2025-12-01,2025-12,AK Parti,Environment and Urbanization,1,1
+2025-12-01,2025-12,CHP,Agriculture and Forestry,268,53
+2025-12-01,2025-12,CHP,Culture and Tourism,74,13
+2025-12-01,2025-12,CHP,Defense and Security,61,12
+2025-12-01,2025-12,CHP,Economy and Finance,158,28
+2025-12-01,2025-12,CHP,Education,303,55
+2025-12-01,2025-12,CHP,Energy and Natural Resources,178,26
+2025-12-01,2025-12,CHP,Environment and Urbanization,394,68
+2025-12-01,2025-12,CHP,Family and Social Services,135,23
+2025-12-01,2025-12,CHP,Foreign Affairs,45,8
+2025-12-01,2025-12,CHP,Health,271,47
+2025-12-01,2025-12,CHP,Industry and Technology,66,9
+2025-12-01,2025-12,CHP,Internal Affairs and Security,271,43
+2025-12-01,2025-12,CHP,Labor and Social Security,157,24
+2025-12-01,2025-12,CHP,Law and Justice,221,43
+2025-12-01,2025-12,CHP,Parliamentary Administration,40,6
+2025-12-01,2025-12,CHP,Presidency / Executive,62,13
+2025-12-01,2025-12,CHP,Trade and Economy,83,11
+2025-12-01,2025-12,CHP,Transportation and Infrastructure,206,42
+2025-12-01,2025-12,CHP,Youth and Sports,44,8
+2025-12-01,2025-12,DEM PARTİ,Agriculture and Forestry,239,28
+2025-12-01,2025-12,DEM PARTİ,Culture and Tourism,53,8
+2025-12-01,2025-12,DEM PARTİ,Defense and Security,12,3
+2025-12-01,2025-12,DEM PARTİ,Economy and Finance,18,4
+2025-12-01,2025-12,DEM PARTİ,Education,156,27
+2025-12-01,2025-12,DEM PARTİ,Energy and Natural Resources,115,21
+2025-12-01,2025-12,DEM PARTİ,Environment and Urbanization,226,40
+2025-12-01,2025-12,DEM PARTİ,Family and Social Services,210,28
+2025-12-01,2025-12,DEM PARTİ,Foreign Affairs,33,7
+2025-12-01,2025-12,DEM PARTİ,Health,171,30
+2025-12-01,2025-12,DEM PARTİ,Industry and Technology,8,3
+2025-12-01,2025-12,DEM PARTİ,Internal Affairs and Security,433,68
+2025-12-01,2025-12,DEM PARTİ,Labor and Social Security,101,21
+2025-12-01,2025-12,DEM PARTİ,Law and Justice,1029,172
+2025-12-01,2025-12,DEM PARTİ,Parliamentary Administration,992,52
+2025-12-01,2025-12,DEM PARTİ,Presidency / Executive,17,4
+2025-12-01,2025-12,DEM PARTİ,Trade and Economy,11,4
+2025-12-01,2025-12,DEM PARTİ,Transportation and Infrastructure,68,13
+2025-12-01,2025-12,DEM PARTİ,Youth and Sports,38,7
+2025-12-01,2025-12,EMEP,Education,20,3
+2025-12-01,2025-12,EMEP,Energy and Natural Resources,3,1
+2025-12-01,2025-12,EMEP,Family and Social Services,6,1
+2025-12-01,2025-12,EMEP,Internal Affairs and Security,39,6
+2025-12-01,2025-12,EMEP,Labor and Social Security,30,3
+2025-12-01,2025-12,EMEP,Law and Justice,10,2
+2025-12-01,2025-12,EMEP,Presidency / Executive,9,1
+2025-12-01,2025-12,Other small parties,Agriculture and Forestry,110,22
+2025-12-01,2025-12,Other small parties,Culture and Tourism,7,3
+2025-12-01,2025-12,Other small parties,Defense and Security,6,1
+2025-12-01,2025-12,Other small parties,Economy and Finance,13,2
+2025-12-01,2025-12,Other small parties,Education,18,4
+2025-12-01,2025-12,Other small parties,Energy and Natural Resources,32,6
+2025-12-01,2025-12,Other small parties,Environment and Urbanization,47,7
+2025-12-01,2025-12,Other small parties,Family and Social Services,26,8
+2025-12-01,2025-12,Other small parties,Health,70,13
+2025-12-01,2025-12,Other small parties,Industry and Technology,4,1
+2025-12-01,2025-12,Other small parties,Internal Affairs and Security,29,4
+2025-12-01,2025-12,Other small parties,Labor and Social Security,35,9
+2025-12-01,2025-12,Other small parties,Law and Justice,31,6
+2025-12-01,2025-12,Other small parties,Presidency / Executive,15,3
+2025-12-01,2025-12,Other small parties,Trade and Economy,6,1
+2025-12-01,2025-12,Other small parties,Transportation and Infrastructure,39,6
+2025-12-01,2025-12,Other small parties,Youth and Sports,30,8
+2025-12-01,2025-12,YENİ YOL,Agriculture and Forestry,48,6
+2025-12-01,2025-12,YENİ YOL,Culture and Tourism,8,2
+2025-12-01,2025-12,YENİ YOL,Defense and Security,7,1
+2025-12-01,2025-12,YENİ YOL,Economy and Finance,11,2
+2025-12-01,2025-12,YENİ YOL,Education,39,6
+2025-12-01,2025-12,YENİ YOL,Energy and Natural Resources,15,2
+2025-12-01,2025-12,YENİ YOL,Environment and Urbanization,16,3
+2025-12-01,2025-12,YENİ YOL,Family and Social Services,13,3
+2025-12-01,2025-12,YENİ YOL,Health,10,2
+2025-12-01,2025-12,YENİ YOL,Internal Affairs and Security,7,2
+2025-12-01,2025-12,YENİ YOL,Law and Justice,14,3
+2025-12-01,2025-12,YENİ YOL,Parliamentary Administration,10,2
+2025-12-01,2025-12,YENİ YOL,Presidency / Executive,18,3
+2025-12-01,2025-12,YENİ YOL,Transportation and Infrastructure,11,2
+2025-12-01,2025-12,İYİ Parti,Agriculture and Forestry,73,7
+2025-12-01,2025-12,İYİ Parti,Culture and Tourism,35,4
+2025-12-01,2025-12,İYİ Parti,Defense and Security,64,8
+2025-12-01,2025-12,İYİ Parti,Economy and Finance,15,2
+2025-12-01,2025-12,İYİ Parti,Education,53,7
+2025-12-01,2025-12,İYİ Parti,Energy and Natural Resources,17,2
+2025-12-01,2025-12,İYİ Parti,Environment and Urbanization,101,12
+2025-12-01,2025-12,İYİ Parti,Family and Social Services,27,4
+2025-12-01,2025-12,İYİ Parti,Foreign Affairs,104,15
+2025-12-01,2025-12,İYİ Parti,Health,42,7
+2025-12-01,2025-12,İYİ Parti,Industry and Technology,7,2
+2025-12-01,2025-12,İYİ Parti,Internal Affairs and Security,61,9
+2025-12-01,2025-12,İYİ Parti,Labor and Social Security,25,3
+2025-12-01,2025-12,İYİ Parti,Law and Justice,66,9
+2025-12-01,2025-12,İYİ Parti,Presidency / Executive,26,3
+2025-12-01,2025-12,İYİ Parti,Trade and Economy,9,1
+2025-12-01,2025-12,İYİ Parti,Transportation and Infrastructure,37,5
+2025-12-01,2025-12,İYİ Parti,Youth and Sports,10,1
+2026-01-01,2026-01,AK Parti,Environment and Urbanization,2,1
+2026-01-01,2026-01,CHP,Agriculture and Forestry,413,77
+2026-01-01,2026-01,CHP,Culture and Tourism,119,23
+2026-01-01,2026-01,CHP,Defense and Security,48,8
+2026-01-01,2026-01,CHP,Economy and Finance,241,47
+2026-01-01,2026-01,CHP,Education,1090,73
+2026-01-01,2026-01,CHP,Energy and Natural Resources,163,33
+2026-01-01,2026-01,CHP,Environment and Urbanization,347,57
+2026-01-01,2026-01,CHP,Family and Social Services,189,28
+2026-01-01,2026-01,CHP,Foreign Affairs,15,4
+2026-01-01,2026-01,CHP,Health,426,68
+2026-01-01,2026-01,CHP,Industry and Technology,55,12
+2026-01-01,2026-01,CHP,Internal Affairs and Security,320,58
+2026-01-01,2026-01,CHP,Labor and Social Security,298,58
+2026-01-01,2026-01,CHP,Law and Justice,292,51
+2026-01-01,2026-01,CHP,Parliamentary Administration,23,4
+2026-01-01,2026-01,CHP,Presidency / Executive,137,24
+2026-01-01,2026-01,CHP,Trade and Economy,103,19
+2026-01-01,2026-01,CHP,Transportation and Infrastructure,296,53
+2026-01-01,2026-01,CHP,Youth and Sports,53,13
+2026-01-01,2026-01,DEM PARTİ,Agriculture and Forestry,79,14
+2026-01-01,2026-01,DEM PARTİ,Culture and Tourism,21,3
+2026-01-01,2026-01,DEM PARTİ,Defense and Security,22,5
+2026-01-01,2026-01,DEM PARTİ,Economy and Finance,21,6
+2026-01-01,2026-01,DEM PARTİ,Education,32,8
+2026-01-01,2026-01,DEM PARTİ,Energy and Natural Resources,27,5
+2026-01-01,2026-01,DEM PARTİ,Environment and Urbanization,113,17
+2026-01-01,2026-01,DEM PARTİ,Family and Social Services,87,10
+2026-01-01,2026-01,DEM PARTİ,Foreign Affairs,32,6
+2026-01-01,2026-01,DEM PARTİ,Health,204,28
+2026-01-01,2026-01,DEM PARTİ,Internal Affairs and Security,394,53
+2026-01-01,2026-01,DEM PARTİ,Labor and Social Security,83,16
+2026-01-01,2026-01,DEM PARTİ,Law and Justice,507,68
+2026-01-01,2026-01,DEM PARTİ,Parliamentary Administration,8,2
+2026-01-01,2026-01,DEM PARTİ,Presidency / Executive,48,5
+2026-01-01,2026-01,DEM PARTİ,Trade and Economy,5,1
+2026-01-01,2026-01,DEM PARTİ,Transportation and Infrastructure,41,7
+2026-01-01,2026-01,DEM PARTİ,Youth and Sports,44,6
+2026-01-01,2026-01,EMEP,Agriculture and Forestry,15,2
+2026-01-01,2026-01,EMEP,Education,9,2
+2026-01-01,2026-01,EMEP,Health,15,2
+2026-01-01,2026-01,EMEP,Labor and Social Security,32,3
+2026-01-01,2026-01,EMEP,Law and Justice,10,2
+2026-01-01,2026-01,EMEP,Youth and Sports,22,2
+2026-01-01,2026-01,Other small parties,Agriculture and Forestry,56,10
+2026-01-01,2026-01,Other small parties,Culture and Tourism,43,6
+2026-01-01,2026-01,Other small parties,Defense and Security,7,1
+2026-01-01,2026-01,Other small parties,Economy and Finance,30,6
+2026-01-01,2026-01,Other small parties,Education,33,6
+2026-01-01,2026-01,Other small parties,Energy and Natural Resources,22,3
+2026-01-01,2026-01,Other small parties,Environment and Urbanization,33,7
+2026-01-01,2026-01,Other small parties,Family and Social Services,9,1
+2026-01-01,2026-01,Other small parties,Foreign Affairs,7,1
+2026-01-01,2026-01,Other small parties,Health,46,6
+2026-01-01,2026-01,Other small parties,Industry and Technology,7,1
+2026-01-01,2026-01,Other small parties,Internal Affairs and Security,29,5
+2026-01-01,2026-01,Other small parties,Labor and Social Security,26,5
+2026-01-01,2026-01,Other small parties,Law and Justice,24,4
+2026-01-01,2026-01,Other small parties,Presidency / Executive,14,2
+2026-01-01,2026-01,Other small parties,Trade and Economy,27,5
+2026-01-01,2026-01,Other small parties,Transportation and Infrastructure,41,10
+2026-01-01,2026-01,Other small parties,Youth and Sports,12,1
+2026-01-01,2026-01,YENİ YOL,Agriculture and Forestry,56,8
+2026-01-01,2026-01,YENİ YOL,Culture and Tourism,4,1
+2026-01-01,2026-01,YENİ YOL,Economy and Finance,14,3
+2026-01-01,2026-01,YENİ YOL,Education,5,1
+2026-01-01,2026-01,YENİ YOL,Environment and Urbanization,4,1
+2026-01-01,2026-01,YENİ YOL,Foreign Affairs,8,2
+2026-01-01,2026-01,YENİ YOL,Health,24,3
+2026-01-01,2026-01,YENİ YOL,Industry and Technology,5,1
+2026-01-01,2026-01,YENİ YOL,Internal Affairs and Security,20,4
+2026-01-01,2026-01,YENİ YOL,Labor and Social Security,10,2
+2026-01-01,2026-01,YENİ YOL,Law and Justice,11,2
+2026-01-01,2026-01,YENİ YOL,Parliamentary Administration,4,1
+2026-01-01,2026-01,YENİ YOL,Presidency / Executive,27,5
+2026-01-01,2026-01,YENİ YOL,Trade and Economy,14,3
+2026-01-01,2026-01,YENİ YOL,Transportation and Infrastructure,32,6
+2026-01-01,2026-01,İYİ Parti,Agriculture and Forestry,64,8
+2026-01-01,2026-01,İYİ Parti,Culture and Tourism,20,3
+2026-01-01,2026-01,İYİ Parti,Defense and Security,36,4
+2026-01-01,2026-01,İYİ Parti,Economy and Finance,47,6
+2026-01-01,2026-01,İYİ Parti,Education,22,2
+2026-01-01,2026-01,İYİ Parti,Energy and Natural Resources,28,4
+2026-01-01,2026-01,İYİ Parti,Environment and Urbanization,166,21
+2026-01-01,2026-01,İYİ Parti,Family and Social Services,7,2
+2026-01-01,2026-01,İYİ Parti,Foreign Affairs,29,3
+2026-01-01,2026-01,İYİ Parti,Health,67,8
+2026-01-01,2026-01,İYİ Parti,Industry and Technology,20,4
+2026-01-01,2026-01,İYİ Parti,Internal Affairs and Security,75,6
+2026-01-01,2026-01,İYİ Parti,Labor and Social Security,25,4
+2026-01-01,2026-01,İYİ Parti,Law and Justice,24,3
+2026-01-01,2026-01,İYİ Parti,Parliamentary Administration,4,1
+2026-01-01,2026-01,İYİ Parti,Presidency / Executive,46,7
+2026-01-01,2026-01,İYİ Parti,Trade and Economy,41,6
+2026-01-01,2026-01,İYİ Parti,Transportation and Infrastructure,42,6
+2026-01-01,2026-01,İYİ Parti,Youth and Sports,20,3
+2026-02-01,2026-02,CHP,Agriculture and Forestry,639,103
+2026-02-01,2026-02,CHP,Culture and Tourism,112,21
+2026-02-01,2026-02,CHP,Defense and Security,50,6
+2026-02-01,2026-02,CHP,Economy and Finance,548,71
+2026-02-01,2026-02,CHP,Education,499,74
+2026-02-01,2026-02,CHP,Energy and Natural Resources,164,24
+2026-02-01,2026-02,CHP,Environment and Urbanization,482,65
+2026-02-01,2026-02,CHP,Family and Social Services,201,30
+2026-02-01,2026-02,CHP,Foreign Affairs,54,9
+2026-02-01,2026-02,CHP,Health,411,58
+2026-02-01,2026-02,CHP,Industry and Technology,139,20
+2026-02-01,2026-02,CHP,Internal Affairs and Security,539,88
+2026-02-01,2026-02,CHP,Labor and Social Security,223,36
+2026-02-01,2026-02,CHP,Law and Justice,405,57
+2026-02-01,2026-02,CHP,Parliamentary Administration,27,3
+2026-02-01,2026-02,CHP,Presidency / Executive,228,32
+2026-02-01,2026-02,CHP,Trade and Economy,139,19
+2026-02-01,2026-02,CHP,Transportation and Infrastructure,532,85
+2026-02-01,2026-02,CHP,Youth and Sports,153,18
+2026-02-01,2026-02,DEM PARTİ,Agriculture and Forestry,98,15
+2026-02-01,2026-02,DEM PARTİ,Culture and Tourism,118,19
+2026-02-01,2026-02,DEM PARTİ,Defense and Security,28,6
+2026-02-01,2026-02,DEM PARTİ,Economy and Finance,29,6
+2026-02-01,2026-02,DEM PARTİ,Education,298,42
+2026-02-01,2026-02,DEM PARTİ,Energy and Natural Resources,61,11
+2026-02-01,2026-02,DEM PARTİ,Environment and Urbanization,467,73
+2026-02-01,2026-02,DEM PARTİ,Family and Social Services,274,31
+2026-02-01,2026-02,DEM PARTİ,Foreign Affairs,11,3
+2026-02-01,2026-02,DEM PARTİ,Health,308,47
+2026-02-01,2026-02,DEM PARTİ,Industry and Technology,16,3
+2026-02-01,2026-02,DEM PARTİ,Internal Affairs and Security,494,74
+2026-02-01,2026-02,DEM PARTİ,Labor and Social Security,187,30
+2026-02-01,2026-02,DEM PARTİ,Law and Justice,756,106
+2026-02-01,2026-02,DEM PARTİ,Parliamentary Administration,8,2
+2026-02-01,2026-02,DEM PARTİ,Presidency / Executive,159,26
+2026-02-01,2026-02,DEM PARTİ,Trade and Economy,12,2
+2026-02-01,2026-02,DEM PARTİ,Transportation and Infrastructure,117,22
+2026-02-01,2026-02,DEM PARTİ,Youth and Sports,61,11
+2026-02-01,2026-02,EMEP,Culture and Tourism,36,2
+2026-02-01,2026-02,EMEP,Education,13,2
+2026-02-01,2026-02,EMEP,Environment and Urbanization,48,3
+2026-02-01,2026-02,EMEP,Family and Social Services,7,1
+2026-02-01,2026-02,EMEP,Industry and Technology,12,1
+2026-02-01,2026-02,EMEP,Internal Affairs and Security,14,2
+2026-02-01,2026-02,EMEP,Labor and Social Security,21,2
+2026-02-01,2026-02,EMEP,Law and Justice,45,6
+2026-02-01,2026-02,EMEP,Youth and Sports,5,1
+2026-02-01,2026-02,Other small parties,Agriculture and Forestry,45,10
+2026-02-01,2026-02,Other small parties,Culture and Tourism,3,1
+2026-02-01,2026-02,Other small parties,Defense and Security,7,1
+2026-02-01,2026-02,Other small parties,Economy and Finance,14,2
+2026-02-01,2026-02,Other small parties,Energy and Natural Resources,21,2
+2026-02-01,2026-02,Other small parties,Environment and Urbanization,27,5
+2026-02-01,2026-02,Other small parties,Family and Social Services,3,1
+2026-02-01,2026-02,Other small parties,Foreign Affairs,7,1
+2026-02-01,2026-02,Other small parties,Health,31,3
+2026-02-01,2026-02,Other small parties,Industry and Technology,16,3
+2026-02-01,2026-02,Other small parties,Internal Affairs and Security,40,6
+2026-02-01,2026-02,Other small parties,Labor and Social Security,7,1
+2026-02-01,2026-02,Other small parties,Law and Justice,23,2
+2026-02-01,2026-02,Other small parties,Presidency / Executive,13,2
+2026-02-01,2026-02,Other small parties,Trade and Economy,23,5
+2026-02-01,2026-02,Other small parties,Transportation and Infrastructure,42,8
+2026-02-01,2026-02,Other small parties,Youth and Sports,8,1
+2026-02-01,2026-02,YENİ YOL,Agriculture and Forestry,155,25
+2026-02-01,2026-02,YENİ YOL,Culture and Tourism,29,6
+2026-02-01,2026-02,YENİ YOL,Defense and Security,6,2
+2026-02-01,2026-02,YENİ YOL,Economy and Finance,48,11
+2026-02-01,2026-02,YENİ YOL,Education,18,4
+2026-02-01,2026-02,YENİ YOL,Energy and Natural Resources,22,5
+2026-02-01,2026-02,YENİ YOL,Environment and Urbanization,112,15
+2026-02-01,2026-02,YENİ YOL,Family and Social Services,81,13
+2026-02-01,2026-02,YENİ YOL,Foreign Affairs,6,2
+2026-02-01,2026-02,YENİ YOL,Health,41,7
+2026-02-01,2026-02,YENİ YOL,Industry and Technology,13,3
+2026-02-01,2026-02,YENİ YOL,Internal Affairs and Security,31,8
+2026-02-01,2026-02,YENİ YOL,Labor and Social Security,39,7
+2026-02-01,2026-02,YENİ YOL,Law and Justice,34,8
+2026-02-01,2026-02,YENİ YOL,Parliamentary Administration,5,2
+2026-02-01,2026-02,YENİ YOL,Presidency / Executive,29,6
+2026-02-01,2026-02,YENİ YOL,Trade and Economy,32,6
+2026-02-01,2026-02,YENİ YOL,Transportation and Infrastructure,38,8
+2026-02-01,2026-02,YENİ YOL,Youth and Sports,14,3
+2026-02-01,2026-02,İYİ Parti,Agriculture and Forestry,137,19
+2026-02-01,2026-02,İYİ Parti,Culture and Tourism,35,5
+2026-02-01,2026-02,İYİ Parti,Defense and Security,10,4
+2026-02-01,2026-02,İYİ Parti,Economy and Finance,163,19
+2026-02-01,2026-02,İYİ Parti,Education,96,13
+2026-02-01,2026-02,İYİ Parti,Energy and Natural Resources,28,5
+2026-02-01,2026-02,İYİ Parti,Environment and Urbanization,190,25
+2026-02-01,2026-02,İYİ Parti,Family and Social Services,102,9
+2026-02-01,2026-02,İYİ Parti,Foreign Affairs,7,2
+2026-02-01,2026-02,İYİ Parti,Health,96,13
+2026-02-01,2026-02,İYİ Parti,Industry and Technology,31,4
+2026-02-01,2026-02,İYİ Parti,Internal Affairs and Security,91,12
+2026-02-01,2026-02,İYİ Parti,Labor and Social Security,94,16
+2026-02-01,2026-02,İYİ Parti,Law and Justice,42,8
+2026-02-01,2026-02,İYİ Parti,Presidency / Executive,23,4
+2026-02-01,2026-02,İYİ Parti,Trade and Economy,19,3
+2026-02-01,2026-02,İYİ Parti,Transportation and Infrastructure,141,12
+2026-02-01,2026-02,İYİ Parti,Youth and Sports,7,1
+2026-03-01,2026-03,CHP,Agriculture and Forestry,349,60
+2026-03-01,2026-03,CHP,Culture and Tourism,67,14
+2026-03-01,2026-03,CHP,Defense and Security,43,8
+2026-03-01,2026-03,CHP,Economy and Finance,264,40
+2026-03-01,2026-03,CHP,Education,309,45
+2026-03-01,2026-03,CHP,Energy and Natural Resources,116,15
+2026-03-01,2026-03,CHP,Environment and Urbanization,326,46
+2026-03-01,2026-03,CHP,Family and Social Services,87,13
+2026-03-01,2026-03,CHP,Foreign Affairs,21,5
+2026-03-01,2026-03,CHP,Health,239,38
+2026-03-01,2026-03,CHP,Industry and Technology,29,6
+2026-03-01,2026-03,CHP,Internal Affairs and Security,230,38
+2026-03-01,2026-03,CHP,Labor and Social Security,83,14
+2026-03-01,2026-03,CHP,Law and Justice,193,29
+2026-03-01,2026-03,CHP,Parliamentary Administration,12,1
+2026-03-01,2026-03,CHP,Presidency / Executive,133,20
+2026-03-01,2026-03,CHP,Trade and Economy,75,15
+2026-03-01,2026-03,CHP,Transportation and Infrastructure,288,45
+2026-03-01,2026-03,CHP,Youth and Sports,68,11
+2026-03-01,2026-03,DEM PARTİ,Agriculture and Forestry,167,22
+2026-03-01,2026-03,DEM PARTİ,Culture and Tourism,24,3
+2026-03-01,2026-03,DEM PARTİ,Defense and Security,21,3
+2026-03-01,2026-03,DEM PARTİ,Economy and Finance,93,10
+2026-03-01,2026-03,DEM PARTİ,Education,205,26
+2026-03-01,2026-03,DEM PARTİ,Energy and Natural Resources,136,17
+2026-03-01,2026-03,DEM PARTİ,Environment and Urbanization,258,40
+2026-03-01,2026-03,DEM PARTİ,Family and Social Services,64,12
+2026-03-01,2026-03,DEM PARTİ,Foreign Affairs,60,7
+2026-03-01,2026-03,DEM PARTİ,Health,263,32
+2026-03-01,2026-03,DEM PARTİ,Industry and Technology,26,4
+2026-03-01,2026-03,DEM PARTİ,Internal Affairs and Security,248,40
+2026-03-01,2026-03,DEM PARTİ,Labor and Social Security,96,14
+2026-03-01,2026-03,DEM PARTİ,Law and Justice,728,109
+2026-03-01,2026-03,DEM PARTİ,Parliamentary Administration,19,2
+2026-03-01,2026-03,DEM PARTİ,Presidency / Executive,27,4
+2026-03-01,2026-03,DEM PARTİ,Trade and Economy,7,1
+2026-03-01,2026-03,DEM PARTİ,Transportation and Infrastructure,222,24
+2026-03-01,2026-03,DEM PARTİ,Youth and Sports,18,2
+2026-03-01,2026-03,EMEP,Education,11,1
+2026-03-01,2026-03,EMEP,Environment and Urbanization,44,4
+2026-03-01,2026-03,EMEP,Health,10,1
+2026-03-01,2026-03,EMEP,Internal Affairs and Security,26,3
+2026-03-01,2026-03,EMEP,Labor and Social Security,37,4
+2026-03-01,2026-03,EMEP,Law and Justice,39,6
+2026-03-01,2026-03,Other small parties,Agriculture and Forestry,13,2
+2026-03-01,2026-03,Other small parties,Culture and Tourism,11,2
+2026-03-01,2026-03,Other small parties,Defense and Security,16,2
+2026-03-01,2026-03,Other small parties,Economy and Finance,18,3
+2026-03-01,2026-03,Other small parties,Education,31,6
+2026-03-01,2026-03,Other small parties,Energy and Natural Resources,10,1
+2026-03-01,2026-03,Other small parties,Environment and Urbanization,29,4
+2026-03-01,2026-03,Other small parties,Family and Social Services,24,2
+2026-03-01,2026-03,Other small parties,Foreign Affairs,4,1
+2026-03-01,2026-03,Other small parties,Health,49,6
+2026-03-01,2026-03,Other small parties,Industry and Technology,8,1
+2026-03-01,2026-03,Other small parties,Internal Affairs and Security,17,3
+2026-03-01,2026-03,Other small parties,Labor and Social Security,21,3
+2026-03-01,2026-03,Other small parties,Law and Justice,12,4
+2026-03-01,2026-03,Other small parties,Trade and Economy,5,1
+2026-03-01,2026-03,Other small parties,Transportation and Infrastructure,11,2
+2026-03-01,2026-03,Other small parties,Youth and Sports,7,1
+2026-03-01,2026-03,YENİ YOL,Agriculture and Forestry,76,12
+2026-03-01,2026-03,YENİ YOL,Culture and Tourism,13,2
+2026-03-01,2026-03,YENİ YOL,Defense and Security,31,2
+2026-03-01,2026-03,YENİ YOL,Economy and Finance,33,5
+2026-03-01,2026-03,YENİ YOL,Education,20,3
+2026-03-01,2026-03,YENİ YOL,Energy and Natural Resources,28,5
+2026-03-01,2026-03,YENİ YOL,Environment and Urbanization,42,7
+2026-03-01,2026-03,YENİ YOL,Family and Social Services,15,2
+2026-03-01,2026-03,YENİ YOL,Foreign Affairs,5,1
+2026-03-01,2026-03,YENİ YOL,Health,18,4
+2026-03-01,2026-03,YENİ YOL,Industry and Technology,6,1
+2026-03-01,2026-03,YENİ YOL,Internal Affairs and Security,17,2
+2026-03-01,2026-03,YENİ YOL,Labor and Social Security,18,3
+2026-03-01,2026-03,YENİ YOL,Law and Justice,14,2
+2026-03-01,2026-03,YENİ YOL,Parliamentary Administration,7,2
+2026-03-01,2026-03,YENİ YOL,Presidency / Executive,29,3
+2026-03-01,2026-03,YENİ YOL,Trade and Economy,36,4
+2026-03-01,2026-03,YENİ YOL,Transportation and Infrastructure,55,7
+2026-03-01,2026-03,YENİ YOL,Youth and Sports,4,1
+2026-03-01,2026-03,İYİ Parti,Agriculture and Forestry,30,6
+2026-03-01,2026-03,İYİ Parti,Culture and Tourism,28,5
+2026-03-01,2026-03,İYİ Parti,Defense and Security,29,5
+2026-03-01,2026-03,İYİ Parti,Economy and Finance,24,4
+2026-03-01,2026-03,İYİ Parti,Education,66,8
+2026-03-01,2026-03,İYİ Parti,Energy and Natural Resources,9,1
+2026-03-01,2026-03,İYİ Parti,Environment and Urbanization,93,12
+2026-03-01,2026-03,İYİ Parti,Family and Social Services,33,6
+2026-03-01,2026-03,İYİ Parti,Foreign Affairs,10,2
+2026-03-01,2026-03,İYİ Parti,Health,32,6
+2026-03-01,2026-03,İYİ Parti,Industry and Technology,7,1
+2026-03-01,2026-03,İYİ Parti,Internal Affairs and Security,44,7
+2026-03-01,2026-03,İYİ Parti,Labor and Social Security,56,8
+2026-03-01,2026-03,İYİ Parti,Law and Justice,62,14
+2026-03-01,2026-03,İYİ Parti,Parliamentary Administration,23,2
+2026-03-01,2026-03,İYİ Parti,Presidency / Executive,7,2
+2026-03-01,2026-03,İYİ Parti,Trade and Economy,21,4
+2026-03-01,2026-03,İYİ Parti,Transportation and Infrastructure,73,13
+2026-03-01,2026-03,İYİ Parti,Youth and Sports,3,1
+2026-04-01,2026-04,CHP,Agriculture and Forestry,502,75
+2026-04-01,2026-04,CHP,Culture and Tourism,173,33
+2026-04-01,2026-04,CHP,Defense and Security,45,7
+2026-04-01,2026-04,CHP,Economy and Finance,321,47
+2026-04-01,2026-04,CHP,Education,403,61
+2026-04-01,2026-04,CHP,Energy and Natural Resources,186,30
+2026-04-01,2026-04,CHP,Environment and Urbanization,548,76
+2026-04-01,2026-04,CHP,Family and Social Services,170,22
+2026-04-01,2026-04,CHP,Foreign Affairs,43,8
+2026-04-01,2026-04,CHP,Health,637,93
+2026-04-01,2026-04,CHP,Industry and Technology,100,14
+2026-04-01,2026-04,CHP,Internal Affairs and Security,459,81
+2026-04-01,2026-04,CHP,Labor and Social Security,239,31
+2026-04-01,2026-04,CHP,Law and Justice,547,79
+2026-04-01,2026-04,CHP,Parliamentary Administration,20,3
+2026-04-01,2026-04,CHP,Presidency / Executive,265,23
+2026-04-01,2026-04,CHP,Trade and Economy,135,22
+2026-04-01,2026-04,CHP,Transportation and Infrastructure,319,54
+2026-04-01,2026-04,CHP,Youth and Sports,94,13
+2026-04-01,2026-04,DEM PARTİ,Agriculture and Forestry,176,25
+2026-04-01,2026-04,DEM PARTİ,Culture and Tourism,46,5
+2026-04-01,2026-04,DEM PARTİ,Defense and Security,10,2
+2026-04-01,2026-04,DEM PARTİ,Economy and Finance,81,9
+2026-04-01,2026-04,DEM PARTİ,Education,265,37
+2026-04-01,2026-04,DEM PARTİ,Energy and Natural Resources,106,13
+2026-04-01,2026-04,DEM PARTİ,Environment and Urbanization,286,36
+2026-04-01,2026-04,DEM PARTİ,Family and Social Services,70,8
+2026-04-01,2026-04,DEM PARTİ,Foreign Affairs,27,3
+2026-04-01,2026-04,DEM PARTİ,Health,165,25
+2026-04-01,2026-04,DEM PARTİ,Industry and Technology,16,2
+2026-04-01,2026-04,DEM PARTİ,Internal Affairs and Security,390,54
+2026-04-01,2026-04,DEM PARTİ,Labor and Social Security,93,11
+2026-04-01,2026-04,DEM PARTİ,Law and Justice,1001,124
+2026-04-01,2026-04,DEM PARTİ,Parliamentary Administration,6,1
+2026-04-01,2026-04,DEM PARTİ,Presidency / Executive,62,10
+2026-04-01,2026-04,DEM PARTİ,Trade and Economy,2,1
+2026-04-01,2026-04,DEM PARTİ,Transportation and Infrastructure,189,26
+2026-04-01,2026-04,DEM PARTİ,Youth and Sports,63,6
+2026-04-01,2026-04,EMEP,Agriculture and Forestry,12,1
+2026-04-01,2026-04,EMEP,Education,17,2
+2026-04-01,2026-04,EMEP,Energy and Natural Resources,21,2
+2026-04-01,2026-04,EMEP,Environment and Urbanization,12,1
+2026-04-01,2026-04,EMEP,Internal Affairs and Security,23,3
+2026-04-01,2026-04,EMEP,Labor and Social Security,44,5
+2026-04-01,2026-04,EMEP,Law and Justice,23,5
+2026-04-01,2026-04,Other small parties,Agriculture and Forestry,48,9
+2026-04-01,2026-04,Other small parties,Culture and Tourism,10,2
+2026-04-01,2026-04,Other small parties,Defense and Security,6,1
+2026-04-01,2026-04,Other small parties,Economy and Finance,28,5
+2026-04-01,2026-04,Other small parties,Education,41,7
+2026-04-01,2026-04,Other small parties,Energy and Natural Resources,7,1
+2026-04-01,2026-04,Other small parties,Environment and Urbanization,37,5
+2026-04-01,2026-04,Other small parties,Family and Social Services,11,1
+2026-04-01,2026-04,Other small parties,Health,22,3
+2026-04-01,2026-04,Other small parties,Industry and Technology,4,1
+2026-04-01,2026-04,Other small parties,Internal Affairs and Security,35,6
+2026-04-01,2026-04,Other small parties,Labor and Social Security,3,1
+2026-04-01,2026-04,Other small parties,Law and Justice,4,1
+2026-04-01,2026-04,Other small parties,Presidency / Executive,8,2
+2026-04-01,2026-04,Other small parties,Trade and Economy,19,3
+2026-04-01,2026-04,Other small parties,Transportation and Infrastructure,5,1
+2026-04-01,2026-04,YENİ YOL,Agriculture and Forestry,115,16
+2026-04-01,2026-04,YENİ YOL,Culture and Tourism,6,1
+2026-04-01,2026-04,YENİ YOL,Economy and Finance,55,5
+2026-04-01,2026-04,YENİ YOL,Education,53,7
+2026-04-01,2026-04,YENİ YOL,Energy and Natural Resources,44,5
+2026-04-01,2026-04,YENİ YOL,Environment and Urbanization,37,4
+2026-04-01,2026-04,YENİ YOL,Family and Social Services,22,2
+2026-04-01,2026-04,YENİ YOL,Foreign Affairs,5,1
+2026-04-01,2026-04,YENİ YOL,Health,81,11
+2026-04-01,2026-04,YENİ YOL,Industry and Technology,8,1
+2026-04-01,2026-04,YENİ YOL,Internal Affairs and Security,71,10
+2026-04-01,2026-04,YENİ YOL,Labor and Social Security,48,5
+2026-04-01,2026-04,YENİ YOL,Law and Justice,23,3
+2026-04-01,2026-04,YENİ YOL,Parliamentary Administration,5,1
+2026-04-01,2026-04,YENİ YOL,Presidency / Executive,10,2
+2026-04-01,2026-04,YENİ YOL,Trade and Economy,78,8
+2026-04-01,2026-04,YENİ YOL,Transportation and Infrastructure,53,7
+2026-04-01,2026-04,YENİ YOL,Youth and Sports,12,2
+2026-04-01,2026-04,İYİ Parti,Agriculture and Forestry,66,8
+2026-04-01,2026-04,İYİ Parti,Culture and Tourism,28,4
+2026-04-01,2026-04,İYİ Parti,Defense and Security,75,7
+2026-04-01,2026-04,İYİ Parti,Economy and Finance,59,7
+2026-04-01,2026-04,İYİ Parti,Education,95,12
+2026-04-01,2026-04,İYİ Parti,Energy and Natural Resources,88,12
+2026-04-01,2026-04,İYİ Parti,Environment and Urbanization,106,12
+2026-04-01,2026-04,İYİ Parti,Family and Social Services,41,7
+2026-04-01,2026-04,İYİ Parti,Foreign Affairs,47,7
+2026-04-01,2026-04,İYİ Parti,Health,66,9
+2026-04-01,2026-04,İYİ Parti,Industry and Technology,37,4
+2026-04-01,2026-04,İYİ Parti,Internal Affairs and Security,109,20
+2026-04-01,2026-04,İYİ Parti,Labor and Social Security,36,5
+2026-04-01,2026-04,İYİ Parti,Law and Justice,78,13
+2026-04-01,2026-04,İYİ Parti,Presidency / Executive,36,7
+2026-04-01,2026-04,İYİ Parti,Trade and Economy,74,11
+2026-04-01,2026-04,İYİ Parti,Transportation and Infrastructure,45,6
+2026-04-01,2026-04,İYİ Parti,Youth and Sports,13,2

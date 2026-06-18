@@ -1,0 +1,11 @@
+﻿metric,value
+n_question_rows,249016
+n_unique_questions,249016
+n_unique_motions,43630
+n_parties_dashboard,7
+n_policy_categories,19
+n_target_institutions,19
+n_mps,311
+date_min,2023-05-22
+date_max,2026-05-13
+n_incomplete_boundary_rows,3053

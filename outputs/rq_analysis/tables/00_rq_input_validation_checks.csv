@@ -1,0 +1,9 @@
+﻿check_name,n_problem_rows,pct_rows,severity,interpretation
+Duplicate question_global_id,0,0.0,high,question_global_id should be unique at question-level.
+Duplicate motion_id + question_id,0,0.0,high,question_id should be unique within each motion_id.
+Missing submission_date_dt,0,0.0,high,Submission date is required for time analysis.
+Missing party_dashboard,0,0.0,medium,Party is required for party-based RQs.
+Missing policy_category_clean,0,0.0,medium,Policy category is required for thematic RQs.
+Missing target_institution_dashboard,0,0.0,medium,Target institution is required for ministry/institution RQs.
+Incomplete boundary month rows,3053,1.226,info,Rows are retained but excluded by default from trend tables.
+Negative response delay,0,0.0,high,Response delay should not be negative.

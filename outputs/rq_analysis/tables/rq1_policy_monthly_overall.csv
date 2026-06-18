@@ -1,0 +1,665 @@
+﻿month_start,month,policy_category_clean,n_questions,n_motions
+2023-06-01,2023-06,Agriculture and Forestry,357,68
+2023-06-01,2023-06,Culture and Tourism,64,16
+2023-06-01,2023-06,Defense and Security,63,11
+2023-06-01,2023-06,Economy and Finance,119,27
+2023-06-01,2023-06,Education,386,88
+2023-06-01,2023-06,Energy and Natural Resources,75,16
+2023-06-01,2023-06,Environment and Urbanization,488,98
+2023-06-01,2023-06,Family and Social Services,237,57
+2023-06-01,2023-06,Foreign Affairs,68,14
+2023-06-01,2023-06,Health,455,91
+2023-06-01,2023-06,Industry and Technology,23,6
+2023-06-01,2023-06,Internal Affairs and Security,874,191
+2023-06-01,2023-06,Labor and Social Security,617,115
+2023-06-01,2023-06,Law and Justice,1783,312
+2023-06-01,2023-06,Parliamentary Administration,29,6
+2023-06-01,2023-06,Presidency / Executive,263,55
+2023-06-01,2023-06,Trade and Economy,60,14
+2023-06-01,2023-06,Transportation and Infrastructure,309,70
+2023-06-01,2023-06,Youth and Sports,73,17
+2023-07-01,2023-07,Agriculture and Forestry,854,182
+2023-07-01,2023-07,Culture and Tourism,107,24
+2023-07-01,2023-07,Defense and Security,68,16
+2023-07-01,2023-07,Economy and Finance,211,55
+2023-07-01,2023-07,Education,213,54
+2023-07-01,2023-07,Energy and Natural Resources,170,33
+2023-07-01,2023-07,Environment and Urbanization,703,131
+2023-07-01,2023-07,Family and Social Services,311,52
+2023-07-01,2023-07,Foreign Affairs,55,16
+2023-07-01,2023-07,Health,458,98
+2023-07-01,2023-07,Industry and Technology,75,18
+2023-07-01,2023-07,Internal Affairs and Security,767,163
+2023-07-01,2023-07,Labor and Social Security,294,68
+2023-07-01,2023-07,Law and Justice,1307,231
+2023-07-01,2023-07,Parliamentary Administration,47,6
+2023-07-01,2023-07,Presidency / Executive,202,47
+2023-07-01,2023-07,Trade and Economy,75,19
+2023-07-01,2023-07,Transportation and Infrastructure,386,84
+2023-07-01,2023-07,Youth and Sports,77,21
+2023-08-01,2023-08,Agriculture and Forestry,622,119
+2023-08-01,2023-08,Culture and Tourism,151,31
+2023-08-01,2023-08,Defense and Security,16,4
+2023-08-01,2023-08,Economy and Finance,140,36
+2023-08-01,2023-08,Education,490,95
+2023-08-01,2023-08,Energy and Natural Resources,199,49
+2023-08-01,2023-08,Environment and Urbanization,497,103
+2023-08-01,2023-08,Family and Social Services,221,34
+2023-08-01,2023-08,Foreign Affairs,51,11
+2023-08-01,2023-08,Health,723,127
+2023-08-01,2023-08,Industry and Technology,53,9
+2023-08-01,2023-08,Internal Affairs and Security,791,147
+2023-08-01,2023-08,Labor and Social Security,322,56
+2023-08-01,2023-08,Law and Justice,1056,164
+2023-08-01,2023-08,Parliamentary Administration,14,4
+2023-08-01,2023-08,Presidency / Executive,274,55
+2023-08-01,2023-08,Trade and Economy,118,27
+2023-08-01,2023-08,Transportation and Infrastructure,287,62
+2023-08-01,2023-08,Youth and Sports,129,26
+2023-09-01,2023-09,Agriculture and Forestry,344,74
+2023-09-01,2023-09,Culture and Tourism,89,22
+2023-09-01,2023-09,Defense and Security,24,8
+2023-09-01,2023-09,Economy and Finance,127,27
+2023-09-01,2023-09,Education,683,130
+2023-09-01,2023-09,Energy and Natural Resources,108,25
+2023-09-01,2023-09,Environment and Urbanization,394,80
+2023-09-01,2023-09,Family and Social Services,167,37
+2023-09-01,2023-09,Foreign Affairs,53,12
+2023-09-01,2023-09,Health,475,102
+2023-09-01,2023-09,Industry and Technology,53,12
+2023-09-01,2023-09,Internal Affairs and Security,603,115
+2023-09-01,2023-09,Labor and Social Security,297,58
+2023-09-01,2023-09,Law and Justice,1141,137
+2023-09-01,2023-09,Parliamentary Administration,62,9
+2023-09-01,2023-09,Presidency / Executive,280,61
+2023-09-01,2023-09,Trade and Economy,56,17
+2023-09-01,2023-09,Transportation and Infrastructure,223,49
+2023-09-01,2023-09,Youth and Sports,146,27
+2023-10-01,2023-10,Agriculture and Forestry,492,94
+2023-10-01,2023-10,Culture and Tourism,161,37
+2023-10-01,2023-10,Defense and Security,45,12
+2023-10-01,2023-10,Economy and Finance,140,34
+2023-10-01,2023-10,Education,421,100
+2023-10-01,2023-10,Energy and Natural Resources,171,41
+2023-10-01,2023-10,Environment and Urbanization,553,119
+2023-10-01,2023-10,Family and Social Services,192,31
+2023-10-01,2023-10,Foreign Affairs,37,8
+2023-10-01,2023-10,Health,461,86
+2023-10-01,2023-10,Industry and Technology,39,6
+2023-10-01,2023-10,Internal Affairs and Security,768,144
+2023-10-01,2023-10,Labor and Social Security,308,71
+2023-10-01,2023-10,Law and Justice,667,116
+2023-10-01,2023-10,Parliamentary Administration,18,4
+2023-10-01,2023-10,Presidency / Executive,335,62
+2023-10-01,2023-10,Trade and Economy,95,20
+2023-10-01,2023-10,Transportation and Infrastructure,298,61
+2023-10-01,2023-10,Youth and Sports,260,44
+2023-11-01,2023-11,Agriculture and Forestry,358,79
+2023-11-01,2023-11,Culture and Tourism,86,18
+2023-11-01,2023-11,Defense and Security,46,9
+2023-11-01,2023-11,Economy and Finance,62,18
+2023-11-01,2023-11,Education,189,46
+2023-11-01,2023-11,Energy and Natural Resources,113,20
+2023-11-01,2023-11,Environment and Urbanization,649,123
+2023-11-01,2023-11,Family and Social Services,163,30
+2023-11-01,2023-11,Foreign Affairs,44,7
+2023-11-01,2023-11,Health,339,69
+2023-11-01,2023-11,Industry and Technology,33,7
+2023-11-01,2023-11,Internal Affairs and Security,633,119
+2023-11-01,2023-11,Labor and Social Security,164,45
+2023-11-01,2023-11,Law and Justice,841,138
+2023-11-01,2023-11,Parliamentary Administration,1,1
+2023-11-01,2023-11,Presidency / Executive,231,47
+2023-11-01,2023-11,Trade and Economy,86,18
+2023-11-01,2023-11,Transportation and Infrastructure,204,43
+2023-11-01,2023-11,Youth and Sports,144,28
+2023-12-01,2023-12,Agriculture and Forestry,453,107
+2023-12-01,2023-12,Culture and Tourism,78,18
+2023-12-01,2023-12,Defense and Security,47,12
+2023-12-01,2023-12,Economy and Finance,171,34
+2023-12-01,2023-12,Education,429,77
+2023-12-01,2023-12,Energy and Natural Resources,171,41
+2023-12-01,2023-12,Environment and Urbanization,829,121
+2023-12-01,2023-12,Family and Social Services,354,57
+2023-12-01,2023-12,Foreign Affairs,42,9
+2023-12-01,2023-12,Health,297,56
+2023-12-01,2023-12,Industry and Technology,58,8
+2023-12-01,2023-12,Internal Affairs and Security,984,174
+2023-12-01,2023-12,Labor and Social Security,219,48
+2023-12-01,2023-12,Law and Justice,707,120
+2023-12-01,2023-12,Parliamentary Administration,75,16
+2023-12-01,2023-12,Presidency / Executive,249,52
+2023-12-01,2023-12,Trade and Economy,36,8
+2023-12-01,2023-12,Transportation and Infrastructure,273,62
+2023-12-01,2023-12,Youth and Sports,126,23
+2024-01-01,2024-01,Agriculture and Forestry,261,51
+2024-01-01,2024-01,Culture and Tourism,163,32
+2024-01-01,2024-01,Defense and Security,83,15
+2024-01-01,2024-01,Economy and Finance,160,37
+2024-01-01,2024-01,Education,439,89
+2024-01-01,2024-01,Energy and Natural Resources,418,70
+2024-01-01,2024-01,Environment and Urbanization,710,138
+2024-01-01,2024-01,Family and Social Services,165,35
+2024-01-01,2024-01,Foreign Affairs,49,11
+2024-01-01,2024-01,Health,498,92
+2024-01-01,2024-01,Industry and Technology,96,15
+2024-01-01,2024-01,Internal Affairs and Security,668,137
+2024-01-01,2024-01,Labor and Social Security,410,87
+2024-01-01,2024-01,Law and Justice,691,127
+2024-01-01,2024-01,Parliamentary Administration,11,2
+2024-01-01,2024-01,Presidency / Executive,355,73
+2024-01-01,2024-01,Trade and Economy,54,13
+2024-01-01,2024-01,Transportation and Infrastructure,445,87
+2024-01-01,2024-01,Youth and Sports,124,24
+2024-02-01,2024-02,Agriculture and Forestry,262,53
+2024-02-01,2024-02,Culture and Tourism,89,19
+2024-02-01,2024-02,Defense and Security,47,12
+2024-02-01,2024-02,Economy and Finance,73,17
+2024-02-01,2024-02,Education,451,80
+2024-02-01,2024-02,Energy and Natural Resources,238,51
+2024-02-01,2024-02,Environment and Urbanization,779,148
+2024-02-01,2024-02,Family and Social Services,178,32
+2024-02-01,2024-02,Foreign Affairs,57,11
+2024-02-01,2024-02,Health,478,81
+2024-02-01,2024-02,Industry and Technology,23,5
+2024-02-01,2024-02,Internal Affairs and Security,572,110
+2024-02-01,2024-02,Labor and Social Security,145,37
+2024-02-01,2024-02,Law and Justice,545,102
+2024-02-01,2024-02,Parliamentary Administration,13,4
+2024-02-01,2024-02,Presidency / Executive,308,50
+2024-02-01,2024-02,Trade and Economy,55,14
+2024-02-01,2024-02,Transportation and Infrastructure,241,50
+2024-02-01,2024-02,Youth and Sports,32,8
+2024-03-01,2024-03,Agriculture and Forestry,232,52
+2024-03-01,2024-03,Culture and Tourism,65,14
+2024-03-01,2024-03,Defense and Security,65,14
+2024-03-01,2024-03,Economy and Finance,175,37
+2024-03-01,2024-03,Education,310,62
+2024-03-01,2024-03,Energy and Natural Resources,178,38
+2024-03-01,2024-03,Environment and Urbanization,762,169
+2024-03-01,2024-03,Family and Social Services,103,21
+2024-03-01,2024-03,Foreign Affairs,225,36
+2024-03-01,2024-03,Health,334,68
+2024-03-01,2024-03,Industry and Technology,25,6
+2024-03-01,2024-03,Internal Affairs and Security,573,110
+2024-03-01,2024-03,Labor and Social Security,205,56
+2024-03-01,2024-03,Law and Justice,742,130
+2024-03-01,2024-03,Parliamentary Administration,26,4
+2024-03-01,2024-03,Presidency / Executive,137,36
+2024-03-01,2024-03,Trade and Economy,60,16
+2024-03-01,2024-03,Transportation and Infrastructure,143,30
+2024-03-01,2024-03,Youth and Sports,41,9
+2024-04-01,2024-04,Agriculture and Forestry,210,38
+2024-04-01,2024-04,Culture and Tourism,69,14
+2024-04-01,2024-04,Defense and Security,64,16
+2024-04-01,2024-04,Economy and Finance,75,15
+2024-04-01,2024-04,Education,202,36
+2024-04-01,2024-04,Energy and Natural Resources,95,20
+2024-04-01,2024-04,Environment and Urbanization,313,72
+2024-04-01,2024-04,Family and Social Services,72,17
+2024-04-01,2024-04,Foreign Affairs,40,9
+2024-04-01,2024-04,Health,185,39
+2024-04-01,2024-04,Industry and Technology,13,4
+2024-04-01,2024-04,Internal Affairs and Security,466,85
+2024-04-01,2024-04,Labor and Social Security,152,30
+2024-04-01,2024-04,Law and Justice,525,92
+2024-04-01,2024-04,Presidency / Executive,157,44
+2024-04-01,2024-04,Trade and Economy,51,10
+2024-04-01,2024-04,Transportation and Infrastructure,127,29
+2024-04-01,2024-04,Youth and Sports,36,6
+2024-05-01,2024-05,Agriculture and Forestry,599,113
+2024-05-01,2024-05,Culture and Tourism,111,26
+2024-05-01,2024-05,Defense and Security,92,21
+2024-05-01,2024-05,Economy and Finance,363,77
+2024-05-01,2024-05,Education,364,73
+2024-05-01,2024-05,Energy and Natural Resources,277,55
+2024-05-01,2024-05,Environment and Urbanization,404,92
+2024-05-01,2024-05,Family and Social Services,239,44
+2024-05-01,2024-05,Foreign Affairs,98,22
+2024-05-01,2024-05,Health,504,98
+2024-05-01,2024-05,Industry and Technology,65,17
+2024-05-01,2024-05,Internal Affairs and Security,536,111
+2024-05-01,2024-05,Labor and Social Security,284,57
+2024-05-01,2024-05,Law and Justice,1157,205
+2024-05-01,2024-05,Parliamentary Administration,60,6
+2024-05-01,2024-05,Presidency / Executive,301,53
+2024-05-01,2024-05,Trade and Economy,120,24
+2024-05-01,2024-05,Transportation and Infrastructure,295,60
+2024-05-01,2024-05,Youth and Sports,81,19
+2024-06-01,2024-06,Agriculture and Forestry,554,93
+2024-06-01,2024-06,Culture and Tourism,103,18
+2024-06-01,2024-06,Defense and Security,67,13
+2024-06-01,2024-06,Economy and Finance,198,38
+2024-06-01,2024-06,Education,284,53
+2024-06-01,2024-06,Energy and Natural Resources,172,31
+2024-06-01,2024-06,Environment and Urbanization,410,83
+2024-06-01,2024-06,Family and Social Services,118,21
+2024-06-01,2024-06,Foreign Affairs,136,30
+2024-06-01,2024-06,Health,300,55
+2024-06-01,2024-06,Industry and Technology,24,8
+2024-06-01,2024-06,Internal Affairs and Security,397,82
+2024-06-01,2024-06,Labor and Social Security,165,36
+2024-06-01,2024-06,Law and Justice,667,121
+2024-06-01,2024-06,Parliamentary Administration,6,2
+2024-06-01,2024-06,Presidency / Executive,216,38
+2024-06-01,2024-06,Trade and Economy,101,19
+2024-06-01,2024-06,Transportation and Infrastructure,153,29
+2024-06-01,2024-06,Youth and Sports,46,12
+2024-07-01,2024-07,Agriculture and Forestry,606,115
+2024-07-01,2024-07,Culture and Tourism,167,32
+2024-07-01,2024-07,Defense and Security,43,9
+2024-07-01,2024-07,Economy and Finance,319,64
+2024-07-01,2024-07,Education,386,73
+2024-07-01,2024-07,Energy and Natural Resources,384,74
+2024-07-01,2024-07,Environment and Urbanization,742,144
+2024-07-01,2024-07,Family and Social Services,238,49
+2024-07-01,2024-07,Foreign Affairs,79,17
+2024-07-01,2024-07,Health,587,90
+2024-07-01,2024-07,Industry and Technology,69,14
+2024-07-01,2024-07,Internal Affairs and Security,763,126
+2024-07-01,2024-07,Labor and Social Security,365,79
+2024-07-01,2024-07,Law and Justice,1751,254
+2024-07-01,2024-07,Parliamentary Administration,23,5
+2024-07-01,2024-07,Presidency / Executive,286,42
+2024-07-01,2024-07,Trade and Economy,112,23
+2024-07-01,2024-07,Transportation and Infrastructure,529,103
+2024-07-01,2024-07,Youth and Sports,64,10
+2024-08-01,2024-08,Agriculture and Forestry,556,98
+2024-08-01,2024-08,Culture and Tourism,140,26
+2024-08-01,2024-08,Defense and Security,38,8
+2024-08-01,2024-08,Economy and Finance,158,34
+2024-08-01,2024-08,Education,320,65
+2024-08-01,2024-08,Energy and Natural Resources,133,32
+2024-08-01,2024-08,Environment and Urbanization,540,115
+2024-08-01,2024-08,Family and Social Services,54,12
+2024-08-01,2024-08,Foreign Affairs,94,22
+2024-08-01,2024-08,Health,433,90
+2024-08-01,2024-08,Industry and Technology,25,4
+2024-08-01,2024-08,Internal Affairs and Security,485,90
+2024-08-01,2024-08,Labor and Social Security,189,43
+2024-08-01,2024-08,Law and Justice,1013,176
+2024-08-01,2024-08,Parliamentary Administration,27,5
+2024-08-01,2024-08,Presidency / Executive,180,32
+2024-08-01,2024-08,Trade and Economy,56,13
+2024-08-01,2024-08,Transportation and Infrastructure,261,49
+2024-08-01,2024-08,Youth and Sports,125,22
+2024-09-01,2024-09,Agriculture and Forestry,415,80
+2024-09-01,2024-09,Culture and Tourism,93,15
+2024-09-01,2024-09,Defense and Security,93,15
+2024-09-01,2024-09,Economy and Finance,161,32
+2024-09-01,2024-09,Education,699,123
+2024-09-01,2024-09,Energy and Natural Resources,123,21
+2024-09-01,2024-09,Environment and Urbanization,443,97
+2024-09-01,2024-09,Family and Social Services,269,42
+2024-09-01,2024-09,Foreign Affairs,94,19
+2024-09-01,2024-09,Health,315,62
+2024-09-01,2024-09,Industry and Technology,93,14
+2024-09-01,2024-09,Internal Affairs and Security,1243,191
+2024-09-01,2024-09,Labor and Social Security,170,33
+2024-09-01,2024-09,Law and Justice,590,100
+2024-09-01,2024-09,Parliamentary Administration,6,1
+2024-09-01,2024-09,Presidency / Executive,145,32
+2024-09-01,2024-09,Trade and Economy,34,11
+2024-09-01,2024-09,Transportation and Infrastructure,310,64
+2024-09-01,2024-09,Youth and Sports,132,24
+2024-10-01,2024-10,Agriculture and Forestry,617,127
+2024-10-01,2024-10,Culture and Tourism,183,38
+2024-10-01,2024-10,Defense and Security,101,21
+2024-10-01,2024-10,Economy and Finance,208,48
+2024-10-01,2024-10,Education,1081,209
+2024-10-01,2024-10,Energy and Natural Resources,237,51
+2024-10-01,2024-10,Environment and Urbanization,640,122
+2024-10-01,2024-10,Family and Social Services,157,33
+2024-10-01,2024-10,Foreign Affairs,122,28
+2024-10-01,2024-10,Health,867,165
+2024-10-01,2024-10,Industry and Technology,50,9
+2024-10-01,2024-10,Internal Affairs and Security,3280,639
+2024-10-01,2024-10,Labor and Social Security,394,87
+2024-10-01,2024-10,Law and Justice,1157,217
+2024-10-01,2024-10,Parliamentary Administration,52,7
+2024-10-01,2024-10,Presidency / Executive,354,72
+2024-10-01,2024-10,Trade and Economy,163,39
+2024-10-01,2024-10,Transportation and Infrastructure,376,86
+2024-10-01,2024-10,Youth and Sports,157,30
+2024-11-01,2024-11,Agriculture and Forestry,438,72
+2024-11-01,2024-11,Culture and Tourism,155,24
+2024-11-01,2024-11,Defense and Security,113,20
+2024-11-01,2024-11,Economy and Finance,118,25
+2024-11-01,2024-11,Education,322,57
+2024-11-01,2024-11,Energy and Natural Resources,254,38
+2024-11-01,2024-11,Environment and Urbanization,487,86
+2024-11-01,2024-11,Family and Social Services,1921,133
+2024-11-01,2024-11,Foreign Affairs,63,14
+2024-11-01,2024-11,Health,585,117
+2024-11-01,2024-11,Industry and Technology,40,8
+2024-11-01,2024-11,Internal Affairs and Security,645,123
+2024-11-01,2024-11,Labor and Social Security,214,37
+2024-11-01,2024-11,Law and Justice,797,141
+2024-11-01,2024-11,Parliamentary Administration,18,4
+2024-11-01,2024-11,Presidency / Executive,249,40
+2024-11-01,2024-11,Trade and Economy,141,29
+2024-11-01,2024-11,Transportation and Infrastructure,257,58
+2024-11-01,2024-11,Youth and Sports,99,17
+2024-12-01,2024-12,Agriculture and Forestry,962,239
+2024-12-01,2024-12,Culture and Tourism,625,148
+2024-12-01,2024-12,Defense and Security,115,29
+2024-12-01,2024-12,Economy and Finance,245,53
+2024-12-01,2024-12,Education,1003,217
+2024-12-01,2024-12,Energy and Natural Resources,241,54
+2024-12-01,2024-12,Environment and Urbanization,1093,229
+2024-12-01,2024-12,Family and Social Services,793,167
+2024-12-01,2024-12,Foreign Affairs,36,10
+2024-12-01,2024-12,Health,940,215
+2024-12-01,2024-12,Industry and Technology,129,23
+2024-12-01,2024-12,Internal Affairs and Security,1203,250
+2024-12-01,2024-12,Labor and Social Security,375,73
+2024-12-01,2024-12,Law and Justice,1245,277
+2024-12-01,2024-12,Parliamentary Administration,30,5
+2024-12-01,2024-12,Presidency / Executive,227,41
+2024-12-01,2024-12,Trade and Economy,189,39
+2024-12-01,2024-12,Transportation and Infrastructure,939,200
+2024-12-01,2024-12,Youth and Sports,379,112
+2025-01-01,2025-01,Agriculture and Forestry,448,95
+2025-01-01,2025-01,Culture and Tourism,419,68
+2025-01-01,2025-01,Defense and Security,55,11
+2025-01-01,2025-01,Economy and Finance,143,29
+2025-01-01,2025-01,Education,388,78
+2025-01-01,2025-01,Energy and Natural Resources,249,56
+2025-01-01,2025-01,Environment and Urbanization,494,99
+2025-01-01,2025-01,Family and Social Services,176,37
+2025-01-01,2025-01,Foreign Affairs,31,9
+2025-01-01,2025-01,Health,877,143
+2025-01-01,2025-01,Industry and Technology,65,11
+2025-01-01,2025-01,Internal Affairs and Security,727,139
+2025-01-01,2025-01,Labor and Social Security,249,48
+2025-01-01,2025-01,Law and Justice,850,145
+2025-01-01,2025-01,Parliamentary Administration,10,2
+2025-01-01,2025-01,Presidency / Executive,174,34
+2025-01-01,2025-01,Trade and Economy,74,19
+2025-01-01,2025-01,Transportation and Infrastructure,566,120
+2025-01-01,2025-01,Youth and Sports,61,14
+2025-02-01,2025-02,Agriculture and Forestry,518,101
+2025-02-01,2025-02,Culture and Tourism,210,37
+2025-02-01,2025-02,Defense and Security,78,16
+2025-02-01,2025-02,Economy and Finance,261,45
+2025-02-01,2025-02,Education,530,84
+2025-02-01,2025-02,Energy and Natural Resources,214,43
+2025-02-01,2025-02,Environment and Urbanization,856,143
+2025-02-01,2025-02,Family and Social Services,183,33
+2025-02-01,2025-02,Foreign Affairs,74,14
+2025-02-01,2025-02,Health,606,102
+2025-02-01,2025-02,Industry and Technology,96,20
+2025-02-01,2025-02,Internal Affairs and Security,709,131
+2025-02-01,2025-02,Labor and Social Security,389,70
+2025-02-01,2025-02,Law and Justice,859,141
+2025-02-01,2025-02,Parliamentary Administration,17,3
+2025-02-01,2025-02,Presidency / Executive,216,35
+2025-02-01,2025-02,Trade and Economy,93,20
+2025-02-01,2025-02,Transportation and Infrastructure,428,87
+2025-02-01,2025-02,Youth and Sports,121,19
+2025-03-01,2025-03,Agriculture and Forestry,839,135
+2025-03-01,2025-03,Culture and Tourism,158,34
+2025-03-01,2025-03,Defense and Security,76,13
+2025-03-01,2025-03,Economy and Finance,685,102
+2025-03-01,2025-03,Education,569,100
+2025-03-01,2025-03,Energy and Natural Resources,404,57
+2025-03-01,2025-03,Environment and Urbanization,1584,307
+2025-03-01,2025-03,Family and Social Services,359,56
+2025-03-01,2025-03,Foreign Affairs,102,22
+2025-03-01,2025-03,Health,624,104
+2025-03-01,2025-03,Industry and Technology,290,40
+2025-03-01,2025-03,Internal Affairs and Security,1135,232
+2025-03-01,2025-03,Labor and Social Security,452,82
+2025-03-01,2025-03,Law and Justice,1403,216
+2025-03-01,2025-03,Parliamentary Administration,13,4
+2025-03-01,2025-03,Presidency / Executive,429,84
+2025-03-01,2025-03,Trade and Economy,227,38
+2025-03-01,2025-03,Transportation and Infrastructure,343,62
+2025-03-01,2025-03,Youth and Sports,119,19
+2025-04-01,2025-04,Agriculture and Forestry,1505,240
+2025-04-01,2025-04,Culture and Tourism,120,21
+2025-04-01,2025-04,Defense and Security,40,9
+2025-04-01,2025-04,Economy and Finance,460,72
+2025-04-01,2025-04,Education,560,94
+2025-04-01,2025-04,Energy and Natural Resources,367,56
+2025-04-01,2025-04,Environment and Urbanization,704,116
+2025-04-01,2025-04,Family and Social Services,186,28
+2025-04-01,2025-04,Foreign Affairs,93,20
+2025-04-01,2025-04,Health,540,83
+2025-04-01,2025-04,Industry and Technology,144,21
+2025-04-01,2025-04,Internal Affairs and Security,865,143
+2025-04-01,2025-04,Labor and Social Security,334,52
+2025-04-01,2025-04,Law and Justice,1153,179
+2025-04-01,2025-04,Parliamentary Administration,16,5
+2025-04-01,2025-04,Presidency / Executive,300,56
+2025-04-01,2025-04,Trade and Economy,212,33
+2025-04-01,2025-04,Transportation and Infrastructure,414,69
+2025-04-01,2025-04,Youth and Sports,143,24
+2025-05-01,2025-05,Agriculture and Forestry,858,148
+2025-05-01,2025-05,Culture and Tourism,215,38
+2025-05-01,2025-05,Defense and Security,50,11
+2025-05-01,2025-05,Economy and Finance,269,53
+2025-05-01,2025-05,Education,516,94
+2025-05-01,2025-05,Energy and Natural Resources,432,57
+2025-05-01,2025-05,Environment and Urbanization,750,140
+2025-05-01,2025-05,Family and Social Services,245,43
+2025-05-01,2025-05,Foreign Affairs,39,8
+2025-05-01,2025-05,Health,638,106
+2025-05-01,2025-05,Industry and Technology,142,29
+2025-05-01,2025-05,Internal Affairs and Security,742,123
+2025-05-01,2025-05,Labor and Social Security,295,54
+2025-05-01,2025-05,Law and Justice,977,161
+2025-05-01,2025-05,Parliamentary Administration,63,5
+2025-05-01,2025-05,Presidency / Executive,175,34
+2025-05-01,2025-05,Trade and Economy,186,28
+2025-05-01,2025-05,Transportation and Infrastructure,392,75
+2025-05-01,2025-05,Youth and Sports,114,19
+2025-06-01,2025-06,Agriculture and Forestry,652,112
+2025-06-01,2025-06,Culture and Tourism,149,27
+2025-06-01,2025-06,Defense and Security,73,17
+2025-06-01,2025-06,Economy and Finance,226,42
+2025-06-01,2025-06,Education,391,68
+2025-06-01,2025-06,Energy and Natural Resources,358,51
+2025-06-01,2025-06,Environment and Urbanization,787,124
+2025-06-01,2025-06,Family and Social Services,369,52
+2025-06-01,2025-06,Foreign Affairs,62,11
+2025-06-01,2025-06,Health,580,104
+2025-06-01,2025-06,Industry and Technology,97,15
+2025-06-01,2025-06,Internal Affairs and Security,726,134
+2025-06-01,2025-06,Labor and Social Security,309,50
+2025-06-01,2025-06,Law and Justice,1425,222
+2025-06-01,2025-06,Parliamentary Administration,4,1
+2025-06-01,2025-06,Presidency / Executive,237,34
+2025-06-01,2025-06,Trade and Economy,178,24
+2025-06-01,2025-06,Transportation and Infrastructure,329,60
+2025-06-01,2025-06,Youth and Sports,142,23
+2025-07-01,2025-07,Agriculture and Forestry,4243,524
+2025-07-01,2025-07,Culture and Tourism,295,54
+2025-07-01,2025-07,Defense and Security,342,43
+2025-07-01,2025-07,Economy and Finance,341,65
+2025-07-01,2025-07,Education,725,123
+2025-07-01,2025-07,Energy and Natural Resources,371,65
+2025-07-01,2025-07,Environment and Urbanization,927,154
+2025-07-01,2025-07,Family and Social Services,230,46
+2025-07-01,2025-07,Foreign Affairs,83,14
+2025-07-01,2025-07,Health,558,106
+2025-07-01,2025-07,Industry and Technology,158,28
+2025-07-01,2025-07,Internal Affairs and Security,903,157
+2025-07-01,2025-07,Labor and Social Security,304,58
+2025-07-01,2025-07,Law and Justice,1113,162
+2025-07-01,2025-07,Parliamentary Administration,13,2
+2025-07-01,2025-07,Presidency / Executive,263,54
+2025-07-01,2025-07,Trade and Economy,209,41
+2025-07-01,2025-07,Transportation and Infrastructure,540,100
+2025-07-01,2025-07,Youth and Sports,92,17
+2025-08-01,2025-08,Agriculture and Forestry,1097,165
+2025-08-01,2025-08,Culture and Tourism,250,38
+2025-08-01,2025-08,Defense and Security,166,22
+2025-08-01,2025-08,Economy and Finance,354,58
+2025-08-01,2025-08,Education,597,104
+2025-08-01,2025-08,Energy and Natural Resources,306,49
+2025-08-01,2025-08,Environment and Urbanization,614,101
+2025-08-01,2025-08,Family and Social Services,527,84
+2025-08-01,2025-08,Foreign Affairs,123,19
+2025-08-01,2025-08,Health,406,78
+2025-08-01,2025-08,Industry and Technology,137,23
+2025-08-01,2025-08,Internal Affairs and Security,1366,192
+2025-08-01,2025-08,Labor and Social Security,349,59
+2025-08-01,2025-08,Law and Justice,1055,174
+2025-08-01,2025-08,Parliamentary Administration,255,42
+2025-08-01,2025-08,Presidency / Executive,230,36
+2025-08-01,2025-08,Trade and Economy,142,28
+2025-08-01,2025-08,Transportation and Infrastructure,500,98
+2025-08-01,2025-08,Youth and Sports,141,25
+2025-09-01,2025-09,Agriculture and Forestry,851,136
+2025-09-01,2025-09,Culture and Tourism,203,30
+2025-09-01,2025-09,Defense and Security,73,10
+2025-09-01,2025-09,Economy and Finance,240,41
+2025-09-01,2025-09,Education,810,124
+2025-09-01,2025-09,Energy and Natural Resources,246,35
+2025-09-01,2025-09,Environment and Urbanization,644,109
+2025-09-01,2025-09,Family and Social Services,258,36
+2025-09-01,2025-09,Foreign Affairs,72,13
+2025-09-01,2025-09,Health,485,70
+2025-09-01,2025-09,Industry and Technology,68,12
+2025-09-01,2025-09,Internal Affairs and Security,599,88
+2025-09-01,2025-09,Labor and Social Security,245,42
+2025-09-01,2025-09,Law and Justice,1026,159
+2025-09-01,2025-09,Parliamentary Administration,28,3
+2025-09-01,2025-09,Presidency / Executive,189,30
+2025-09-01,2025-09,Trade and Economy,153,22
+2025-09-01,2025-09,Transportation and Infrastructure,363,66
+2025-09-01,2025-09,Youth and Sports,181,27
+2025-10-01,2025-10,Agriculture and Forestry,833,140
+2025-10-01,2025-10,Culture and Tourism,261,47
+2025-10-01,2025-10,Defense and Security,109,17
+2025-10-01,2025-10,Economy and Finance,422,75
+2025-10-01,2025-10,Education,1090,169
+2025-10-01,2025-10,Energy and Natural Resources,327,60
+2025-10-01,2025-10,Environment and Urbanization,743,120
+2025-10-01,2025-10,Family and Social Services,280,44
+2025-10-01,2025-10,Foreign Affairs,142,25
+2025-10-01,2025-10,Health,683,103
+2025-10-01,2025-10,Industry and Technology,176,26
+2025-10-01,2025-10,Internal Affairs and Security,915,166
+2025-10-01,2025-10,Labor and Social Security,314,53
+2025-10-01,2025-10,Law and Justice,1401,213
+2025-10-01,2025-10,Parliamentary Administration,63,13
+2025-10-01,2025-10,Presidency / Executive,361,51
+2025-10-01,2025-10,Trade and Economy,222,38
+2025-10-01,2025-10,Transportation and Infrastructure,460,73
+2025-10-01,2025-10,Youth and Sports,269,40
+2025-11-01,2025-11,Agriculture and Forestry,852,140
+2025-11-01,2025-11,Culture and Tourism,160,31
+2025-11-01,2025-11,Defense and Security,87,14
+2025-11-01,2025-11,Economy and Finance,165,30
+2025-11-01,2025-11,Education,325,57
+2025-11-01,2025-11,Energy and Natural Resources,203,35
+2025-11-01,2025-11,Environment and Urbanization,730,117
+2025-11-01,2025-11,Family and Social Services,299,47
+2025-11-01,2025-11,Foreign Affairs,48,8
+2025-11-01,2025-11,Health,338,63
+2025-11-01,2025-11,Industry and Technology,96,14
+2025-11-01,2025-11,Internal Affairs and Security,651,108
+2025-11-01,2025-11,Labor and Social Security,400,60
+2025-11-01,2025-11,Law and Justice,955,136
+2025-11-01,2025-11,Parliamentary Administration,35,11
+2025-11-01,2025-11,Presidency / Executive,287,63
+2025-11-01,2025-11,Trade and Economy,84,16
+2025-11-01,2025-11,Transportation and Infrastructure,296,58
+2025-11-01,2025-11,Youth and Sports,205,31
+2025-12-01,2025-12,Agriculture and Forestry,738,116
+2025-12-01,2025-12,Culture and Tourism,177,30
+2025-12-01,2025-12,Defense and Security,150,25
+2025-12-01,2025-12,Economy and Finance,215,38
+2025-12-01,2025-12,Education,589,102
+2025-12-01,2025-12,Energy and Natural Resources,360,58
+2025-12-01,2025-12,Environment and Urbanization,785,131
+2025-12-01,2025-12,Family and Social Services,417,67
+2025-12-01,2025-12,Foreign Affairs,182,30
+2025-12-01,2025-12,Health,564,99
+2025-12-01,2025-12,Industry and Technology,85,15
+2025-12-01,2025-12,Internal Affairs and Security,840,132
+2025-12-01,2025-12,Labor and Social Security,348,60
+2025-12-01,2025-12,Law and Justice,1371,235
+2025-12-01,2025-12,Parliamentary Administration,1042,60
+2025-12-01,2025-12,Presidency / Executive,147,27
+2025-12-01,2025-12,Trade and Economy,109,17
+2025-12-01,2025-12,Transportation and Infrastructure,361,68
+2025-12-01,2025-12,Youth and Sports,122,24
+2026-01-01,2026-01,Agriculture and Forestry,683,119
+2026-01-01,2026-01,Culture and Tourism,207,36
+2026-01-01,2026-01,Defense and Security,113,18
+2026-01-01,2026-01,Economy and Finance,353,68
+2026-01-01,2026-01,Education,1191,92
+2026-01-01,2026-01,Energy and Natural Resources,240,45
+2026-01-01,2026-01,Environment and Urbanization,665,104
+2026-01-01,2026-01,Family and Social Services,292,41
+2026-01-01,2026-01,Foreign Affairs,91,16
+2026-01-01,2026-01,Health,782,115
+2026-01-01,2026-01,Industry and Technology,87,18
+2026-01-01,2026-01,Internal Affairs and Security,838,126
+2026-01-01,2026-01,Labor and Social Security,474,88
+2026-01-01,2026-01,Law and Justice,868,130
+2026-01-01,2026-01,Parliamentary Administration,39,8
+2026-01-01,2026-01,Presidency / Executive,272,43
+2026-01-01,2026-01,Trade and Economy,190,34
+2026-01-01,2026-01,Transportation and Infrastructure,452,82
+2026-01-01,2026-01,Youth and Sports,151,25
+2026-02-01,2026-02,Agriculture and Forestry,1074,172
+2026-02-01,2026-02,Culture and Tourism,333,54
+2026-02-01,2026-02,Defense and Security,101,19
+2026-02-01,2026-02,Economy and Finance,802,109
+2026-02-01,2026-02,Education,924,135
+2026-02-01,2026-02,Energy and Natural Resources,296,47
+2026-02-01,2026-02,Environment and Urbanization,1326,186
+2026-02-01,2026-02,Family and Social Services,668,85
+2026-02-01,2026-02,Foreign Affairs,85,17
+2026-02-01,2026-02,Health,887,128
+2026-02-01,2026-02,Industry and Technology,227,34
+2026-02-01,2026-02,Internal Affairs and Security,1209,190
+2026-02-01,2026-02,Labor and Social Security,571,92
+2026-02-01,2026-02,Law and Justice,1305,187
+2026-02-01,2026-02,Parliamentary Administration,40,7
+2026-02-01,2026-02,Presidency / Executive,452,70
+2026-02-01,2026-02,Trade and Economy,225,35
+2026-02-01,2026-02,Transportation and Infrastructure,870,135
+2026-02-01,2026-02,Youth and Sports,248,35
+2026-03-01,2026-03,Agriculture and Forestry,635,102
+2026-03-01,2026-03,Culture and Tourism,143,26
+2026-03-01,2026-03,Defense and Security,140,20
+2026-03-01,2026-03,Economy and Finance,432,62
+2026-03-01,2026-03,Education,642,89
+2026-03-01,2026-03,Energy and Natural Resources,299,39
+2026-03-01,2026-03,Environment and Urbanization,792,113
+2026-03-01,2026-03,Family and Social Services,223,35
+2026-03-01,2026-03,Foreign Affairs,100,16
+2026-03-01,2026-03,Health,611,87
+2026-03-01,2026-03,Industry and Technology,76,13
+2026-03-01,2026-03,Internal Affairs and Security,582,93
+2026-03-01,2026-03,Labor and Social Security,311,46
+2026-03-01,2026-03,Law and Justice,1048,164
+2026-03-01,2026-03,Parliamentary Administration,61,7
+2026-03-01,2026-03,Presidency / Executive,196,29
+2026-03-01,2026-03,Trade and Economy,144,25
+2026-03-01,2026-03,Transportation and Infrastructure,649,91
+2026-03-01,2026-03,Youth and Sports,100,16
+2026-04-01,2026-04,Agriculture and Forestry,919,134
+2026-04-01,2026-04,Culture and Tourism,263,45
+2026-04-01,2026-04,Defense and Security,136,17
+2026-04-01,2026-04,Economy and Finance,544,73
+2026-04-01,2026-04,Education,874,126
+2026-04-01,2026-04,Energy and Natural Resources,452,63
+2026-04-01,2026-04,Environment and Urbanization,1026,134
+2026-04-01,2026-04,Family and Social Services,314,40
+2026-04-01,2026-04,Foreign Affairs,122,19
+2026-04-01,2026-04,Health,971,141
+2026-04-01,2026-04,Industry and Technology,165,22
+2026-04-01,2026-04,Internal Affairs and Security,1087,174
+2026-04-01,2026-04,Labor and Social Security,463,58
+2026-04-01,2026-04,Law and Justice,1676,225
+2026-04-01,2026-04,Parliamentary Administration,31,5
+2026-04-01,2026-04,Presidency / Executive,381,44
+2026-04-01,2026-04,Trade and Economy,308,45
+2026-04-01,2026-04,Transportation and Infrastructure,611,94
+2026-04-01,2026-04,Youth and Sports,182,23

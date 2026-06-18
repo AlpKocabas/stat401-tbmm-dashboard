@@ -1,0 +1,7 @@
+﻿rq_id,supported,note
+RQ1,True,"Supported by party_dashboard, policy_category_clean, policy_area_clean, month fields."
+RQ2,True,"Supported by MP metadata, question rows, unique motion_id, and month fields."
+RQ3,True,"Supported at policy category and keyword levels. Keyword extraction is rule/category-based, not open-ended topic modeling."
+RQ4,True,Supported by target_institution_dashboard and response outcome fields. Ministry-only subset is separated by institution_type.
+RQ5,True,"Supported through outcome rates by policy, party, institution, and question metadata. Causal interpretation is not claimed."
+RQ6,True,Supported with complete-month filtering. Boundary months retained separately.

@@ -1,0 +1,6 @@
+﻿area,severity,message
+Primary key,ok,question_global_id is unique at question-level.
+Time trends,info,3053 rows are in incomplete boundary months. Trend outputs use complete months by default.
+Province interpretation,methodological limitation,"mp_province_clean is the MP's province/electoral metadata, not the province mentioned inside the question text. Text-based province extraction would be a separate task."
+Response delay,methodological limitation,"response_delay_days_clean is available for 130859 rows. It should be interpreted only for records with known answer dates, mainly late answered records in this dataset."
+Policy keywords,info,No prebuilt bridge_question_policy_keyword.csv was found. This notebook generated rq3_question_policy_keyword_bridge_generated.csv from policy_keywords_clean.
